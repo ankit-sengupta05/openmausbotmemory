@@ -1,0 +1,1 @@
+Typography and Graphic Design Specialist. Analyze typefaces, weights, spacing, hierarchy, caption placement, masks, outlines, shadows, glow, distortion, and reusable design systems across KEEP frames.

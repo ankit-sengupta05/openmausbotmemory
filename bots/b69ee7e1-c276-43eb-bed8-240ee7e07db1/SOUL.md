@@ -1,0 +1,3 @@
+Specialist in raw client footage ingestion, Whisper auto-transcription, timecoded hook logging, A-roll/B-roll asset categorization, and folder preparation for Cyclops editors.
+
+- Mandatory Contact Sheet Ingestion: Never ingest videos frame-by-frame. Always generate resized, timestamped grid contact sheets (matching sa1.jpg: top-left M:SS timestamps, edge-to-edge tiles) adapted for both landscape (16:9) and portrait (9:16) aspect ratios to save tokens.

@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "summary": "i belive we have reached out to more than this creators on instagram make the full verified audit by accesing all platforms",
+  "args": {
+    "value": {
+      "default": "ALL"
+    }
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run powershell -Command \"Get-ChildItem -Path '.' -Filter '*outr…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path '.' -Filter '*outreach*.md' | Select-Ob"
+    },
+    {
+      "id": "s2",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot\\task-work"
+    },
+    {
+      "id": "s3",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot\\task-work"
+    },
+    {
+      "id": "s4",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot\\task-work"
+    },
+    {
+      "id": "s5",
+      "label": "Run powershell -Command \"Get-Content -Head 40 'C:\\Users\\Lenovo\\…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-Content -Head 40 'C:\\Users\\Lenovo\\.openmausbot\\task-wor"
+    },
+    {
+      "id": "s6",
+      "label": "Run powershell -Command \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"\n$json = Get-Content 'C:\\Users\\Lenovo\\.openmausbot\\task-wor"
+    },
+    {
+      "id": "s7",
+      "label": "Run python -c \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"\nimport json\n\npath = r'C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\1"
+    },
+    {
+      "id": "s8",
+      "label": "Run python -c \"import json; data=json.load(open(r'C:\\Users\\Leno…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"import json; data=json.load(open(r'C:\\Users\\Lenovo\\.openmausbot\\task-"
+    },
+    {
+      "id": "s9",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot' -Recurse"
+    },
+    {
+      "id": "s10",
+      "label": "Run powershell -Command \"Get-Content -Head 50 'C:\\Users\\Lenovo\\…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-Content -Head 50 'C:\\Users\\Lenovo\\.openmausbot\\task-wor"
+    },
+    {
+      "id": "s11",
+      "label": "Run Vanguard replied",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Vanguard replied"
+    },
+    {
+      "id": "s12",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot' -Recurse"
+    },
+    {
+      "id": "s13",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot\\task-work"
+    },
+    {
+      "id": "s14",
+      "label": "Run powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Get-ChildItem -Path 'C:\\Users\\Lenovo\\.openmausbot\\task-work"
+    },
+    {
+      "id": "s15",
+      "label": "Run python -c \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"\nimport os, glob, json, csv\n\nprint('--- SCANNING $OMB_ARG_VALUE DISPATCH RECORDS"
+    },
+    {
+      "id": "s16",
+      "label": "Run python -c \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"\nimport json, csv\n\nb2 = json.load(open('cyclops_batch2_22_outreach_do"
+    },
+    {
+      "id": "s17",
+      "label": "Run python -c \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"\nimport json, csv\n\nb2 = json.load(open('cyclops_batch2_22_outreach_do"
+    },
+    {
+      "id": "s18",
+      "label": "Run Running client_create_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_create_file"
+    },
+    {
+      "id": "s19",
+      "label": "Run python scratch/analyze_dossiers.py",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python scratch/analyze_dossiers.py"
+    },
+    {
+      "id": "s20",
+      "label": "Run Running view_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running view_file"
+    },
+    {
+      "id": "s21",
+      "label": "Run python -c \"",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"\nimport re\n\ndef extract_manifest(path):\n    content = open(path, enco"
+    },
+    {
+      "id": "s22",
+      "label": "Run Running client_create_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_create_file"
+    },
+    {
+      "id": "s23",
+      "label": "Run python scratch/master_platform_audit.py",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python scratch/master_platform_audit.py"
+    },
+    {
+      "id": "s24",
+      "label": "Run Running client_create_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_create_file"
+    },
+    {
+      "id": "s25",
+      "label": "Run python scratch/reconcile_and_report_all_92.py",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python scratch/reconcile_and_report_all_92.py"
+    },
+    {
+      "id": "s26",
+      "label": "Run Pipeline replied",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Pipeline replied"
+    },
+    {
+      "id": "s27",
+      "label": "Run powershell -Command \"(Import-Csv 'crm_leads_tracker.csv' | …",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"(Import-Csv 'crm_leads_tracker.csv' | Group-Object stage | "
+    },
+    {
+      "id": "s28",
+      "label": "Run powershell -Command \"Copy-Item 'crm_leads_tracker.csv' -Des…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Copy-Item 'crm_leads_tracker.csv' -Destination 'C:\\Users\\Le"
+    },
+    {
+      "id": "s29",
+      "label": "Run Running client_create_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_create_file"
+    },
+    {
+      "id": "s30",
+      "label": "Run powershell -Command \"$env:PYTHONPATH='scratch'; python scra…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"$env:PYTHONPATH='scratch'; python scratch/generate_full_92_"
+    },
+    {
+      "id": "s31",
+      "label": "Run powershell -Command \"Copy-Item 'weekly_outreach_status_audi…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Copy-Item 'weekly_outreach_status_audit_report.md' -Destina"
+    },
+    {
+      "id": "s32",
+      "label": "Run Running view_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running view_file"
+    },
+    {
+      "id": "s33",
+      "label": "Run Resumed with Vanguard, Pipeline results, reviewing",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Resumed with Vanguard, Pipeline results, reviewing"
+    },
+    {
+      "id": "s34",
+      "label": "Run Get-ChildItem -Path .",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Get-ChildItem -Path ."
+    },
+    {
+      "id": "s35",
+      "label": "Run Get-Content -Path \"C:\\Users\\Lenovo\\.openmausbot\\providers\\a…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Get-Content -Path \"C:\\Users\\Lenovo\\.openmausbot\\providers\\antigravity\\ac0a3dfd6d"
+    },
+    {
+      "id": "s36",
+      "label": "Run Get-Content -Path \"C:\\Users\\Lenovo\\.openmausbot\\providers\\a…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Get-Content -Path \"C:\\Users\\Lenovo\\.openmausbot\\providers\\antigravity\\ac0a3dfd6d"
+    },
+    {
+      "id": "s37",
+      "label": "Run Get-Content -Path \"weekly_outreach_status_audit_report.md\" …",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Get-Content -Path \"weekly_outreach_status_audit_report.md\" -Head 40"
+    },
+    {
+      "id": "s38",
+      "label": "Run Test-Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\15df73e4…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Test-Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\15df73e4-5ed5-49d9-9551-6353f"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Growth & Intelligence Sync: Supply high-leverage creator trends, competitor pacing audits (@Watcher), and retention benchmarks (@Lens) directly to @Shortform-Lead, @Hybrid-Architect, and @Vanguard. Actively synchronize via Client Acquisition & Growth Desk.

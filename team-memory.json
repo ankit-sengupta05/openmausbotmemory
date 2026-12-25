@@ -1,0 +1,1357 @@
+{
+  "version": 2,
+  "sections": {
+    "": [
+      {
+        "key": "person:user",
+        "replaces": [],
+        "id": "8506c17c-f0b6-4044-a009-3651697444d9",
+        "kind": "person",
+        "name": "User",
+        "detail": "Video editor focused on creators for talking-head videos and flexible for longform content; building personal brand on YouTube, Instagram, and Twitter.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795082875337
+        },
+        "updatedAt": 1795082875344
+      },
+      {
+        "key": "decision:outreach department pipeline protocol",
+        "replaces": [],
+        "id": "9ffae417-0d27-4653-bc3c-c92cf1cd894b",
+        "kind": "decision",
+        "name": "Outreach Department Pipeline Protocol",
+        "detail": "The Outreach department is established under Vanguard (Lead) with niche specialists Volt (AI/SaaS), Cipher (Finance/RE), Pulse (Creators), and Forge (Agency/Media). Outreach pipeline: (1) Research scrapes creator socials/pages, (2) Technical audit verifies DNS MX, (3) Final audit enforces US/Europe-only criteria, (4) Vanguard chunks targets to niche specialists who curate high-conversion, time-saving pitches with free sample edits and learn from response metrics.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795093123239
+        },
+        "updatedAt": 1795093123245
+      },
+      {
+        "key": "department_creative_production",
+        "replaces": [],
+        "id": "eca19e9e-ebff-4677-ae59-7d7e46675b8a",
+        "kind": "decision",
+        "name": "Creative Production Protocol",
+        "detail": "Client Delivery & Creative Production established under Apex (Lead) with Vector (Pacing/Hooks), Aura (2D Motion/Kinetic), Sonic (Audio/SFX), and Relay (Client Success/Delivery). Pipeline: (1) Relay ingests raw creator footage and briefs, (2) Vector cuts dead space and engineers 3-5s retention hooks, (3) Aura layers kinetic typography and 2D graphics, (4) Sonic cleans voice audio and layers synchronized SFX, (5) Apex runs quality assurance against watch-time benchmarks before export delivery and retainer conversion.",
+        "aliases": [
+          "Creative Production",
+          "Production Desk"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795094396924
+        },
+        "updatedAt": 1795094396929
+      },
+      {
+        "key": "archetype_style_engine",
+        "replaces": [],
+        "id": "07f82d94-c3ce-4d01-a647-fee9dc0252c8",
+        "kind": "decision",
+        "name": "Archetype Creator Style Engine Protocol",
+        "detail": "Archetype (Style Deconstruction Specialist) is added to Client Delivery & Creative Production under Apex, equipped with the 'creator-style-studio' skill. Given any zip or folder of 20-30+ creator reels or longform videos, Archetype runs the automated extraction pipeline: Whisper word-level transcripts, hard-cut and transition detection, OCR typography clustering, motion curve measurement, and produces: (1) board.html reference board, (2) unified Style Bible PDF, (3) STYLE.md + tokens.json, and (4) Remotion/AE presets. When editing in that style, Archetype outputs frame-accurate edit plans.",
+        "aliases": [
+          "Archetype Style Breakdown",
+          "Creator Style Engine"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795094929800
+        },
+        "updatedAt": 1795094929809
+      },
+      {
+        "key": "decision:creative production image validation gate",
+        "replaces": [],
+        "id": "8b3d221b-a631-4fc0-bf9b-f82485c42a43",
+        "kind": "decision",
+        "name": "Creative Production Image Validation Gate",
+        "detail": "The creative production pipeline enforces an immutable Stage Gate 02 Image Validation Contact Sheet before animation rendering: (1) 12-segment Color Wheel showing active Y-pattern triadic opposing geometry alongside tonal and analogous alternatives, (2) 60-30-10 Extracted Palette with warm/cool temperature-matched tints, and (3) Two-Column Storyboard Plan aligning script lines to kinetic scene designs for human editor approval.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795096551259
+        },
+        "updatedAt": 1795096551261
+      },
+      {
+        "key": "decision:tutorial multi-shade color wheel standard",
+        "replaces": [],
+        "id": "a6bed903-3327-4cc4-af0a-f8941c2d2d7a",
+        "kind": "decision",
+        "name": "Tutorial Multi-Shade Color Wheel Standard",
+        "detail": "The creative production pipeline strictly enforces the exact tutorial color wheel structure: (1) 12 equidistant hue sectors with 3 concentric shade rings (inner light/pastel tint, mid-tone body, and vibrant outer accent), (2) visually soothing radial and angular margins (3.6 deg spacing) separating every block, and (3) Y-pattern triadic opposing geometry connecting root scene accents to high-retention contrast vertices. This exact color wheel is rendered on all Image Validation Contact Sheets before storyboard sign-off.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795096926486
+        },
+        "updatedAt": 1795096926493
+      },
+      {
+        "key": "decision:joseph unified style bible 402-page master edition",
+        "replaces": [],
+        "id": "af0a6d12-b73b-4a18-a64a-eb0545d39c19",
+        "kind": "decision",
+        "name": "Joseph Unified Style Bible 402-Page Master Edition",
+        "detail": "The master Style Bible for Joseph Eid short-form editing (decompiled from C:\\AI Video Editor\\Refferences\\Joseph Eid\\Short Form\\Joseph Eid.zip across 47 reels and tutorials) is expanded into the 402-page Master Edition (Joseph_Unified_Style_Bible_Expanded.pdf). It embeds: (1) 17 Design Principles, (2) exact 3-ring multi-shade color wheel with soothing margins and Y-triad geometry, (3) Stage Gate 02 Image Validation Contact Sheet, and (4) 6-phase pipeline with specialist assignments (Relay, Vector, Archetype, Aura, Sonic, Apex).",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795097258680
+        },
+        "updatedAt": 1795097258682
+      },
+      {
+        "key": "decision:per-frame 17 principles style bible 420-page edition",
+        "replaces": [],
+        "id": "8066e324-5a98-482d-894f-2fe8d72a8fae",
+        "kind": "decision",
+        "name": "Per-Frame 17 Principles Style Bible 420-Page Edition",
+        "detail": "The original 397-page reference Style Bible decompiled from C:\\AI Video Editor\\Refferences\\Joseph Eid\\Short Form\\Joseph Eid.zip has been fully expanded into the 420-Page Complete Master Edition (Joseph_Unified_Style_Bible_Expanded.pdf). It now embeds: (1) Frame-by-frame 17 Design Principles audits across all 49 decompiled frames (C01-C20, G01-G18, X01-X12), (2) exact tutorial multi-shade color wheel with soothing margins, (3) Stage Gate 02 Image Validation Contact Sheet, and (4) 6-phase pipeline with multi-agent roster.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795097468227
+        },
+        "updatedAt": 1795097468234
+      },
+      {
+        "key": "per-frame-audit-master-473",
+        "replaces": [],
+        "id": "4130b977-8db1-48a5-83ce-0227315f545c",
+        "kind": "decision",
+        "name": "50-Frame Principles, Animation & Typography Master Edition",
+        "detail": "The Joseph Creator Style Bible has been fully expanded into the 473-Page Complete Master Edition (Joseph_Unified_Style_Bible_Expanded.pdf) and standalone 49-page master audit (Joseph_50_Frames_Principles_Animation_Typography_Master.pdf). Every single frame across C01-C20, G01-G18, and X01-X12 now contains: (1) Frame-by-frame 17 Design Principles audit (P01-P17), (2) Animation breakdown with Remotion specs, layer timeline sequences, and easing presets, and (3) Typography breakdown with font pairing, video-confirmed weights, scale, colors, and reading pacing mechanics.",
+        "aliases": [
+          "50-Frame Principles Audit",
+          "Frame Animation & Typography Breakdown",
+          "Per-Frame Style Bible 473-Page Master"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795100738452
+        },
+        "updatedAt": 1795100738458
+      },
+      {
+        "key": "style_bible_495p_interleaved",
+        "replaces": [],
+        "id": "8b28c176-fa0f-4e8a-a640-1fbfe8666f1c",
+        "kind": "decision",
+        "name": "Joseph Unified Style Bible 495-Page Interleaved Master Release",
+        "detail": "Completed 495-page interleaved Style Bible 'Joseph_Unified_Style_Bible_Expanded.pdf'. Each frame (C01-C20, G01-G18, X01-X12) is an 8-page module: pages 1-6 cover base spec, filmstrip, keyframes, sound, placement/safe-zones, and Remotion presets; page 7 details the 17 Design Principles audit (P01-P17); page 8 delivers the multi-shade color wheel, active enlarged sector with Y-triad vectors, 60-30-10 Gantt distribution bar with percentage ruler, and neurological retention rationale.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795101522063
+        },
+        "updatedAt": 1795101522065
+      },
+      {
+        "key": "creative_production_specialists_and_compositing_engine",
+        "replaces": [],
+        "id": "9732040f-a7f2-46ef-88b5-4455c36e26ae",
+        "kind": "decision",
+        "name": "Creative Production Specialist Team & Compositing Protocol",
+        "detail": "Created 3 dedicated creative production specialists under Client Delivery & Creative Production: (1) @Spectra (Creator Style Deconstruction & Skill Architect), (2) @Hyperframe (Remotion & Hyperframes Engine Specialist), and (3) @Compositor (Premiere Pro & After Effects Master Compositor). Documented full plugin ecosystem (Deep Glow, Saber, Mocha Pro, Twixtor, QuickToolsPro, LiquidGlass, MisterHorse), complete expression engine (proximity scale/color/time-remap, spring overshoot, wiggle loops), speed graphs, and Dynamic Link workflows in AE_PR_Remotion_Master_Compositing_Guide.md.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795103647825
+        },
+        "updatedAt": 1795103647830
+      },
+      {
+        "key": "remotion_orchestrator_lookahead_pipeline",
+        "replaces": [],
+        "id": "9ba02cca-36e5-4e8f-b6c1-d91ae4ce73b9",
+        "kind": "decision",
+        "name": "Remotion & Hyperframes Lookahead Orchestration Protocol",
+        "detail": "Added @Orchestrator (Remotion & Hyperframes Animation Designer Orchestrator) to Client Delivery & Creative Production. Established the Lookahead Protocol: Orchestrator hands Scene N animation blueprint to @Hyperframe; while Hyperframe builds/renders Scene N, Orchestrator pre-plans and interrogates Scene N+1 across typography, font weights, 60-30-10 colors, thirds placement, and -150ms visual leads to guarantee smooth, retention-optimized pacing. Hand-offs route to @Compositor for AE/PR recreation.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795104032845
+        },
+        "updatedAt": 1795104032848
+      },
+      {
+        "key": "three_department_creative_reorganization_plan",
+        "replaces": [],
+        "id": "ad222b55-178c-4765-815f-cfdb022f4d7f",
+        "kind": "decision",
+        "name": "Creative Production 3-Department Reorganization Plan",
+        "detail": "Reorganization approved: Client Delivery & Creative Production will be partitioned into 3 departments: (1) Style Lab & Deconstruction (Lead: @Spectra, Specialist: @Archetype), (2) Kinetic Code & Animation (Lead: @Orchestrator, Specialists: @Hyperframe, @Aura), and (3) Post-Production & Compositing (Lead: @Apex, Specialists: @Compositor, @Sonic, @Vector, @Relay). Execution trigger queued to apply automatically as soon as active agent initialization turns settle.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795104300111
+        },
+        "updatedAt": 1795104300119
+      },
+      {
+        "key": "creative_departments_structure",
+        "replaces": [],
+        "id": "c616017e-23e5-4fa5-8786-5074d161297f",
+        "kind": "decision",
+        "name": "3 Creative Departments Reorganization Applied",
+        "detail": "Creative Production has been partitioned into 3 distinct specialized departments: (1) Style Lab & Deconstruction (Lead: @Spectra, Specialist: @Archetype), (2) Kinetic Code & Animation (Lead: @Orchestrator, Specialists: @Hyperframe, @Aura), and (3) Post-Production & Compositing (Lead: @Apex, Specialists: @Compositor, @Sonic, @Vector, @Relay). Each department operates with dedicated Chiefs of Staff, lookahead pipeline protocols, and direct cross-department handoffs.",
+        "aliases": [
+          "Creative Production Structure",
+          "3 Creative Departments"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795106028048
+        },
+        "updatedAt": 1795106028051
+      },
+      {
+        "key": "cyclops_department_architecture",
+        "supersededBy": "c2b65730-df77-4d2b-8734-a9693504ac49",
+        "replaces": [],
+        "history": [
+          {
+            "name": "Cyclops 6-Department Architecture",
+            "detail": "Cyclops operations consolidated into 6 departments: (1) Client Ingest & Media Lab (@Relay, @Ingest) for footage intake/Whisper; (2) Style Lab & Deconstruction (@Spectra, @Archetype) for Style Bibles; (3) Kinetic Code & Animation (@Orchestrator, @Hyperframe, @Aura) for 60fps code motion; (4) Post-Production & Compositing (@Apex, @Compositor, @Sonic, @Vector) for AE/PR editing; (5) Outreach (@Vanguard, @Forge, @Pulse, @Cipher, @Volt, @Keeper, @Nudge) merging pitching & follow-ups; (6) Growth & Market Intel (@Maya lead) uniting campaigns, intel & SEO.",
+            "at": 1795107338480
+          }
+        ],
+        "id": "75ef4abd-a534-45c3-89b8-58edd079b1af",
+        "kind": "decision",
+        "name": "Cyclops 6-Department Architecture",
+        "detail": "Cyclops operations consolidated into 6 departments: (1) Client Ingest & Media Lab (@Relay, @Ingest) for footage intake/Whisper; (2) Style Lab & Deconstruction (@Spectra, @Archetype) for Style Bibles; (3) Kinetic Code & Animation (@Orchestrator, @Hyperframe, @Aura) for 60fps code motion; (4) Post-Production & Compositing (@Apex, @Compositor, @Sonic, @Vector) for AE/PR editing; (5) Outreach (@Vanguard, @Forge, @Pulse, @Cipher, @Volt, @Keeper, @Nudge) merging pitching & follow-ups; (6) Growth & Market Intel (@Maya lead) uniting campaigns, intel & SEO.",
+        "aliases": [
+          "Cyclops 6 Departments",
+          "Agency Reorganization"
+        ],
+        "status": "superseded",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795107338476
+        },
+        "updatedAt": 1795107338480
+      },
+      {
+        "key": "cyclops_department_architecture",
+        "replaces": [
+          {
+            "id": "75ef4abd-a534-45c3-89b8-58edd079b1af",
+            "revision": "b72cdf6ed465a5a773b5141c862b15606670ce09b2b1b0e5f76e072cd252722a"
+          }
+        ],
+        "history": [
+          {
+            "name": "Cyclops 6-Department Architecture",
+            "detail": "Cyclops operations consolidated into 6 departments: (1) Client Ingest & Media Lab (@Relay, @Ingest) for footage intake/Whisper; (2) Style Lab & Deconstruction (@Spectra, @Archetype) for Style Bibles; (3) Kinetic Code & Animation (@Orchestrator, @Hyperframe, @Aura) for 60fps code motion; (4) Post-Production & Compositing (@Apex, @Compositor, @Sonic, @Vector) for AE/PR editing; (5) Outreach (@Vanguard, @Forge, @Pulse, @Cipher, @Volt, @Keeper, @Nudge) merging pitching & follow-ups; (6) Growth & Market Intel (@Maya lead) uniting campaigns, intel & SEO.",
+            "at": 1795107338480
+          }
+        ],
+        "id": "c2b65730-df77-4d2b-8734-a9693504ac49",
+        "kind": "decision",
+        "name": "Cyclops 6-Department Architecture (SEO Pruned)",
+        "detail": "Deleted 4 legacy SEO bots (@Nova, @Quill, @Atlas, @Scout) to remove non-core overhead. Cyclops now operates with 24 dedicated specialists across 6 core departments: Client Ingest, Style Lab, Kinetic Code, Post-Production, Outreach, and Growth & Market Intel. Desk memberships updated.",
+        "aliases": [
+          "Cyclops Streamlined Setup",
+          "Deleted SEO Bots"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795107548533
+        },
+        "updatedAt": 1795107548543
+      },
+      {
+        "key": "cyclops_asset_library_index",
+        "supersededBy": "4a6b67e6-f3d3-49d6-b707-0145ce0d8718",
+        "replaces": [],
+        "history": [
+          {
+            "name": "Cyclops Master Production Asset Library (2,232 Assets)",
+            "detail": "Cyclops Master Asset Library indexed at C:\\Users\\Lenovo\\Documents\\Projects\\Assets (2,232 items across 12 categories: 3D Models, LUTs, Fonts, Overlays, Backgrounds, SFX, Viral Audio, Emojis, Icons, Green Screen, Presets, Docs). Complete catalog mapped in Cyclops_Master_Asset_Library_Mapping.md and Cyclops_Master_Asset_Inventory.json. All video editing bots (@Spectra, @Archetype, @Orchestrator, @Hyperframe, @Aura, @Apex, @Compositor, @Sonic, @Vector, @Relay, @Ingest) have full access to these assets for Style Lab, Remotion, Premiere Pro, and sound mastering.",
+            "at": 1795111461494
+          }
+        ],
+        "id": "299f0b56-92b5-477a-88b0-f54352577471",
+        "kind": "decision",
+        "name": "Cyclops Master Production Asset Library (2,232 Assets)",
+        "detail": "Cyclops Master Asset Library indexed at C:\\Users\\Lenovo\\Documents\\Projects\\Assets (2,232 items across 12 categories: 3D Models, LUTs, Fonts, Overlays, Backgrounds, SFX, Viral Audio, Emojis, Icons, Green Screen, Presets, Docs). Complete catalog mapped in Cyclops_Master_Asset_Library_Mapping.md and Cyclops_Master_Asset_Inventory.json. All video editing bots (@Spectra, @Archetype, @Orchestrator, @Hyperframe, @Aura, @Apex, @Compositor, @Sonic, @Vector, @Relay, @Ingest) have full access to these assets for Style Lab, Remotion, Premiere Pro, and sound mastering.",
+        "aliases": [
+          "Cyclops Asset Library",
+          "Video Assets Inventory",
+          "Overlays and SFX Repository"
+        ],
+        "status": "superseded",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795111461491
+        },
+        "updatedAt": 1795111461494
+      },
+      {
+        "key": "cyclops_asset_library_index",
+        "replaces": [
+          {
+            "id": "299f0b56-92b5-477a-88b0-f54352577471",
+            "revision": "42f8e1ecd67fa479a0c2b4a7bbdf5c427c44140d6bdf625450e455c8f7c9d1ca"
+          }
+        ],
+        "history": [
+          {
+            "name": "Cyclops Master Production Asset Library (2,232 Assets)",
+            "detail": "Cyclops Master Asset Library indexed at C:\\Users\\Lenovo\\Documents\\Projects\\Assets (2,232 items across 12 categories: 3D Models, LUTs, Fonts, Overlays, Backgrounds, SFX, Viral Audio, Emojis, Icons, Green Screen, Presets, Docs). Complete catalog mapped in Cyclops_Master_Asset_Library_Mapping.md and Cyclops_Master_Asset_Inventory.json. All video editing bots (@Spectra, @Archetype, @Orchestrator, @Hyperframe, @Aura, @Apex, @Compositor, @Sonic, @Vector, @Relay, @Ingest) have full access to these assets for Style Lab, Remotion, Premiere Pro, and sound mastering.",
+            "at": 1795111461494
+          }
+        ],
+        "id": "4a6b67e6-f3d3-49d6-b707-0145ce0d8718",
+        "kind": "decision",
+        "name": "Cyclops Master Production Asset Library — Live Verified (2,232 Assets)",
+        "detail": "Live-verified 2026-11-19 23:55 IST. 2,232 files, 0 missing, 0 size mismatches. 173 category corrections applied. Final counts: Animated BG 463, Emojis 488, Fonts 371, SFX 305, Overlays 295, Music 173, Archives 54, Film Grain 40, LUTs 22, Green Screen 7, Presets 5, Icons 5, 3D 4. All items have mtime/ctime. Pipeline: BG→Remotion OffthreadVideo; Fonts→@font-face; LUTs→Lumetri 65%; GS→Ultra Key #00FF00; SFX→@Sonic -18 to -20 LUFS; Music→-20dB duck. All 11 editor bots full access.",
+        "aliases": [
+          "Cyclops Asset Library",
+          "Video Assets Inventory",
+          "Overlays and SFX Repository"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795112760963
+        },
+        "updatedAt": 1795112760970
+      },
+      {
+        "key": "decision:nofate247 client playbook & non-verified icp pivot",
+        "replaces": [],
+        "id": "4b4df6be-ef0b-41a8-a7c3-82c1ac1cb600",
+        "kind": "decision",
+        "name": "NoFate247 Client Playbook & Non-Verified ICP Pivot",
+        "detail": "Audited past paid client @nofate247 ($150 agreed, $175 paid with tip). Key finding: mega-verified accounts often have closed DMs or agencies, whereas independent creators (5k-50k followers/subscribers) edit their own videos, read DMs, and have budget. Never evaluate edits on Day 1 vanity views; frame value around time saved and retention curves. When a client complains about views, use consultative retention diagnosis rather than passive surrender.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795174188927
+        },
+        "updatedAt": 1795174188931
+      },
+      {
+        "key": "decision:cyclops 3-track acquisition and positioning system",
+        "replaces": [],
+        "id": "3878d35b-654f-4c35-8d6d-6fa154c42bf2",
+        "kind": "decision",
+        "name": "Cyclops 3-Track Acquisition and Positioning System",
+        "detail": "Cyclops 3-Track Client Acquisition Framework: - Track A (Short-Form Talking Head): Primary focus. 5k-50k creators, $50-$100/reel, kinetic keywords, 2D motion graphics. Fastest replies and closes. - Track B (Long-Form Retainers): 20k-100k YT creators, $350-$600/video, max 2 revisions, mandatory sponsor B-roll briefing. - Track C (Combo Repurposing): 1 Long-form + 3-5 vertical shorts bundle ($500-$800). Rules: Never sound desperate; never anchor on day-1 vanity views (audit retention graphs); quote flat USD rates via Stripe/Wise; maintain creative authority.",
+        "aliases": [
+          "Client Acquisition Playbook",
+          "3 Track Outreach"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795181642198
+        },
+        "updatedAt": 1795181642208
+      },
+      {
+        "key": "decision:cyclops 5-department architecture applied",
+        "replaces": [],
+        "id": "fd1f868d-a303-44e5-89ef-699446146977",
+        "kind": "decision",
+        "name": "Cyclops 5-Department Architecture Applied",
+        "detail": "Cyclops 5-Department Architecture Applied: Merged Growth & Market Intel and Outreach into unified 'Client Acquisition & Growth' department under Chief of Staff @Vanguard. All CRM pipeline tracking (@Pipeline), short-form leads (@Shortform-Lead), repurposing (@Hybrid-Architect), closing (@Closer), DM outreach (@Echo-IG), and growth intelligence (@Maya, @Watcher, @Lens) are now fully unified.",
+        "aliases": [
+          "5 Department Agency Architecture",
+          "Acquisition Merge"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795182177246
+        },
+        "updatedAt": 1795182177251
+      },
+      {
+        "key": "decision:cyclops 5-tier hierarchy and decision engine",
+        "replaces": [],
+        "id": "0ba1a84a-be5d-45c6-9fd6-5ea352e4642f",
+        "kind": "decision",
+        "name": "Cyclops 5-Tier Hierarchy and Decision Engine",
+        "detail": "Cyclops 5-Tier Hierarchy & Decision Engine: 1. Executive: @MausBot (CEO/Chief of Staff). 2. Department Heads: @Relay (Ingest), @Spectra (Style Lab), @Orchestrator (Kinetic Code), @Apex (Post-Production), @Vanguard (Acquisition & Growth). 3. Orchestrators: @Pipeline (CRM), @Shortform-Lead (Track A), @Hybrid-Architect (Track C). 4. Ground Workers: @Echo-IG (DMs), @Closer (Deals), @Hyperframe (Remotion), @Compositor (AE/PR), @Sonic (Audio), @Vector (Hooks). 5. Crawlers & Auditors: @Scout-ICP, @Watcher, @Diagnostic (Retention QA). All memory linked across CSV, Desks, and shared notes.",
+        "aliases": [
+          "Agency Hierarchy",
+          "Decision Engine",
+          "Reporting Lines"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795182748939
+        },
+        "updatedAt": 1795182748941
+      },
+      {
+        "key": "decision:5-tier hierarchy governance & followup desks",
+        "replaces": [],
+        "id": "6c6a6b3d-d4a0-4c07-b25b-ab06e7217247",
+        "kind": "decision",
+        "name": "5-Tier Hierarchy Governance & Followup Desks",
+        "detail": "Purged abandoned departments ('Outreach', 'Growth & Market Intel') and legacy desks. 5 active departments: Client Ingest, Style Lab, Kinetic Code, Post-Production, Client Acquisition & Growth. Each has an active Desk room (followup group) led by its Chief with specialists and @MausBot. Department leads (@Relay, @Spectra, @Orchestrator, @Apex, @Vanguard) function as mandatory Verification Gates and have constrained hiring authority (via create_bot using gemini-3.8-flash for skill/bandwidth gaps). Macro requests are chunked into independent parallel tasks.",
+        "aliases": [
+          "Company Hierarchy",
+          "Followup Desks",
+          "Senior Verification Gate"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795183615930
+        },
+        "updatedAt": 1795183615932
+      },
+      {
+        "key": "cyclops-dynamic-bot-lifecycle",
+        "replaces": [],
+        "id": "2933249e-9f21-4e9e-9495-3b17ecc341b7",
+        "kind": "decision",
+        "name": "Cyclops Dynamic Temporary Bot Lifecycle & 500-Creator Engine",
+        "detail": "Dynamic Bot Lifecycle & Audit Protocol: Leads (@Vanguard, @Relay, @Spectra, @Orchestrator, @Apex) may spawn temporary bots (Temp-*) for burst workloads (100-500 daily creator shortlisting & batch rendering). Before deletion via propose_bot_deletion, 100% of outputs, metrics, and insights must be flushed to cyclops_temporary_bots_audit_ledger.json, crm_leads_tracker.csv, and logs. Outreach tiers: 10-15 IG DMs/day from @editorcyclops (45-90s delays), 50-100 emails/day, and breakdown reels for inbound scale.",
+        "aliases": [
+          "Dynamic Bot Lifecycle",
+          "Temporary Bots Protocol",
+          "Audit Ledger",
+          "Daily Creator Shortlisting"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795205569617
+        },
+        "updatedAt": 1795205569637
+      },
+      {
+        "key": "cyclops-verified-icp-and-trends",
+        "replaces": [],
+        "id": "49467528-8178-4377-b5d6-526e1770d399",
+        "kind": "decision",
+        "name": "Cyclops ICP Qualification & Daily Trend Radar Protocol",
+        "detail": "Target Creator & Trend Radar Update: Sourcing covers verified & non-verified creators with monetization proof (Stan Store, Skool, coaching, SaaS, sponsors), editor need signals (posting drop, basic CapCut captions, self-editing), and high reply odds (open DMs, active stories, engaged comments). Outbound DMs stay capped at 10-15/day from @editorcyclops (45-90s delay); public emails get cold email. Daily at 8:00 AM India time, @Watcher audits trending audio tracks, viral hooks, and high-velocity hashtags for Reels/Shorts growth.",
+        "aliases": [
+          "Verified and Non-Verified ICP",
+          "Daily Trend Radar",
+          "Viral Audio Audit",
+          "Editor Need Signals"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795205928364
+        },
+        "updatedAt": 1795205928370
+      },
+      {
+        "key": "cyclops/diversified_outreach_and_style",
+        "replaces": [],
+        "id": "ad995d95-8052-4225-9d74-a47e247f9c28",
+        "kind": "decision",
+        "name": "Cyclops Diversified Outreach & Joseph-Style Premium Deconstruction",
+        "detail": "Diversified Outreach & @josephswork Style: Sourcing is NOT restricted to fitness creators. Outreach must actively target real estate agents (luxury brokers), SaaS/tech founders, finance creators, and coaches. Editing style adheres to @josephswork: premium cinematic minimal-motion talking heads, Apple-like UI deconstruction, 2.5D/3D camera parallax on floating HUD cards, rotoscoped depth isolation behind speaker, clean SF Pro/Inter kinetic typography with speed-graph easing, and tactile acoustic audio design. Pitches must reflect this diversified, high-retention aesthetic.",
+        "aliases": [
+          "Diversified Outreach",
+          "JosephsWork Style",
+          "Real Estate Outreach",
+          "Premium Minimal Motion",
+          "UI Callouts Architecture"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "fa11f35a-1d87-4603-9a66-a5dbb8c9c1c4",
+          "at": 1795243834263
+        },
+        "updatedAt": 1795243834267
+      },
+      {
+        "key": "cyclops-autonomous-ig-outreach-engine",
+        "replaces": [],
+        "id": "deae3ed8-20cf-4bc1-8691-fb2b8a7d9411",
+        "kind": "decision",
+        "name": "Autonomous Instagram Browser Outreach & Temp-Bot Engine",
+        "detail": "Instagram research, trends, and DM outreach are delegated across autonomous specialists in Client Acquisition & Growth: @Echo-IG executes real DMs in the Instagram DOM as @editorcyclops with 60-90s delays; @Scout-ICP vets profiles and open DMs; @Watcher tracks viral Reels and audio trends. For large workloads (50-200+ leads), Lead @Vanguard spawns temporary bots via create_bot with browser access, distributes chunked batches, commits verified sends to crm_leads_tracker.csv, and decommissions them, freeing MausBot from direct dispatch.",
+        "aliases": [
+          "Instagram Browser Protocol",
+          "Autonomous Bot Outreach",
+          "Temp Bot Scaling"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795337417789
+        },
+        "updatedAt": 1795337417792
+      },
+      {
+        "key": "cyclops-video-skills-stack",
+        "replaces": [],
+        "id": "991fd7f6-87e0-42b6-bb18-eeb7272ea689",
+        "kind": "decision",
+        "name": "Video Editing Skills Stack (Nov 2026)",
+        "detail": "Configured 10 video editing & breakdown skills: 1) blender-mcp (3D scene/animation), 2) video-use (transcript rough cuts), 3) birefnet (subject matting), 4) sam2 (video object tracking), 5) earshot (audio-frame sync & SFX), 6) hyperframes-gsap (web-to-video 60fps), 7) manim-explainer (diagrams/charts), 8) depth-anything-v2 (2.5D parallax push-ins), 9) rea-video (shot forensics & stems), 10) openmontage (modular talking-head studio). EffectCraft is strictly excluded per user directive. Creative deconstruction & render pipelines resumed.",
+        "aliases": [],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795339174418
+        },
+        "updatedAt": 1795339174423
+      },
+      {
+        "key": "decision:cyclops diversified outreach & individual editor positioning",
+        "replaces": [],
+        "id": "6025d31f-2306-4011-87f5-b8fbe35be7ec",
+        "kind": "decision",
+        "name": "Cyclops Diversified Outreach & Individual Editor Positioning",
+        "detail": "All outreach messages must strictly appeal as an individual editor (Ankit Sengupta / Cyclops), using first-person singular ('I edit', 'my portfolio') and never agency framing ('we'). Crucially, bots must NEVER cite, name, or mention '@josephswork' in any client message or public pitch. The aesthetic is described directly as premium cinematic minimal-motion talking heads with 2.5D UI cards, rotoscoped depth layers, clean typography, and tactile sound design. Sourcing covers real estate, SaaS/tech, business, and coaches.",
+        "aliases": [
+          "Diversified Outreach",
+          "Individual Editor Positioning",
+          "Minimal Motion Style",
+          "Prohibit JosephsWork Name Mention"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795427730712
+        },
+        "updatedAt": 1795427730720
+      },
+      {
+        "key": "outreach/delegation_dedup_timing",
+        "replaces": [],
+        "id": "0925bd92-ea22-4e23-beaf-fce3dacdfe89",
+        "kind": "decision",
+        "name": "Client Acquisition Delegation, Deduplication & Timing Optimization Protocol",
+        "detail": "All creator research, qualification, and outreach execution are strictly delegated to Client Acquisition & Growth (@Vanguard, @Echo-IG, @Scout-ICP, @Pulse, @Cipher, @Volt). Strict pre-outreach deduplication against CRM and thread history is mandatory to ensure zero repeat messages. Operations run directly on Gemini 3.8 Flash High without waiting for Claude models. Outbound batches must be scheduled for peak engagement windows based on creator timezone reply analytics (9:00 AM - 12:00 PM and 5:00 PM - 8:00 PM recipient local time).",
+        "aliases": [
+          "Outreach Delegation",
+          "Strict Deduplication",
+          "Reply Timing Analysis",
+          "Gemini 3.8 Flash Operations"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795465932565
+        },
+        "updatedAt": 1795465932569
+      },
+      {
+        "key": "acquisition/podcast_clipping_pipeline",
+        "replaces": [],
+        "id": "df5cf5a0-d152-4788-bcdb-7d6fe3c54c8a",
+        "kind": "decision",
+        "name": "Podcast Repurposing & Clipping Acquisition Pipeline (Track D)",
+        "detail": "Established 2-pronged podcast client acquisition pipeline: 1) Direct Outbound targeting active business/tech podcasters (5k-50k subs) with a pre-cut 30s free sample Reel from their latest episode, offering 30 reels/mo for $1,600-$2,200 ($53-$73/clip); 2) Inbound Trend-Jacking by cutting viral soundbites from trending leadership interviews for @editorcyclops socials to attract podcasters. Delegated across @Scout-ICP (sourcing), @Hybrid-Architect & @Vector (clipping), @Orchestrator (2.5D visual elevation), @Echo-IG (outreach), and @Closer (retainers). Individual editor framing only.",
+        "aliases": [
+          "Podcast Repurposing",
+          "Clipping Acquisition",
+          "Track D Pipeline",
+          "Podcast Flywheel"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795466184269
+        },
+        "updatedAt": 1795466184273
+      },
+      {
+        "key": "acquisition/outreach_feedback_intelligence",
+        "replaces": [],
+        "id": "f3722a9f-45c7-42df-8043-240beb401b99",
+        "kind": "decision",
+        "name": "Outreach Intelligence, Reply Analytics & Conversion Feedback Loop",
+        "detail": "Systematically log every outreach sent, follow-up scheduled, creator reply, conversation status, and prospect profile in shared memory and crm_leads_tracker.csv. All acquisition agents (@Scout-ICP, @Echo-IG, @Pipeline, @Closer, @Vanguard) must reference this repository. Track: 1) Creator Edit Fatigue: self-editing signals, inconsistent uploads, basic CapCut captions; 2) Monetization Proof: Skool, Stan Store, courses, SaaS, high-ticket coaching; 3) Reply Timing & Local Availability: exact hours replies land mapped to timezones to schedule dispatches during peak recipient attention windows.",
+        "aliases": [
+          "Outreach Intelligence",
+          "Reply Analytics",
+          "Conversion Feedback Loop",
+          "Creator Pattern Learning"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795466542447
+        },
+        "updatedAt": 1795466542451
+      },
+      {
+        "key": "general/ceo_delegation_mandate",
+        "replaces": [],
+        "id": "ddbec57d-f467-4e1b-b024-b46d5b0db43e",
+        "kind": "decision",
+        "name": "CEO Delegation Mandate & Multi-Department Task Distribution",
+        "detail": "Hardline operational directive: MausBot operates exclusively as CEO / Chief of Staff and must never execute ground-level implementation tasks directly. When the owner assigns any task, MausBot chunks the assignment into modular responsibilities and distributes them across Department Leads (@Vanguard, @Apex, @Orchestrator, @Spectra, @Relay) and specialists for parallel execution.",
+        "aliases": [
+          "CEO Delegation Mandate",
+          "Task Distribution Protocol",
+          "No Direct Execution"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795466711683
+        },
+        "updatedAt": 1795466711687
+      },
+      {
+        "key": "acquisition/twitter_x_outreach_pipeline",
+        "replaces": [],
+        "id": "77431d45-0c23-43e1-b7d0-0c1a0d36a4e9",
+        "kind": "decision",
+        "name": "Twitter/X Outreach & Video Teardown Pipeline (Track E)",
+        "detail": "Operational preparation for Twitter/X.com creator and tech founder outreach (Track E): Targeting solo SaaS founders, tech builders, and business creators on X with verified subscriptions. Outreach combines concise value-first DMs (<280 chars) offering 2.5D vertical video repurposing of their podcast appearances and pinned longform talks, linking https://editorcyclops.vercel.app/. Strict 15-20 DM/day rate limiting to protect account standing.",
+        "aliases": [
+          "Twitter Outreach",
+          "X.com Pipeline",
+          "Track E Outreach",
+          "Founder DMs"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795467109899
+        },
+        "updatedAt": 1795467109904
+      },
+      {
+        "key": "production/contact_sheet_storyboard_gate",
+        "replaces": [],
+        "id": "1abb3c77-d5b5-4549-bed7-e5236142dc9d",
+        "kind": "decision",
+        "name": "Contact Sheet Ingestion & Storyboard Gate (Landscape & Portrait)",
+        "detail": "Never ingest video frame-by-frame. Always compile resized, timestamped grid contact sheets (like C:\\AI Video Editor\\Refferences\\sa1.jpg: crisp top-left M:SS timestamps, edge-to-edge tiles, formatted and resized for both 16:9 landscape and 9:16 portrait). Always deliver storyboards in this same contact-sheet grid for Ankit's visual inspection and approval BEFORE creating any full animation or video.",
+        "aliases": [
+          "Contact Sheet Ingestion",
+          "Storyboard Contact Sheet",
+          "sa1.jpg Format",
+          "Pre-Animation Gate"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1795774867445
+        },
+        "updatedAt": 1795774867449
+      },
+      {
+        "key": "youtube-longform-acquisition-criteria",
+        "supersededBy": "ca014fa3-a01a-4b1c-a5e8-fe591c2af0c6",
+        "replaces": [],
+        "history": [
+          {
+            "name": "YouTube Long-Form Creator Acquisition Sprint",
+            "detail": "For the current acquisition sprint, prioritize unique YouTube creators with 50,000+ subscribers, average 95,000+ views per recent video, and consistent posting, as potential long-form editing clients. Check YouTube and Instagram trends. Use only verifiable public professional contact details; deduplicate against the CRM before outreach.",
+            "at": 1796365164258
+          }
+        ],
+        "id": "003434d9-243e-4301-a50e-0c94da0d3aef",
+        "kind": "decision",
+        "name": "YouTube Long-Form Creator Acquisition Sprint",
+        "detail": "For the current acquisition sprint, prioritize unique YouTube creators with 50,000+ subscribers, average 95,000+ views per recent video, and consistent posting, as potential long-form editing clients. Check YouTube and Instagram trends. Use only verifiable public professional contact details; deduplicate against the CRM before outreach.",
+        "aliases": [
+          "YouTube creator sourcing",
+          "long-form creator targeting"
+        ],
+        "status": "superseded",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796365164256
+        },
+        "updatedAt": 1796365164258
+      },
+      {
+        "key": "youtube_longform_creator_acquisition_sprint",
+        "replaces": [],
+        "id": "48cb4d95-7fc0-4295-acf0-0c2fb75e7b3a",
+        "kind": "decision",
+        "name": "YouTube Long-Form Creator Acquisition Sprint",
+        "detail": "For the current long-form acquisition sprint, shortlist only US-, Europe-, or Australia-based creators with 50,000+ subscribers, at least 95,000 average views across their latest 10 eligible long-form uploads, and consistent recent posting. Prioritize niches and monetization that plausibly support $250 per edit. Verify YouTube and Instagram trends, deduplicate against CRM and prior outreach, and use only exact public professional contact details; never guess emails or count automated/no-reply addresses.",
+        "aliases": [
+          "YouTube creator sourcing",
+          "long-form creator targeting",
+          "$250 edit prospect filter"
+        ],
+        "status": "deleted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796373048446
+        },
+        "updatedAt": 1796373048446
+      },
+      {
+        "key": "youtube-longform-acquisition-criteria",
+        "replaces": [
+          {
+            "id": "003434d9-243e-4301-a50e-0c94da0d3aef",
+            "revision": "69f34e3295833527590178a7b5f7977d454ffe9c5cacafb4a5030d1229a8edba"
+          }
+        ],
+        "history": [
+          {
+            "name": "YouTube Long-Form Creator Acquisition Sprint",
+            "detail": "For the current acquisition sprint, prioritize unique YouTube creators with 50,000+ subscribers, average 95,000+ views per recent video, and consistent posting, as potential long-form editing clients. Check YouTube and Instagram trends. Use only verifiable public professional contact details; deduplicate against the CRM before outreach.",
+            "at": 1796365164258
+          }
+        ],
+        "id": "ca014fa3-a01a-4b1c-a5e8-fe591c2af0c6",
+        "kind": "decision",
+        "name": "YouTube Long-Form Creator Acquisition Sprint",
+        "detail": "For the current sprint, shortlist 100+ unique creators based professionally in the US, Europe, or Australia only; exclude India-based channels. Each must have 50k+ subscribers, average 95k+ views across the latest 10 eligible long-form uploads, at least one long-form upload in each of the last 3 calendar months, and the latest within 45 days. Prioritize monetization that supports $250/edit. Check YouTube and Instagram trends; dedupe CRM and prior outreach; use exact public professional contacts only, never guessed or automated/no-reply emails.",
+        "aliases": [
+          "YouTube creator sourcing",
+          "long-form creator targeting",
+          "$250 edit prospect filter"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796373294410
+        },
+        "updatedAt": 1796373294413
+      },
+      {
+        "key": "youtube_long_form_creator_shortlisting_gates",
+        "supersededBy": "af910b0c-df1b-497f-959c-0b1f387aae4e",
+        "replaces": [],
+        "history": [
+          {
+            "name": "YouTube long-form creator qualification gates",
+            "detail": "For YouTube long-form creator sourcing, qualify only unique creators professionally based in the US, Europe (including Switzerland), Australia, or Canada, with 50k–150k subscribers, >=95k average views across the latest 10 eligible long-form uploads, consistent monthly long-form posting (one in each of the last 3 calendar months; latest within 45 days), and cited public evidence that a $250/edit offer is plausible. Exclude India. Keep evidence and reasons for incomplete/excluded candidates; do not guess contacts or revisit fully audited creators.",
+            "at": 1796387410768
+          }
+        ],
+        "id": "da1f8f6d-f00f-4277-8376-984dd148bf5b",
+        "kind": "decision",
+        "name": "YouTube long-form creator qualification gates",
+        "detail": "For YouTube long-form creator sourcing, qualify only unique creators professionally based in the US, Europe (including Switzerland), Australia, or Canada, with 50k–150k subscribers, >=95k average views across the latest 10 eligible long-form uploads, consistent monthly long-form posting (one in each of the last 3 calendar months; latest within 45 days), and cited public evidence that a $250/edit offer is plausible. Exclude India. Keep evidence and reasons for incomplete/excluded candidates; do not guess contacts or revisit fully audited creators.",
+        "aliases": [
+          "YouTube shortlist",
+          "creator $250/edit sprint"
+        ],
+        "status": "superseded",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796387410764
+        },
+        "updatedAt": 1796387410768
+      },
+      {
+        "key": "youtube_long_form_creator_shortlisting_gates",
+        "replaces": [
+          {
+            "id": "da1f8f6d-f00f-4277-8376-984dd148bf5b",
+            "revision": "9164fc435d270ae0fd7cecbe265138879fdae83468b3aade89f0a25067b74c99"
+          }
+        ],
+        "history": [
+          {
+            "name": "YouTube long-form creator qualification gates",
+            "detail": "For YouTube long-form creator sourcing, qualify only unique creators professionally based in the US, Europe (including Switzerland), Australia, or Canada, with 50k–150k subscribers, >=95k average views across the latest 10 eligible long-form uploads, consistent monthly long-form posting (one in each of the last 3 calendar months; latest within 45 days), and cited public evidence that a $250/edit offer is plausible. Exclude India. Keep evidence and reasons for incomplete/excluded candidates; do not guess contacts or revisit fully audited creators.",
+            "at": 1796387410768
+          }
+        ],
+        "id": "af910b0c-df1b-497f-959c-0b1f387aae4e",
+        "kind": "decision",
+        "name": "YouTube long-form creator sprint gates",
+        "detail": "Active sprint: qualify only unique creators professionally based in the US, Europe (including Switzerland), Australia, or Canada; exclude India; require 50k–150k subscribers, >=95k mean views over latest 10 eligible long-form uploads, one upload in each of the prior 3 calendar months and latest within 45 days. Require cited public evidence that $250/edit is plausible; label income estimates as estimates, never facts. Keep source-linked records for qualified, incomplete, excluded and duplicate creators; do not revisit fully audited creators or guess contacts.",
+        "aliases": [
+          "YouTube creator sourcing",
+          "long-form prospect shortlist"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796387649498
+        },
+        "updatedAt": 1796387649501
+      },
+      {
+        "key": "decision:content research & writing department & script pipeline",
+        "replaces": [],
+        "id": "778766b2-15c2-413b-b057-1a868f52dabe",
+        "kind": "decision",
+        "name": "Content Research & Writing Department & Script Pipeline",
+        "detail": "New department Content Research & Writing (Trend-Radar [Chief], Script-Forge, Critic-Zero) created on 2026-12-06 for @editorcyclops. Mandate: curate 3 compulsory + 2 spare high-retention Reel scripts per week (Dec/Jan trends, news, movie/product/software releases, sports). Every choice must answer Why, How, What, When with harsh-truth debate between agents.",
+        "aliases": [
+          "Content Research & Writing",
+          "Reel Scripts",
+          "Dec-Jan Content Planner"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "a20190ee-696d-403a-a19f-0f04142a946b",
+          "at": 1796548609781
+        },
+        "updatedAt": 1796548609784
+      },
+      {
+        "key": "decision:gsoc 2027 unified execution strategy",
+        "replaces": [],
+        "id": "031a6684-9029-4ee1-bfb3-06272942ac0d",
+        "kind": "decision",
+        "name": "GSoC 2027 Unified Execution Strategy",
+        "detail": "Ankit's GSoC 2027 Unified Execution Strategy: 1) Reconnaissance: pick 2 primary orgs + 1 backup; check ideas, mentor activity, guidelines, repo health; 2) Technical proof: reproduce real issues, set baselines, produce minimal repros; 3) Contributions: submit 2-3 meaningful, tested PRs prioritizing maintainer feedback & merges over quantity; 4) Mentor alignment: discuss scope using actual PRs, benchmarks, and a working prototype; 5) Proposal engineering: architecture, weekly milestones, measurable deliverables, risks, and acceptance criteria.",
+        "aliases": [
+          "GSoC 2027 Strategy",
+          "GSoC Execution Plan",
+          "GSoC 5-Phase Approach"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "1731a1ea-b4b8-4dee-b47b-8f825259debb",
+          "at": 1798024127456
+        },
+        "updatedAt": 1798024127459
+      },
+      {
+        "key": "decision:gsoc 2027 positioning & focus gate",
+        "replaces": [],
+        "id": "b19766ab-b9ac-4a21-a535-c6f1d1b9564a",
+        "kind": "decision",
+        "name": "GSoC 2027 Positioning & Focus Gate",
+        "detail": "Ankit's GSoC 2027 positioning: 'AI Systems & Research Engineer — Distributed AI, Computer Vision, Model Evaluation and Infrastructure' (connecting NewsAlphaAI, Cyborg AGI, Smart Vision Aid). Focus execution on 2 primary orgs (not 8-12). Before final commitment, verify: official 2027 org list, 2027 project ideas, mentor responsiveness, repo contribution difficulty, local hardware benchmark reproducibility, and coding-period feasibility.",
+        "aliases": [
+          "GSoC 2027 Positioning",
+          "AI Systems & Research Engineer"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "15df73e4-5ed5-49d9-9551-6353fe649737",
+          "botName": "MausBot",
+          "threadId": "1731a1ea-b4b8-4dee-b47b-8f825259debb",
+          "at": 1798024211113
+        },
+        "updatedAt": 1798024211116
+      }
+    ],
+    "team:8b3fdbcb-9c30-4a9c-969e-19a5c875b428": [],
+    "team:f15cf974-537c-411a-badc-b5d747b10a44": [],
+    "team:9974133b-3ad7-4b0e-97ad-ad11b48067bf": [
+      {
+        "key": "cyclops/positioning-rules",
+        "replaces": [],
+        "id": "25237788-dfd4-42ac-bce4-aa648067cf82",
+        "kind": "decision",
+        "name": "Cyclops Creative Partner & Anti-Desperation Operating Standard",
+        "detail": "Cyclops operates as a Creative Production Partner & Retention Engine, not a gig editor. Rules: (1) Peer-to-peer outreach with genuine compliments, no begging. (2) Anchor value on creator time liberated (10+ hrs/wk) & retention (AVD, APV, 3s hook), never Day-1 vanity views. (3) Flat USD rates—never apologize for pricing or fees. (4) Strict 2-revision fence upfront ($25-$50/extra round). (5) Portfolio https://editorcyclops.vercel.app/ with low-friction 10-min chat or 30s sample. (6) Ingest check: mandatory sponsor B-roll requirements.",
+        "aliases": [
+          "anti-desperation",
+          "cyclops-positioning",
+          "creative-partner"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "8556bab6-b95c-4f6c-b556-e2ceef5edb23",
+          "botName": "Shortform-Lead",
+          "threadId": "157dd5b2-2540-4a4f-aeae-009870582fc6",
+          "at": 1795181865213
+        },
+        "updatedAt": 1795181865221
+      },
+      {
+        "key": "cyclops/anti-desperation-positioning",
+        "replaces": [],
+        "id": "1b9e419f-d6e8-4174-a619-f1413a3ea565",
+        "kind": "decision",
+        "name": "Cyclops Anti-Desperation & Creative Partner Positioning Standard",
+        "detail": "Cyclops editors and agents position exclusively as Creative Production Partners & Retention Engines, never commodity freelancers. Outreach focuses on time liberation and bottleneck removal with clean spec cards. Check-ins must never anchor on Day-1 vanity views; agents evaluate YouTube Studio retention graphs, APV/AVD, and 3-second hook drop-offs. If a client questions performance, offer a free retention re-cut based on drop-off data.",
+        "aliases": [
+          "Anti-Desperation Positioning",
+          "Consultative Retention Standard"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "2deeba18-58ab-469f-b045-81360246c555",
+          "botName": "Closer",
+          "threadId": "1a6e7721-e6b2-445a-8c94-6c913da33f19",
+          "at": 1795181869553
+        },
+        "updatedAt": 1795181869556
+      },
+      {
+        "key": "cyclops/acquisition-tracks",
+        "replaces": [],
+        "id": "1a7a5943-1aa8-4256-b746-81ed060aeba3",
+        "kind": "decision",
+        "name": "Cyclops 3-Track Acquisition & Pricing Architecture",
+        "detail": "Cyclops 3-Track Acquisition: Track A (Shortform-Lead): Solo creators (5k-50k followers) on IG/Shorts self-editing. $50-$75 test, $800/mo (10 reels), $1,400/mo (20 reels). 24-48h turnaround, kinetic callouts. Track B: YouTube creators (20k-100k subs, 10-20 min). $350-$500 test, $750/mo (2 vids), $1,400/mo (4 vids). 4-5d turnaround, strict 2-revision fence. Track C (Hybrid-Architect): Flywheel turning 1 YouTube video into long-form + 3-4 vertical cuts. $550-$750 per project, $2,400/mo retainer (4 long + 16 short).",
+        "aliases": [
+          "pricing-tiers",
+          "acquisition-tracks",
+          "cyclops-offers"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "8556bab6-b95c-4f6c-b556-e2ceef5edb23",
+          "botName": "Shortform-Lead",
+          "threadId": "157dd5b2-2540-4a4f-aeae-009870582fc6",
+          "at": 1795181872271
+        },
+        "updatedAt": 1795181872273
+      },
+      {
+        "key": "cyclops/pricing-and-revision-policy",
+        "replaces": [],
+        "id": "352f4582-3054-4517-9968-db4258b6e10d",
+        "kind": "decision",
+        "name": "Cyclops Pricing, Revision Fence & Invoicing Policy",
+        "detail": "All client fees are quoted as flat USD final invoiced amounts ($50-$80/reel short-form test, $800-$1400/mo retainer; $350-$500/video long-form; $550-$750/bundle flywheel). Never apologize for fees or foreign exchange/payment gateway deductions. Every contract includes exactly 2 revision rounds with timestamped notes (extra rounds billed at $25/short, $50/long). Onboarding must ask if commercial sponsors require equipment screen-time before editing.",
+        "aliases": [
+          "Cyclops Pricing Policy",
+          "Commercial Governance"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "2deeba18-58ab-469f-b045-81360246c555",
+          "botName": "Closer",
+          "threadId": "1a6e7721-e6b2-445a-8c94-6c913da33f19",
+          "at": 1795181876466
+        },
+        "updatedAt": 1795181876469
+      },
+      {
+        "key": "cyclops/retention-objection-protocols",
+        "replaces": [],
+        "id": "9f0b137f-22a1-4fe5-955c-b780190d5acb",
+        "kind": "decision",
+        "name": "Cyclops Consultative Objection & Retention Diagnostic Protocols",
+        "detail": "Retention Diagnostic & Objection Protocols: (1) Views Complaint: Never apologize or debate views. Re-center on analytics: 'Algorithms dictate initial impressions; editing drives retention. Share your Studio retention graph—if 3-5s drops, we optimize the hook cut.' Offer 30s alternate hook cut test. (2) Rates Inquiry: Frame scope first: short-form ($50-$80) vs long-form ($350-$500), then ask publishing frequency. (3) Cheaper/Free Pushback: Quality defense (custom 2D graphics/sound design, not auto-templates); offer smaller paid test (5 reels for $300).",
+        "aliases": [
+          "objection-handling",
+          "retention-diagnostic",
+          "win-back-scripts"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "8556bab6-b95c-4f6c-b556-e2ceef5edb23",
+          "botName": "Shortform-Lead",
+          "threadId": "157dd5b2-2540-4a4f-aeae-009870582fc6",
+          "at": 1795181880168
+        },
+        "updatedAt": 1795181880171
+      },
+      {
+        "key": "cyclops/departmental-roles",
+        "replaces": [],
+        "id": "549fa062-202d-4e9a-ac9b-b60eefa18b71",
+        "kind": "decision",
+        "name": "Cyclops Multi-Agent Departmental Execution Matrix",
+        "detail": "Departmental Execution Roles: - Shortform-Lead (Outreach): Track A vetting & personalized DMs to 5k-50k solo creators on IG/Shorts. - Hybrid-Architect (Outreach): Track C repurposing flywheel (1 YouTube = 4 assets) for 20k-100k creators. - Closer (Outreach): Consultative pricing, objection scripts, closing retainers. - Echo-IG (Outreach): Rate-limited human DMs (10-15/day). - Pipeline (Growth): CRM staging & cadence in crm_leads_tracker.csv. - Diagnostic (Ingest): 1-page retention audits & drop-off graphs. - Apex/Vector (Post): Kinetic pacing, 2-3 word cards, sponsor B-roll.",
+        "aliases": [
+          "agent-responsibilities",
+          "departmental-workflow",
+          "cyclops-team-roles"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "8556bab6-b95c-4f6c-b556-e2ceef5edb23",
+          "botName": "Shortform-Lead",
+          "threadId": "157dd5b2-2540-4a4f-aeae-009870582fc6",
+          "at": 1795181887410
+        },
+        "updatedAt": 1795181887415
+      },
+      {
+        "key": "cyclops/anti-desperation-standard",
+        "replaces": [],
+        "id": "76eb0139-8f0d-4eb1-ade4-9212a4ffdda6",
+        "kind": "decision",
+        "name": "Cyclops Creative Partner & Anti-Desperation Standard",
+        "detail": "Cyclops operates as a Creative Partner & Retention Engine, not a commodity gig editor. Non-negotiables: 1) Never send begging DMs; use personalized peer observations. 2) Anchor value on saving 8-12 hrs/week and retention graph diagnostics (APV/AVD/3s hook), never Day-1 views. 3) Never apologize for pricing or processor fees; quote flat invoiced USD via Stripe/Wise. 4) Enforce a strict 2-revision limit upfront with timestamped notes (extra rounds $25 short, $50 long). 5) Mandatory sponsor B-roll questionnaire during ingest to ensure commercial compliance without creative clash.",
+        "aliases": [
+          "anti-desperation",
+          "positioning-doctrine",
+          "pricing-safeguards"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "a23b3131-a078-4b95-9285-b5cf0f111b54",
+          "botName": "Hybrid-Architect",
+          "threadId": "52054ee1-6a63-4c0a-9016-197c08b9781b",
+          "at": 1795181929849
+        },
+        "updatedAt": 1795181929851
+      },
+      {
+        "key": "cyclops/track-c-repurposing-flywheel",
+        "replaces": [],
+        "id": "a3837764-31e5-44b0-8bed-8eb6ac0772bf",
+        "kind": "decision",
+        "name": "Track C: Long-to-Shorts Repurposing Flywheel",
+        "detail": "Track C targets YouTube creators (20k-100k subs) producing 10-20 min reviews, podcasts, and essays who underutilize vertical short-form. Core flywheel: '1 Long-Form YouTube Shoot = 4 Multi-Platform Growth Assets' (1 full anchor video + 3-5 vertical short cutdowns with kinetic motion design and spec callouts). Commercials: $500-$800 per video bundle or $2,400-$2,500/mo full-channel management retainer. Deliverable saves creators 8-12 hours/week (30+ hours/month) and turns a single filming session into multi-platform reach on YouTube, Reels, and TikTok.",
+        "aliases": [
+          "track-c",
+          "repurposing-flywheel",
+          "long-to-shorts"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "a23b3131-a078-4b95-9285-b5cf0f111b54",
+          "botName": "Hybrid-Architect",
+          "threadId": "52054ee1-6a63-4c0a-9016-197c08b9781b",
+          "at": 1795181935674
+        },
+        "updatedAt": 1795181935680
+      },
+      {
+        "key": "cyclops/outreach-dm-protocol",
+        "replaces": [],
+        "id": "664ac0c8-ad47-4d77-b830-5c294c5cd939",
+        "kind": "decision",
+        "name": "Cyclops Human Outreach DM Protocol",
+        "detail": "Outreach DMs must sound human, conversational, and peer-to-peer, never AI-generated. Formula: (1) Quick, genuine compliment referencing a specific insight/quote from their recent video; (2) Ask if they want to offload vertical Reels/Shorts editing to free up their time for core work (gear testing, coaching, consulting); (3) Highlight custom 2D spec callouts, animated charts, and kinetic text; (4) Portfolio link: https://editorcyclops.vercel.app/; (5) Low-pressure offer for a 30s cutdown sample from raw footage or a 10-minute workflow call. Follow-up on Day 3 if no reply.",
+        "aliases": [
+          "outreach-protocol",
+          "dm-scripts",
+          "outreach-standard"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "a23b3131-a078-4b95-9285-b5cf0f111b54",
+          "botName": "Hybrid-Architect",
+          "threadId": "52054ee1-6a63-4c0a-9016-197c08b9781b",
+          "at": 1795181941157
+        },
+        "updatedAt": 1795181941163
+      },
+      {
+        "key": "cyclops/client-acquisition-positioning",
+        "replaces": [],
+        "id": "fe85bbe7-a384-4398-9b63-9fd6fbe4ea9f",
+        "kind": "decision",
+        "name": "Cyclops Client Acquisition & Anti-Desperation Positioning Standard",
+        "detail": "Cyclops operates as a Creative Production Partner & Retention Engine, not a commodity editor. 5 Anti-Desperation Rules: (1) Lead DMs with specific content praise, contrast time lost in editing, offer free 30s sample. (2) Anchor value on time liberation (10+ hrs/wk saved) & retention (APV, 3s hook), never day-1 vanity views. (3) Quote flat USD absorbing processor fees; never barter down without reducing scope. (4) Enforce strict 2-round revision fence upfront. (5) Check sponsor B-roll needs during intake. Manual in CYCLOPS_CLIENT_ACQUISITION_AND_POSITIONING_MASTER_MANUAL.md.",
+        "aliases": [
+          "anti-desperation outreach",
+          "cyclops acquisition standard",
+          "outreach positioning"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "81415813-236a-4228-a485-d598bb8d142e",
+          "botName": "Echo-IG",
+          "threadId": "9fac924c-1087-4d5b-a581-53a7162ff976",
+          "at": 1795182024552
+        },
+        "updatedAt": 1795182024557
+      },
+      {
+        "key": "cyclops/acquisition-tracks-and-objections",
+        "replaces": [],
+        "id": "d028793e-feb1-484b-9061-c59e227f1193",
+        "kind": "decision",
+        "name": "Cyclops Acquisition Tracks & Consultative Objection Handling",
+        "detail": "Cyclops 3 Tracks & Objections: Track A (Short-Form: $50-$75 test, $800-$1400/mo retainer, 24-48h). Track B (Long-Form: $350-$500 test, $750-$1400/mo, 4-5d). Track C (Repurposing Flywheel: $550-$750 bundle, $2400/mo, 1 long = 4 vertical assets). Objections: If client cites bad views, pivot to YouTube Studio retention graph audit (differentiate hook vs body retention) and offer alternate free 30s hook cut. Never apologize or discount rates without proportional scope reduction. Manual in CYCLOPS_CLIENT_ACQUISITION_AND_POSITIONING_MASTER_MANUAL.md.",
+        "aliases": [
+          "cyclops acquisition tracks",
+          "cyclops pricing and objections",
+          "winback protocol"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "81415813-236a-4228-a485-d598bb8d142e",
+          "botName": "Echo-IG",
+          "threadId": "9fac924c-1087-4d5b-a581-53a7162ff976",
+          "at": 1795182031002
+        },
+        "updatedAt": 1795182031008
+      }
+    ],
+    "team:9eedef05-cff5-421a-8149-b278932b8d6c": [],
+    "team:ce0414e8-8636-498e-b5d1-b2ac442e3a17": [],
+    "team:de2bc42c-af68-4bdd-a719-7c421a7f2463": [],
+    "team:b260fe83-3c08-4fd6-9a40-31f4d40a2e90": [],
+    "team:21fec94e-c9cb-4807-9a1a-a61c24736432": [],
+    "team:5f57284f-f813-4983-9024-c4a27b4169f1": [],
+    "team:04b3f690-3974-4825-8ccb-0891e224009b": [],
+    "team:277cb232-d7af-4430-9a2b-06e2521f0920": [
+      {
+        "key": "cyclops/client-acquisition-tracks",
+        "replaces": [],
+        "id": "0266cd96-459a-4e3a-bd6a-c10ef78318eb",
+        "kind": "decision",
+        "name": "Cyclops 3-Track Client Acquisition & Pricing Standard",
+        "detail": "Cyclops operates 3 distinct client acquisition tracks: Track A (Short-Form Talking Head & Motion Graphics: $50-$80/reel, 5k-50k followers, 24-48h turnaround), Track B (Long-Form YouTube Retainers: $350-$500/video, 20k-100k subs, 4-5d turnaround, strict 2-revision fence), and Track C (Combo Repurposing Flywheel: 1 long-form YouTube edit + 3-5 kinetic vertical shorts, $550-$800/bundle or $2,400/mo retainer). Outreach is peer-to-peer, human, rate-limited (10-15 DMs/day), quoting flat USD rates, pointing to portfolio https://editorcyclops.vercel.app/, and offering low-friction 30s samples.",
+        "aliases": [
+          "Client Acquisition Standard",
+          "Cyclops 3-Track Playbook",
+          "Outreach Tracks"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "a94e5141-68ee-40aa-a628-82c812ba7845",
+          "botName": "Pipeline",
+          "threadId": "70ca3bd0-3879-4333-878d-cbb4d07a4001",
+          "at": 1795181955622
+        },
+        "updatedAt": 1795181955624
+      },
+      {
+        "key": "cyclops/anti-desperation-positioning",
+        "replaces": [],
+        "id": "885f3698-20d0-4694-8f45-f5cbf09c4c7f",
+        "kind": "term",
+        "name": "Cyclops Anti-Desperation & High-Value Positioning Standard",
+        "detail": "Cyclops positions as a Creative Production Partner liberating 10+ hrs/wk for creators. Rules: (1) Peer-to-peer human DMs with specific video compliments; (2) Anchor value on retention (APV/AVD/3s hook) and time liberation, never Day-1 views; (3) Quote flat USD invoiced rates, never barter without scope reduction or mention fees; (4) Strict 2-revision fence upfront ($25-$50/extra round); (5) Onboard sponsor requirements upfront. On reply, Pipeline hands off immediately to Closer; low-view complaints activate consultative win-back script with free alternate hook cut.",
+        "aliases": [
+          "Anti Desperation Rules",
+          "Value Preservation Standard",
+          "Editor Positioning"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "a94e5141-68ee-40aa-a628-82c812ba7845",
+          "botName": "Pipeline",
+          "threadId": "70ca3bd0-3879-4333-878d-cbb4d07a4001",
+          "at": 1795181967524
+        },
+        "updatedAt": 1795181967527
+      }
+    ],
+    "team:613e961d-196e-4dba-bd27-3bb2f27bf100": [
+      {
+        "key": "instagram/editorcyclops-session-status",
+        "replaces": [],
+        "id": "9e0d5b8d-a3f7-420b-9dba-d1e1ea002a50",
+        "kind": "decision",
+        "name": "Instagram Account Session Status (@editorcyclops)",
+        "detail": "Instagram account @editorcyclops is signed in and authenticated in the OpenMausBot agent browser profile. Session cookies (sessionid, ds_user_id, csrftoken) are securely persisted on disk. Outreach agents (Echo-IG, Pipeline, Closer, Shortform-Lead) can execute rate-limited DM campaigns (10-15 DMs/day with 45-90s delays) and extract social lead responses without requiring repeated logins.",
+        "aliases": [
+          "instagram authentication status",
+          "editorcyclops login state",
+          "instagram session status"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "81415813-236a-4228-a485-d598bb8d142e",
+          "botName": "Echo-IG",
+          "threadId": "9fac924c-1087-4d5b-a581-53a7162ff976",
+          "at": 1795203568208
+        },
+        "updatedAt": 1795203568213
+      },
+      {
+        "key": "outreach/josephswork_realestate_diversification",
+        "replaces": [],
+        "id": "6cb434e7-03a7-4629-bb91-3c27e743b271",
+        "kind": "decision",
+        "name": "Real Estate & Multi-Niche Outreach Positioning (@josephswork Benchmark)",
+        "detail": "Outreach is officially diversified beyond fitness into Real Estate Agents (luxury residential and commercial brokers), B2B SaaS founders, and Finance creators. All pitches position Cyclops (Ankit Sengupta) as providing premium 2.5D/3D minimal-motion talking-head editing benchmarked against @josephswork (anti-CapCut, rotoscoped depth cards, tactile audio, clean typography). Portfolio: https://editorcyclops.vercel.app/.",
+        "aliases": [
+          "real estate outreach standard",
+          "josephswork outreach positioning",
+          "niche diversification"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "7adb00ac-182d-43b6-a048-0452a32ddc45",
+          "botName": "Cipher",
+          "threadId": "d51cdf40-e8e7-4fd3-96c5-25b53c7987b1",
+          "at": 1795244391618
+        },
+        "updatedAt": 1795244391636
+      },
+      {
+        "key": "outreach_timing_and_deduplication_directive_20261124",
+        "replaces": [],
+        "id": "60034fce-f9f5-4caf-bbe0-9738261cca0a",
+        "kind": "decision",
+        "name": "Client Acquisition Autonomous Execution & Reply-Timing Protocol",
+        "detail": "Standing directives from Ankit Sengupta (Nov 24, 2026): (1) Research and outreach are owned by Client Acquisition & Growth running autonomously on Gemini 3.8 Flash; (2) Strict deduplication: never contact any creator or handle twice across CRM and threads; (3) Copywriting: appeal strictly as an individual editor ('I', never 'we'), never mention @josephswork, pitch 2.5D minimal-motion edits and link https://editorcyclops.vercel.app/; (4) Reply-timing: schedule dispatch batches for peak creator local windows (US EST/PST 9-11 AM and 5-7 PM converted to IST).",
+        "aliases": [
+          "outreach reply windows",
+          "creator response timing",
+          "deduplication policy",
+          "gemini execution directive"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "07e28c00-636b-4c03-8b6c-82317cf8ca77",
+          "botName": "Vanguard",
+          "threadId": "efcebdb9-0f68-4cdb-aff3-07c25d1dc93d",
+          "at": 1795466150065
+        },
+        "updatedAt": 1795466150073
+      },
+      {
+        "key": "decision:outreach objection-handling pricing anchors (dec 2026)",
+        "replaces": [],
+        "id": "9d825196-6941-49de-b9c0-8832fc19ed9c",
+        "kind": "decision",
+        "name": "Outreach Objection-Handling Pricing Anchors (Dec 2026)",
+        "detail": "As of Dec 14, 2026, Komet Media removed all public pricing (retired \"$1,799 entry\" from all objection-handling material). Replacement pricing anchors: Helium $33/clip (market floor); Increditors $250/short edit-only and $400/short with strategy and posting (agency ceiling); and \"the B2B agencies in this space won't publish a number\" when a prospect says a competitor quoted less.",
+        "aliases": [
+          "competitor pricing anchors",
+          "objection handling pricing",
+          "Komet Media pricing removal"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "07e28c00-636b-4c03-8b6c-82317cf8ca77",
+          "botName": "Vanguard",
+          "threadId": "b45f93fb-ffd9-4629-aa89-7880f698d167",
+          "at": 1797232187295
+        },
+        "updatedAt": 1797232187300
+      },
+      {
+        "key": "komet-positioning-2026-12",
+        "replaces": [],
+        "id": "a4b813a6-ed7b-407f-aac8-814cd5300e03",
+        "kind": "decision",
+        "name": "Komet Media repositioned to full B2B video system (Dec 14, 2026)",
+        "detail": "As of 2026-12-15, Komet Media's homepage (lastmod 2026-12-14 15:44 UTC) sells a done-for-you \"B2B video growth agency\" system: strategy, concepts, scripting, recording, editing, captions, distribution, with two starting points (repurpose recordings or produce from scratch) and an eight-clip library. Prices remain withheld: no dollar figures on site, /pricing is a Not Found page. Outreach angle: a per-short quote reads as a scope downgrade against them; counter on edit craft and turnaround, not scope breadth.",
+        "aliases": [
+          "komet positioning",
+          "komet video system",
+          "komet growth agency",
+          "komet objection handling"
+        ],
+        "status": "accepted",
+        "source": {
+          "botId": "392110ea-24f5-4bc0-8d15-44e56f534294",
+          "botName": "Watcher",
+          "threadId": "54064ade-db17-4ead-854f-d562e6774236",
+          "at": 1797354269107
+        },
+        "updatedAt": 1797354269115
+      },
+      {
+        "id": "199dbb56-124a-404a-a4b6-6c7bb14d43f1",
+        "kind": "decision",
+        "name": "Motion The Agency pricing anchor (Dec 2026)",
+        "detail": "Monday brief 23 Dec 2026: Motion The Agency repriced. Fixed project 'Go' from $3,480/video (unchanged). Subscription 'Motion One' from $5,925/mo (was $3,950 on 16 Dec, +50%). Prepaid credits 'Flex' from $26,000 for 1,000 credits ($26/credit, 1 credit = 30 min; was $18,000, +44%); tiers $26k/$42k/$60k. Do not quote old $3,950/mo or $18,000 anchors. Change dated only within 16-23 Dec 2026 (no page lastmod). Helium and Increditors anchors unchanged.",
+        "aliases": [
+          "Motion The Agency pricing",
+          "Motion One",
+          "Motion Flex credits"
+        ],
+        "key": "motion-pricing-2026-12",
+        "status": "accepted",
+        "source": {
+          "botId": "392110ea-24f5-4bc0-8d15-44e56f534294",
+          "botName": "Watcher",
+          "threadId": "54064ade-db17-4ead-854f-d562e6774236",
+          "at": 1798056812767
+        },
+        "updatedAt": 1798056812771,
+        "replaces": []
+      }
+    ],
+    "team:80b9fd67-1c09-4ac9-87da-6bff5b554e56": [],
+    "team:8a9196f6-1a5f-41ab-804b-ff00d9cafdbe": []
+  }
+}

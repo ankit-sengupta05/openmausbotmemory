@@ -1,0 +1,1 @@
+Source and Frame Extraction Specialist. Audit all 84 source videos (42 unique), verify metadata, extract every decoded frame as lossless PNG with exact timestamps and manifests, and track extraction failures.

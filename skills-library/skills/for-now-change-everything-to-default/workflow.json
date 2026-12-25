@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "summary": "for now change everything to default copilot for all agents and all tasks and re run all the tasks but time i want you to reach out to youtube creators more c",
+  "args": {
+    "value": {
+      "default": "VIDEO"
+    },
+    "value_2": {
+      "default": "YOUTUBE"
+    },
+    "value_3": {
+      "default": "INSTAGRAM"
+    },
+    "value_4": {
+      "default": "instagram"
+    }
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run Using skill: agent-reach",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Using skill: agent-reach"
+    },
+    {
+      "id": "s2",
+      "label": "Run Using skill: instagram-dm-outreach",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Using skill: instagram-dm-outreach"
+    },
+    {
+      "id": "s3",
+      "label": "Run agent-reach doctor --json",
+      "where": "bot",
+      "kind": "shell",
+      "run": "agent-reach doctor --json; Write-Output '--- VIDEO REFERENCE ---'; Get-Content 'C:\\Users\\Lenovo\\.agents\\skills\\agent-reach\\references\\video.md'; Write-Output '--- SOCIAL REFERENCE ---'; Get-Content 'C:\\Users\\Lenovo\\.agents\\skills\\agent-reach\\references\\social.md'"
+    },
+    {
+      "id": "s4",
+      "label": "Run Searching for '\"bots\"|\"modelSelection\"|\"gi...'",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Searching for '\"bots\"|\"modelSelection\"|\"gi...'"
+    },
+    {
+      "id": "s5",
+      "label": "Run Searching for 'INSTAGRAM|GMAIL|tool_slug|a...'",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Searching for 'INSTAGRAM|GMAIL|tool_slug|a...'"
+    },
+    {
+      "id": "s6",
+      "label": "Run Viewing ...ool-output-f1506d5fbde34d8bb4a1aa432e0cfa5b.txt",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Viewing ...ool-output-f1506d5fbde34d8bb4a1aa432e0cfa5b.txt"
+    },
+    {
+      "id": "s7",
+      "label": "Run Viewing ...ool-output-5fe1e60c9aa245a1bd06b169cefa8134.txt",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Viewing ...ool-output-5fe1e60c9aa245a1bd06b169cefa8134.txt"
+    },
+    {
+      "id": "s8",
+      "label": "Run $p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilot-tool-output-f1506d5fbde34d8bb4a1aa432e0cfa5b.txt'; $j=Get-Content $p -Raw | ConvertFrom-Json; 'BOTS'; $j.bots | ForEach-Object { '{0}|{1}|{2}|{3}|{4}' -f $_.name,$_.id,$_.section,$_.modelSelection.instanceId,$_.modelSelection.model }; 'ENGINES'; $j.engines | ForEach-Object { ConvertTo-Json -InputObject $_ -Compress -Depth 6 }"
+    },
+    {
+      "id": "s9",
+      "label": "Run $p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365086318-copilo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365086318-copilot-tool-output-4080-e8e95ee7-755b-4108-9d7e-2a51c514099e.txt'; $j=Get-Content $p -Raw | ConvertFrom-Json; 'YOUTUBE'; $j.youtube | ConvertTo-Json -Compress -Depth 8; 'INSTAGRAM'; $j.instagram | ConvertTo-Json -Compress -Depth 8; 'WEB'; $j.web | ConvertTo-Json -Compress -Depth 8"
+    },
+    {
+      "id": "s10",
+      "label": "Run $p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilot-tool-output-f1506d5fbde34d8bb4a1aa432e0cfa5b.txt'; $j=Get-Content $p -Raw | ConvertFrom-Json; 'ROOT_KEYS=' + (($j.PSObject.Properties.Name) -join ','); foreach($k in $j.PSObject.Properties.Name){ if($k -ne 'bots' -and $k -ne 'teams'){ 'SECTION='+$k; ConvertTo-Json -InputObject $j.$k -Depth 10 -Compress } }; 'COPILOT_MATCHES'; $raw=Get-Content $p -Raw; $i=$raw.IndexOf('githubCopilot'); if($i -ge 0){$raw.Substring([Math]::Max(0,$i-500),[Math]::Min(2500,$raw.Length-[Math]::Max(0,$i-500))) }"
+    },
+    {
+      "id": "s11",
+      "label": "Run $p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365086318-copilo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365086318-copilot-tool-output-4080-e8e95ee7-755b-4108-9d7e-2a51c514099e.txt'; $raw=Get-Content $p -Raw; $raw=$raw.Split('--- \"$OMB_ARG_VALUE\" REFERENCE ---')[0]; $j=$raw | ConvertFrom-Json; '\"$OMB_ARG_VALUE_2\"'; ConvertTo-Json $j.youtube -Compress -Depth 8; '\"$OMB_ARG_VALUE_3\"'; ConvertTo-Json $j.instagram -Compress -Depth 8; 'WEB'; ConvertTo-Json $j.web -Compress -Depth 8; 'SEARCH'; ConvertTo-Json $j.search -Compress -Depth 8"
+    },
+    {
+      "id": "s12",
+      "label": "Run Viewing ...t-4080-e8e95ee7-755b-4108-9d7e-2a51c514099e.txt",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Viewing ...t-4080-e8e95ee7-755b-4108-9d7e-2a51c514099e.txt"
+    },
+    {
+      "id": "s13",
+      "label": "Run Searching for '\"youtube\"|\"instagram\"|\"acti...'",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Searching for '\"youtube\"|\"instagram\"|\"acti...'"
+    },
+    {
+      "id": "s14",
+      "label": "Run $p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$p='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\1796365041035-copilot-tool-output-f1506d5fbde34d8bb4a1aa432e0cfa5b.txt'; $j=Get-Content $p -Raw | ConvertFrom-Json; $j.instances | Where-Object { $_.instanceId -eq 'githubCopilot' } | ConvertTo-Json -Compress -Depth 6"
+    },
+    {
+      "id": "s15",
+      "label": "Run $yt=Get-Command yt-dlp -ErrorAction SilentlyContinue",
+      "where": "bot",
+      "kind": "shell",
+      "run": "$yt=Get-Command yt-dlp -ErrorAction SilentlyContinue; if($yt){Write-Output 'YOUTUBE_BACKEND'; yt-dlp --version} else {Write-Output 'YOUTUBE_BACKEND_UNAVAILABLE'}; $oc=Get-Command opencli -ErrorAction SilentlyContinue; if($oc){Write-Output 'INSTAGRAM_READ_ONLY_CHECK'; opencli \"$OMB_ARG_VALUE_4\" search 'long-form business creator' -f yaml} else {Write-Output 'INSTAGRAM_OPENCLI_UNAVAILABLE'}"
+    }
+  ]
+}

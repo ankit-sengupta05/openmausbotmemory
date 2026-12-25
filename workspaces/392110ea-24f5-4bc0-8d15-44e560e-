@@ -1,0 +1,225 @@
+# Daily Market Trends & Viral Audio Radar — 18 Dec 2026
+
+**Observation window:** Fri 18 Dec 2026, 14:31–15:17 IST (panel grids 14:31–15:14; on-page metadata and audio pages 14:40–15:17); evening addendum (section 8) re-read 19:41–20:05 IST
+**Surface:** Instagram, signed in as @editorcyclops (built-in browser); YouTube Shorts read signed out in the same browser first time.
+**Method:** all four fixed panels read via profile Reels grids — now 34 accounts after widening (Fitness 14, SaaS 7, Business 8, Productivity 5; 28 before) — plus on-page metadata (`clips_metadata`: likes, comments, taken_at, caption, music / original-sound ids) for ~55 reels across panel and candidate accounts, four audio pages, and a YouTube Shorts feed + four Shorts searches with eight Shorts opened. Grid counts are *levels*, not growth. A delta is claimed only where the **same shortcode** was read on 17 Dec (morning report or evening addendum) and 18 Dec. `*` marks a tile whose metadata date is months/years older than the read (archive/pin tile) — never current reach.
+**Confidence:** HIGH = same post read twice or caption/metadata read directly · MEDIUM = one level read · LOW = single unverified read.
+
+---
+
+## 1. Top signal (HIGH) — licensed audio breaks the "all original" read: 6 of the 8 @nathanbarry reels opened carry licensed tracks
+
+For ten days this radar read only original audio on every sampled panel reel. Today **@nathanbarry** (SaaS, 17.2K) is the first panel account where licensed music is the norm: of the 8 reels on his grid I opened metadata for, **6 carry a licensed track and 2 are original audio**. His newest tile (`DhDnHdJAWrF`, 3,951 views) was also opened and is original audio — 9 of 12 tiles read in total, 3 older tiles unread.
+
+| Shortcode | Posted (IST) | Track | Artist | Audio cluster | Audio page | Trending flag | Grid views today | Likes / comments |
+|---|---|---|---|---|---|---|---|---|
+| `DhBfihxgc7a` | 17 Dec 02:15 | Climbing to the Top | Penny Sound | 2706088149778975 | 10K reels | false | 20.1K | not re-read on page |
+| `DhBG_yQgIgQ` | 16 Dec 22:40 | lost in the fire (instrumental) | no/vox, Piano Covers Tazzy, Tazzy | 1402530461318864 | 264K reels | false | 4,191 | 32 / 3 |
+| `Dg-hCywAO5J` | 15 Dec 22:30 | — original audio — | @nathanbarry | — | — | — | 13.6K | 135 / 8 |
+| `Dg7982QgHfh` | 14 Dec | Hold The Moment | Giulio Cercato | 1718822456478818 | not read | false | 5,025 | 115 / 7 |
+| `Dg5eScXgJ4o` | 13 Dec | You're on Your Own, Kid (Instrumental) | Lo-Fi Dreamers | 327949640094208 | not read | false | 1,125 | 30 / 9 |
+| `Dg2yotIgmK7` | 12 Dec | — original audio — | @nathanbarry | — | — | — | 2,852 | 26 / 8 |
+| `Dg0RQ6rgfxU` | 11 Dec | Hold The Moment | Giulio Cercato | 1718822456478818 | not read | false | 2,001 | 27 / 6 |
+| `DgyO1hOyxL7` | 10 Dec | Bejeweled (Karaoke Instrumental) | SingYourHeartOut | 293233176735543 | not read | false | 1,666 | 51 / 12 |
+| `DhDnHdJAWrF` (newest) | 17 Dec 22:00 | — original audio — | @nathanbarry | — | — | — | 3,951 | 75 / 5 |
+
+- **What the audio pages show:** both reels using the two newest tracks sit on widely used sounds — "Climbing to the Top" is on **10K reels** and "lost in the fire (instrumental)" on **264K reels** — and both pages expose grids of other reels at high levels ("lost in the fire" top tiles 558K, 190K, 148K, 142K, 109K, 84.8K; "Climbing to the Top" 47.8K, 45.3K, 20.7K, 15.1K, 13.7K). Creator names for those reels could not be fetched (connection timeouts), so they are counted only as audio-page tiles.
+- **It is not a trending-flag play.** `is_trending_in_clips` is **false** on both tracks above and on the other licensed reels checked. The tracks are popular catalogue instrumentals, not flagged trend sounds.
+- **The style is a soft bed under a long story caption.** Every track here is a calm instrumental / karaoke bed (piano, lo-fi, cinematic). The captions are long educational or story paragraphs (e.g. `DhBG_yQgIgQ`: "There's one question that can tell you how likely AI is to replace your job…"; `DhDnHdJAWrF`: a Joseph Nguyen self-publishing story). Views on his grid are mixed (1.1K–20.1K), so the audio alone is not a reach claim.
+- **Same pattern outside the panel:** new Fitness candidate @buffdudes' 15 Dec reel `Dg8pYq5vdJG` (48.2K, 806 likes / 16 comments) uses **"Physical (Remastered 2021)" — Olivia Newton-John** (cluster 437366026736285, audio page **47K reels**, trending false); its newest reel `DhDsS20MPAF` (41.6K, 17 Dec 22:47) is its own original audio.
+- **The only `is_trending_in_clips: true` track I read today was outside the panel:** Kanye West — "Runaway (feat. Pusha T)" (cluster 290284018540936, audio page **1.3M reels**, top tiles 672K, 245K, 232K) on a live Reels-feed sample, `DhEBSduRsMk` by @sam_scherr (a Premiere Pro glow tutorial, 1,152 likes / 10 comments, posted 18 Dec 01:49 IST). One feed sample, not a niche account — recorded, not treated as a panel trend.
+
+### Second signal (HIGH) — the keyword rotation is now a per-account production line, and comment-to-like ranges from 14% to 181% on the same offer
+
+| Account | Posted (IST) | Shortcode | Keyword → asset | Views | Likes | Comments | Comments ÷ likes |
+|---|---|---|---|---|---|---|---|
+| @nick_saraev | 18 Dec 13:12 | `DhFPY3lA3Xq` | MUSE → try Meta's New Muse 2 on Higgsfield | 17.5K | 308 | 128 | 42% |
+| @nick_saraev | 17 Dec 20:16 | `DhAncJEg_RI` | DECK → free Claude tool that does consulting projects | 168K | 1,772 | **3,210** | **181%** |
+| @nick_saraev | 17 Dec 11:30 | `DhCfA4hBmlG` | OPEN → free open-source Skydive alternative | 289K | 5,107 | 5,041 | 99% |
+| @nick_saraev | 15 Dec 21:20 | `Dg-Y2g9hRDi` | FAST → free tool cutting Claude Code token usage | 130K | not re-read | not re-read | — |
+| @danmartell | 18 Dec 06:31 | `DhEhln_ByZM` | AI → free AI Freedom Workshop, 16 Jan | 29.2K | 578 | 91 | 16% |
+| @danmartell | 18 Dec 02:31 | `DhEGF2-hLB0` | AI → same workshop, same link | 82.6K | 2,561 | **2,266** | **88%** |
+| @danmartell | 17 Dec 02:32 | `DhBhVstBoR-` | AI → same workshop | 73.3K | 617 | 166 | 27% |
+| @danmartell | 16 Dec 00:33 | `Dg-vBxgOkdn` | AI → same workshop (+ deadline line) | 510K | 4,995 | 723 | 14% |
+| @gregisenberg | 18 Dec 03:30 | `DhEMlDjsZNk` | AEO → free OpenAEO tool on GitHub | 31.3K | 233 | 82 | 35% |
+| @gregisenberg | 17 Dec 00:28 | `DhBTNXpRSlg` | BRAIN → link (caption is only `Comment BRAIN`) | 20.8K | 153 | 76 | 50% |
+
+- **Same account, same keyword, same offer, four hours apart:** @danmartell's `DhEGF2-hLB0` (02:31 IST) converted comments at **88.5% of likes** (2,266 / 2,561) while `DhEhln_ByZM` (06:31 IST) sits at **15.7%** (91 / 578) with the identical caption opening. The keyword and offer are identical; the edit/caption package is the difference. Do not quote an account-level comment ratio.
+- **@nick_saraev's DECK reel is the first read where comments nearly double likes (1.81×)**; the previous record was OPEN at 101% intraday → 99% now (comments 5,041 / likes 5,107). Comment-to-like and views rank differently on the same account: OPEN has 289K views to DECK's 168K, while DECK has the higher comment ratio.
+- **The non-keyword ceiling still stands:** @danmartell's no-CTA SKYDIVE reel `DhA4exGAapY` reads 350K views / 10,018 likes / 201 comments today — 4.2× the views and 4.5× the likes of his best keyword reel (`DhEGF2-hLB0`). Keyword = comment engine, not reach engine, unchanged.
+
+---
+
+## 2. Audio read (panel HIGH for metadata; YouTube LOW/single-surface)
+
+**Instagram panel:** of every panel account read today, only @nathanbarry's reels show licensed music (table above). Everything else opened on the 34-account panel is original audio or another creator's original audio — e.g. new Fitness candidate @athleanx's newest reel `DhCUAGBxjJN` (185K) carries `original_sound_info` credited to **@cristianap__**, not to @athleanx. "Original audio" therefore does not always mean the poster's own sound.
+
+**Audio pages checked (HIGH for the page text; one surface, no prior read, so levels only):**
+
+| Track | Artist | Audio cluster | Reels on page | Trending flag | Seen on |
+|---|---|---|---|---|---|
+| Climbing to the Top | Penny Sound | 2706088149778975 | 10K | false | @nathanbarry `DhBfihxgc7a` (20.1K) |
+| lost in the fire (instrumental) | no/vox, Piano Covers Tazzy, Tazzy | 1402530461318864 | 264K | false | @nathanbarry `DhBG_yQgIgQ` (4,191) |
+| Physical (Remastered 2021) | Olivia Newton-John | 437366026736285 | 47K | false | @buffdudes `Dg8pYq5vdJG` (48.2K) — candidate account |
+| Runaway (feat. Pusha T) | Kanye West | 290284018540936 | 1.3M | **true** | @sam_scherr `DhEBSduRsMk` — Reels-feed sample, not panel |
+
+**YouTube Shorts — read for the first time today (LOW; signed out, single surface, no before/after):**
+
+- The signed-out `youtube.com/shorts/` feed autoplayed generic Indian entertainment: @BBTakMedia "Bigg Boss 20 Gets Its Top 5!" (164K views) with **"Run Down The City - Monica"** (Shashwat Sachdev, Reble, Asha Bhosle, R.D. Burman & Majrooh Sultanpuri); @Mindovashorts "Strangers With Big Hearts" (420K) with **"Love Me Not · Ravyn Lenae"**; @Juvkken acapella clip (306K, no music label, original).
+- Shorts search for `fitness coach shorts` → opened: @Starboy_camair "Insane #shoulderworkout" (2.2K views) with **"MONTAGEM - VAI VAI (SLOWED + REVERB) · PHOROMANE"**; @BollywoodHungama #kritisanon workout clip (273) with **"The Humma Song (From \"OK Jaanu\")"** (A.R. Rahman, Badshah, Tanishk Bagchi, Shashaa Tirupati & Jubin Nautiyal); @The_iron_leg fitness-journey clip (467) with **"Aeroplane (From \"Think Indie\") · Paal Dabba"**; @imKamalchhetry "Lat Pulldown Mistakes" (90, marked "Earns commission", no music line).
+- Shorts search for `business tips shorts` / `saas founder shorts` → opened: @DominatingMotivation "Elon Musk Advice to Young Entrepreneurs" (**168K views**, 2,701 likes on the Short page — search listing showed 4.2M for a different compilation tile) with **"Original Sound (Contains music from: Way Down We Go · KALEO)"**; @rawthread0 "He was building B2B SaaS at just 14 @baileypumfleet" (4 likes / 1 comment) with **"Memory Reboot (Slowed) · VØJ & Narvent"**; @Yeah_Clips_yt "Nariyal Wale Ki Secret Business Trick" (no count shown) with **"Golden Brown · The Stranglers"**.
+- **Net YouTube:** the surface is now readable, but what it served signed-out is generic Indian entertainment/podcast-repost Shorts with low, scattered counts and licensed or slowed-phonk beds. These are single-surface samples only — **no YouTube sound is called trending, gaining momentum or niche-relevant today.**
+
+---
+
+## 3. Niche panel reads (levels only, newest first, * = archive/pin tile verified by metadata date)
+
+**Panel widening today (6 new accounts, all read on first probe):**
+- Fitness + **@athleanx** (2.3M; strength / physical-therapy coach, 12 tiles) and + **@buffdudes** (236K; bodybuilding brothers, 12 tiles)
+- SaaS + **@lennyspodcast** (33.3K; product/PM podcast clips, 12 tiles)
+- Business + **@sahilbloom** (1M; habits/entrepreneurship, 12 tiles) and + **@grantcardone** (5.2M; sales training, 12 tiles — readable now after the 17 Dec page error)
+- Productivity + **@dailystoic** (3.4M; Stoic daily-content brand, 12 tiles)
+
+Probed and held back: @russellbrunson (1.4M, 12 tiles readable), @theminimalists (1.5M, 12 tiles readable but no dates/shortcodes yet; several 4.9M–57.4M tiles likely archive), @sarahs_day (1.2M readable but a cookbook/food creator — off-angle for the coach panel), @leanbeefpatty (5.2M, counts not exposed in grid text). Rejected (page unavailable / private / wrong account / too small): @kylepoyar, @lennyrachitsky, @thesamparr, @hnshah (1,054), @robwalling (264), @jasonfried (85), @dhh (private), @tferriss (27), @sama (private), @stephsmithio (private), @nocodedevs (0), @starterstory (44), @aiadvantage (559), @bentossell, @brianbalfour (441), @tibo_maker (237), @andrewchen (0 posts), @marc_louvion, @arvidkahl (1,047), @dannypostmaa (393, private), @thepatwalls (1,042), @nathanmccallum, @betterideas (3 tiles only), @thomasfrank, @bretcontreras (private).
+
+### Fitness — 14 accounts (13 readable; @shaadiefit excluded, 6th unreadable run)
+
+| Handle | Followers | Grid levels (newest first; shortcode count where read) |
+|---|---|---|
+| @grover.fitness | 449K | DhAwDRUzCJz 25.9K · Dg-W8Boz3FT 27.8K · DgxSHXHz6NY 49.1K · Dgc_qRPT0N6 29.6K · DgX0QZkztTk 58.8K · DgQFNeuzt-L 23K · DgIK8t-zAl8 23K · DgF2QHrzQTj 42.6K · Df4o4tuTJ-Y 65.1K · Dfr5AlDTNv5 55.3K · DfUet-zzmZy 161K · De4UI6lz1ya 62.7K |
+| @newgencoaching | 33.5K | DJo9SFMKtz9 2.3M* · DIg3VwXstO0 73.2K* · C-YGFngt74x 64.9K* · Dg4u2xTRv3U 2,660 · Df2NDRepJCt 3,424 · DgKiKjUJlSQ 6,093 · DgKpGyOp11F 7,850 · Df9idhcRbPx 9,286 · Df_iXJNJotm 3.5M* · DfzhSJVpd-q 23.9K · DftkOFUpAEQ 16.3K · Dfmidp8pvsz 12.2K |
+| @benbrayy_newgen | 145K | DgvDm3ZK696 19.8K · Df-QBU9S2ao 214K · DfpppRrSftq 259K · Dftuh07Sr5A 135K · DfkSTAkSxlu 19.3K · DfU1hwgyGsc 17K · DfNN-OzSKBl 39.8K · DeruwbDIrkT 32.1K · Dd4ZoBoIQmK 15.6K · Dd1n3KronRD 16.7K · DdraaNKoUBO 15.3K · DdmLtLtNzoo 24K |
+| @hypertrophycoach | 499K | C7ehk5Dxgvi 394K* · CpNoKFUDSgC 386K* · DhD4oodvAdz 38.8K · DhDdlw6hWT9 72.6K · DhA5HE5R00j 157K · Dg-vcEtgKFU 44.9K · Dg-TOzRiZEf 22.9K · Dg7veugv-Qi 59.6K · Dg5KhJtAZKG 127K · Dg2lGt4Tx5R 78.1K · Dg0AC6xT3qq 132K · Dgx3FX3ux3N 57.1K |
+| @zakkcolburn | 92.7K | DhD6Yj4o2j- 1,893 · DgxpYu8owSx 1,514 · DgnZDLBI9Gw 2,160 · Dgi6k2JoEmg 3,353 · DggIoQ7hJc4 1,985 · DgS8MBaB2Oa 1,394 · DgQG7OXR9ZL 1,799 · DgDsJVQIZTG 2,434 · Df7qvgOBOEa 1,770 · DfSQx2bxJ0d 1,633 · DewrTlcx_6w 2,114 · DeuF362RGe- 1,987 |
+| @brad.tran47 | 3,074 | DhE5NCNqQr- 790 · DhE2Ix7lXd7 192 · Dg23vAoRHGA 3,190 · DgvuhOSInop 1,019 · DgvT5HZBcHu 768 · DgsyVDcB9mG 1,069 · DgqiylIola4 2,733 · DgoOwCeIOPb 2,349 · DgoHw6WIKw6 816 · Dgn264TBsWv 1,219 · Dgg2UphhtHL 2,626 · DgfoRpNhEMu 3,492 |
+| @coachedbytanner | 30.1K | DhFSpeTphid 369 · Dg_t6nDhhgf 3,658 · Dg-8gSGBc8Q 1,912 · Dg9TrB3vpuP 3,072 · Dg83_nHyiHo 3,697 · Dg6y1lKBAzw 2,229 · Dg6He1wyopx 4,986 · Dg3__v5AZ_0 4,527 · DgzZfz-hVva 5,751 · Dgw4_6LOcQx 7,440 · DgvjEtfhoN8 6,981 · Dgt--zwOW5s 7,139 |
+| @jeffnippard | 4.1M | C9FQ-W1OJtc 35.3M* · C2SYZAtOSBX 8.3M* · DgqMH45BeGB 1.5M · Df0ODdDMiQj 6.7M · DfiImYMPEet 2.5M · DfK1cmFstcB 7.5M · DdrIvcZscoY 1.7M · Dc_T_IZs3IG 3.4M · Dcv5u1rsr8W 4M · DcMBZmIsEPy 3.2M · DblKL6dMylk 2.7M · DafsRzZMOsq 2.4M |
+| @drmikeisraetel | 1.2M | DhD9Ax3CAMM 47K · DhDqmfVT7Ql 21.2K · DhDN7M8tEI1 49.3K · DhBZxCMBpuQ 46.3K · DhBFzP6BGiW 55.2K · DhAlIZ2q2hr 216K · Dg_axgat4SP 179K · Dg_NH-NozQG 55.3K · Dg-BpTwRCDP 26.1K · Dg793ibB_mK 39K · Dg7iaVyPdxH 268K · Dg7epq-xyzE 53.6K |
+| @biolayne | 1.2M | DhDvd-htSJX 52.3K · DhBFu1KSct3 47K · Dg-uw7ES3Ba 45.7K · Dg8BX3jSn_B 47.3K · Dg5Wfd3B7E- 40.3K · Dg2s2y8BRBr 171K · Dg2fEBZt6as — · Dg0RCKShTul 332K · DgxwDgDN0Qo 134K · DgvIxKnBUtF 60.3K · Dgs66_qyFe4 293K · Dgsi2tghJO9 28.1K |
+| @megsquats | 609K | C5EKWgPAkuF 2.6M · C_ghGjjpEkC 2.3M · DgtqmUlxxQQ 101K · Dgu3cyYpMNp 441K · DgqJy_XhiV7 505K · Dgioq12Jk1_ 75.3K · DgfzrVfuzxF 250K · Df1I4xpuF2t 59.2K · DgIcWDvRrI2 75.1K · DgO7SkgueSF 124K · Dg6ZtARFKX 683K · Df6Ci32ui_k 391K |
+| @athleanx (new) | 2.3M | DhCUAGBxjJN 185K · DgmAfG7xO6L 413K · Dgg27gexE9F 180K · Dfv5IlCxJFX 545K · Dflo6zJxgkf 308K · DfTLPimxz5- 145K · Dez7wn3ySu0 386K · DedL5caxmGc 309K · DeLU4tiRE7f 211K · DdnYsgkN4rL 348K · DdF58bXxOBm 226K · DcsKztptVj4 291K |
+| @buffdudes (new) | 236K | Cx_HiVdg-DQ 14.1M* · DBxconqJg7G 9.7M* · C9nmmuGSdg4 7.5M* · DhDsS20MPAF 41.6K · Dg8pYq5vdJG 48.2K · Dg5wvo2v6Jl 168K · Dg3IbTTSGcn 139K · DgqFhN6SVG1 27.3K · DgYOGYVyuF_ 22.4K · DfnCgorxm48 59.1K · DfV2HEuBZre 87K · DfTWoRfvppx 769K |
+| @shaadiefit | 152K | Excluded — grid still exposes no reel links/counts (6th run) |
+
+**Fitness same-shortcode deltas, 17→18 Dec (HIGH where shortcode matched):** @newgencoaching `Dg4u2xTRv3U` 2,338 → 2,660; `Df2NDRepJCt` 3,195 → 3,424; `DgKiKjUJlSQ` 5,811 → 6,093; `DgKpGyOp11F` 7,662 → 7,850; `Df9idhcRbPx` 9,150 → 9,286 (pinned tiles excluded). @benbrayy_newgen `DgvDm3ZK696` 19.3K → 19.8K; others +0–1K. @grover.fitness flat (25.8K → 25.9K, 27.7K → 27.8K, 49.1K → 49.1K). @megsquats `DgtqmUlxxQQ` 95.4K → 101K, `Dgu3cyYpMNp` 429K → 441K, `DgqJy_XhiV7` 497K → 505K, `Dgioq12Jk1_` 74.7K → 75.3K, no new post. @brad.tran47 two new reels (`DhE5NCNqQr-` 790, `DhE2Ix7lXd7` 192); carried tiles each +7–53 (`Dg23vAoRHGA` 3,137 → 3,190, `DgfoRpNhEMu` 3,489 → 3,492). @coachedbytanner new `DhFSpeTphid` 369 at top; every older tile carried up (e.g. 3,259 → 3,658; 2,778 → 3,072; 4,771 → 4,986; 7,320 → 7,440). @jeffnippard unchanged. @hypertrophycoach order changed vs 17 Dec (newer posts now at 38.8K / 72.6K) — levels only, no delta. @drmikeisraetel and @biolayne: all 12 top shortcodes differ from 17 Dec reads (new posting); levels only, no delta.
+**New-account notes:** @athleanx newest `DhCUAGBxjJN` (17 Dec 10:00 IST) 185K views, 2,391 likes / 35 comments (1.5%), original sound credited to third-party creator `cristianap__`. @buffdudes newest `DhDsS20MPAF` (17 Dec 22:47) 41.6K, 2,738 likes / 28 comments (1.0%), own original audio; the three 14.1M/9.7M/7.5M tiles are metadata-dated 2023–24 (archive tiles, not recent reach). No keyword CTA read anywhere in Fitness.
+
+### SaaS — 7 accounts
+
+| Handle | Followers | Grid levels (newest first; shortcode where read) |
+|---|---|---|
+| @gregisenberg | 161K | DhEMlDjsZNk 31.3K · DhBTNXpRSlg 20.8K · Dg8zkgAvQ28 18.8K · Dg8zkgkOY57 9,724 · Dg8zkfFBY6W 4,423 · Dg8zkgWRvr8 13.1K · Dg8GpLyx5fH 22.6K · Dgxs-ybR3sj 25.2K · Dgr93o2OZ7U 7,353 · Dgr94n6vuxW 10.4K · Dgr95lCBx-0 19.2K · Dgr93PvBRTi 7,092 |
+| @thejustinwelsh | 101K | DUB579Dkj8I 33.7K · CRsNjbYp5Nu 1,874, then tiles without counts — unchanged |
+| @nick_saraev | 791K | DRUbY-3D7ef 759K* · DSm-QQ_Dxh3 1M* · DhFPY3lA3Xq 17.5K · DhAncJEg_RI 168K · DhCfA4hBmlG 289K · DhA-2dzP7Rg 118K · Dg-Y2g9hRDi 130K · Dg9Xu1vv-ni 187K · Dg7zB_IhUOJ 29.6K · Dg4GwupvqeP 261K · Dg5N4yaheUC 149K · Dg4RkK6hER5 120K |
+| @liamottley | 47.1K | Dgg1xSESLpG 9,924 · Df-DjUhgcub 8,418 · Df7yGe-I5XM 15.5K · DfKMITUCgp3 20.3K · DfFgJlAEnE8 13.1K · DexApZHEUoB 14.1K · DeVj-Ijk9Eq 31.3K · DeM2nCtmhr2 13K · DeElpYsiX6Q 11.2K · DeCA3aoD4VT 17.7K · Dd-TxEgCYFr 14.1K · DdykBqIDUPi 10.8K |
+| @dickiebush | 27.4K | DDx-4qTKC-p 1M* · DChustNMgob 68.4K* · DCU2vKcKmFI 324K* · DhEhiMIBp7d 129 · DhEM5qhBTNk 232 · DhD4Uiphj6G 194 · DhDk4RXhxiA 212 · DhB8t50hMJp 295 · DhBoK-DBblU 339 · DhBUiwyNvHe 282 · Dg-pwxoNuKY 448 · Dg8CNzztCVs 291 |
+| @nathanbarry | 17.2K | DhDnHdJAWrF 3,951 · DhBfihxgc7a 20.1K (licensed) · DhBG_yQgIgQ 4,191 (licensed) · Dg-hCywAO5J 13.6K · Dg7982QgHfh 5,025 (licensed) · Dg5eScXgJ4o 1,125 (licensed) · Dg2yotIgmK7 2,852 · Dg0RQ6rgfxU 2,001 (licensed) · DgyO1hOyxL7 1,666 (licensed) · 3 older tiles unread |
+| @lennyspodcast (new) | 33.3K | DhEvPCzP2cw 2,441 · Dgu2hcLhP2J 2,674 · Dgu2gx_hxyJ 6,525 · DgqljUAPab0 5,411 · DgncvFwvnhs 1,192 · Dgk34JAPVQ8 2,203 · DgiFVs7PR7m 6,379 · DgfgkQuPtA5 1,745 · DgeAbVEviRn 5,547 · DgOdS8ov_hV 7,495 · DgIVY8avQH1 3,214 · DgGnna8PpAo 73.8K |
+
+**SaaS same-shortcode deltas, 17→18 Dec (HIGH):** @nick_saraev OPEN `DhCfA4hBmlG` 145K → **289K** views, likes 2,332 → 5,107, comments 2,582 → 5,041; `DhA-2dzP7Rg` 70.7K → 118K; FAST `Dg-Y2g9hRDi` 120K → 130K; `Dg9Xu1vv-ni` 177K → 187K; `Dg7zB_IhUOJ` 27.5K → 29.6K; `Dg4GwupvqeP` 246K → 261K; `Dg5N4yaheUC` 144K → 149K; `Dg4RkK6hER5` 117K → 120K. New on his grid: `DhAncJEg_RI` DECK 168K (1,772 / 3,210) and `DhFPY3lA3Xq` MUSE 17.5K (308 / 128). @gregisenberg BRAIN `DhBTNXpRSlg` 18.2K → 20.8K (153 / 76); the 14–15 Dec batch: 17.4K → 18.8K, 9,402 → 9,724, 3,981 → 4,423, 12.5K → 13.1K; older tiles +1–6%. New `DhEMlDjsZNk` 31.3K (233 / 82). @liamottley: same 12 shortcodes as 16 and 17 Dec — **no new post in ~3 days**; lead tile 9,797 → 9,924. @dickiebush: four new reels in ~9h (17 Dec 21:39, 18 Dec 00:30, 03:30, 06:30 IST), newest three 129–212; carried climbs 186 → 295, 255 → 339, 232 → 282, 411 → 448, 268 → 291. @thejustinwelsh unchanged. @nathanbarry: see audio table; newest `DhDnHdJAWrF` 3,951 (original, 75 / 5).
+**New-account note:** @lennyspodcast newest `DhEvPCzP2cw` (18 Dec 08:30 IST) 2,441 views, 58 likes / 3 comments, original audio, caption on Jeff Patton ("why the best PMs act like doctors, not waiters") with `#product #pm #ai #lennyspodcast`; whole grid sits in a 1.2K–7.5K band except one 73.8K tile. Product/PM clip source, not a reach account.
+
+### Business — 8 accounts
+
+| Handle | Followers | Grid levels (newest first; shortcode where read) |
+|---|---|---|
+| @hormozi | 5.3M | DXJzl3jySxZ 2M* · Ddii_P4BHns 5.3M* · DYGVdp0u-OI 2.7M* · DhEd55wuLss 55.8K · DhDxzNWIlnT 135K · DhBzwyrOhA3 372K · DhBJud8IiE8 220K · Dg_NC_7oAZ9 549K · Dg-jKvFuPng 309K · Dg8ucMYo4pj 335K · Dg7vDXyOk8f 218K · Dg6NSt0Ih1d 358K |
+| @garyvee | 12.5M | CfY6jCIgH-P 18.8M* · C7NZ42ZgrPz 3M* · ChdZ_3UALgB 6.6M* · DhEgf6ZMMHk 245K · DhCPJzpv9Ki 233K · DhAvGtHRjWN 473K · Dg_Q-VSsWFM 630K · Dg-ggGOAmqi 870K · Dg-ggGpAu4C 240K · Dg-ggEXAuWl 179K · Dg78T4rgeQv 2.2M · Dg6FucBOtTx 366K |
+| @danmartell | 3.3M | DgvDi5KylV4 254K* · DUts1jYkhAI 17.1M* · DCKDi3QJiKr 2.7M* · DhEhln_ByZM 29.2K · DhEGF2-hLB0 82.6K · DhDdSM-qI_Z 60.5K · DhBhVstBoR- 73.3K · DhA4exGAapY 350K · Dg-vBxgOkdn 510K · Dg-TobCthbL 318K · Dg-TVahB30Z 66.5K · Dg8zSQ6MpvA 74.1K |
+| @thedankoe | 1.7M | CnMkg--qZ-9 9.1M* · Cmy3gpnqcKL 33.9M* · CmaFWIZqA5L 7.1M* · DfNDyf0qF0l 116K (dated 1 Nov) · De4mwZiqbnz 76.7K · DemovUiKqkM 135K · Dee2gY0qmps 164K · DeK7MVhKqx_ 313K · DctQEoIq-Hy 179K · DcRbZ6lKzN6 69.4K · Dbi4ltnqfld 291K · Dak5eeiqAfM 143K |
+| @thechrisdo | 1M | De-hX8tg44O 1.4M* · Cnia4mkAn9s 686K* · Dg-8dMDh4zs 208K · Dg-y29agM_t 9,417 · Dg-eMxZAabK 85K · Dg5xTt6g2BL 159K · Dg3quWmgS_N 33.3K · Dg24gJmANd9 34.4K · Dg1T0nlALmC 9,691 · Dg1KKaEhRhT 51K · DgxiM1EA2tU 25.8K · DgwGHfFgBw2 19.2K |
+| @edmylett | 2.8M | Cyn7DXNINk5 361K · Dg-KlgyBkew 158K · DgsPgLpOLHO 63.2K · DgaQ_cWBQew 58.7K · Df7K90nhWZH 86.1K · Df2Hcz-PPfu 46.4K · DfkFuJCvDEy 47.6K · DfU-_oAj4dx 1M · DfSEkOOP71v 228K · De_8LoXvhBH 56.3K · De9cq9tEdZv 398K · Det6Acaur0D 56.7K |
+| @sahilbloom (new) | 1M | DUDrjgJDoZV 1.6M* · Ctbut-PuRku 18.5M* · DhDZxBWT8xH 321K · Dg8tt-gzF5r 88.2K · Dg3PW1_z6Xb 207K · DgxgGshxw6F 74.6K · DgvftRfTLdv 33K · Dga8PiNTvlu 3.6M · DgTDc3Lh0pp 93.8K · DgQS_iWTi0B 32.7K · DgGi9Rkz68i 98.4K · DgBATWMh4X2 72.8K |
+| @grantcardone (new) | 5.2M | DOb9TAPj2U_ 58.1M* · DhDKIL2CWXZ 168K · DhAgqW3uIJD 77.1K · Dg-xeLQMUlA 262K · Dg97N7DR5P9 126K · Dg70Di3RKjm 523K · Dg7R6glx5HW 411K · Dg2ZKpNC9_S 99.4K · Dgz6gDGCut4 208K · Dgxes4_xXKm 220K · DgviuARyZcl 452K · Dgvb8KwSucB 511K |
+
+**Business same-shortcode deltas, 17→18 Dec (HIGH):** @hormozi aphorism `DhBzwyrOhA3` 268K → **372K** (+104K), TEAMS `DhBJud8IiE8` 186K → 220K, `Dg_NC_7oAZ9` 513K → 549K, MAP `Dg-jKvFuPng` 286K → 309K, `Dg8ucMYo4pj` 318K → 335K, `Dg7vDXyOk8f` 210K → 218K, `Dg6NSt0Ih1d` 345K → 358K. Two newer reels now sit above them: `DhDxzNWIlnT` 135K (17 Dec 23:34 IST) and `DhEd55wuLss` 55.8K (18 Dec 05:59 IST) — captions not read. @garyvee new `DhEgf6ZMMHk` 245K (18 Dec 06:23 IST, 8,484 likes / 117 comments, 1.4%); `DhCPJzpv9Ki` 99.9K → **233K** (4,125 likes / 130 comments; posted 17 Dec 09:03 IST); `DhAvGtHRjWN` 472K → 473K; older `Dg_Q-VSsWFM` 545K → 630K, `Dg-ggGOAmqi` 838K → 870K, `Dg-ggGpAu4C` 221K → 240K, `Dg-ggEXAuWl` 162K → 179K, `Dg6FucBOtTx` 356K → 366K. @danmartell three new reels: `DhEhln_ByZM` 29.2K (578 / 91), `DhEGF2-hLB0` 82.6K (2,561 / 2,266), `DhDdSM-qI_Z` 60.5K (17 Dec 20:34 IST, "How to sell to ANYONE", 1,130 / 27); carried: `DhBhVstBoR-` 63.2K → 73.3K, `DhA4exGAapY` 294K → 350K (8,204 → 10,018 likes, 167 → 201 comments), `Dg-vBxgOkdn` 378K → 510K (2,396 / 407 → 4,995 / 723), `Dg-TobCthbL` 289K → 318K, `DgvDi5KylV4` 250K → 254K. @thechrisdo `Dg-8dMDh4zs` 159K → **208K** (bigdeal.podcast collab), `Dg5xTt6g2BL` 141K → 159K, `Dg-eMxZAabK` 76.8K → 85K, `Dg-y29agM_t` 8,330 → 9,417, `Dg1T0nlALmC` 9,409 → 9,691, `Dg24gJmANd9` 32.9K → 34.4K, `Dg1KKaEhRhT` 50.3K → 51K. @edmylett first six tiles flat (+0–0.6K), no new post.
+**@thedankoe — correction (HIGH, metadata):** `DfNDyf0qF0l` 116K is unchanged, but its `taken_at` reads **1 Nov 2026 21:02 IST** ("Start writing", 4,333 likes / 63 comments). The "2.5 days without a post" line in earlier reports was wrong — his newest reel is ~6.7 weeks old.
+**New-account notes:** @sahilbloom newest `DhDZxBWT8xH` (17 Dec 20:05 IST) 321K, 3,912 likes / 88 comments (2.2%), original audio, caption "Happy 10th Anniversary, Sweetheart!…" with `#marriage #love #relationships #anniversary`; top two tiles 1.6M / 18.5M metadata-dated Jan 2026 / Jun 2023 (archive). @grantcardone newest `DhDKIL2CWXZ` (17 Dec 17:48 IST) 168K, 6,490 likes / 235 comments (3.6%), original audio, caption "Your success isn't coming from your bloodline…"; 58.1M top tile dated Sep 2025 (archive). Held: @russellbrunson (newest `DhEvOf4KckW` 15.5K, 12 tiles readable).
+
+### Productivity — 5 accounts
+
+| Handle | Followers | Grid levels (newest first; shortcode where read) |
+|---|---|---|
+| @aliabdaal | 1.1M | DhDc3w1BXAd 10.7K · DhA4FI2BvrR 15.6K · Dg_pnhwPvRc 15.2K · Dg5JuILBNSU 55.8K · Dgz5O6MBdEp 26.9K · DgxNlHhBPtU 119K · DguNQxJh_3V 24.6K · Dgps52rhQmk 25.6K · DgpDrmDhFYM 20.9K · DgoUeMoRjvE — · Dgme4cNOhfu 17.7K · DgkjTMwOV8Y 26.6K |
+| @mattdavella | 354K | Dg_0bDjRHkt 206K · DgyUuEwzBrz 126K · Df-lJ7djQ5M 50.9K · Dd2gLMkBaNX 63.7K · Ddz0gPWzJGe 205K · Dc3A7LuzA-g 53.5K · DcstxaRTUEj 226K · Dcp50g9hskx 71.6K · Dcp5yjeBZmj 362K · DL5EZ94REsx 94K · DK4rFhvtYIg 150K · DKvHkfMz97n 283K |
+| @jamesclear | 1.8M | CxLSveJrD8o 306K · CfwApKYgLcN 188K · CfeW0uaA9kb 162K · Ce6PL7pAAny 69.4K · CeoYdW_AJT9 93.5K · CeWN9ETA2Gp 82.1K · CeECojCgG5g 94.8K · CdyKOrLAwWs 61.1K · Cdf_rargEe1 82K · Cc7_pz-As7Y 58.1K · Ccp_rX8A9cC 113K · CcX3lFNgEf3 75K |
+| @ryanholiday | 1.3M | C5wSTyKPa_S 235K* (dated 15 Apr 2024) · DhELTcoTWBk 181K (dailystoic collab) · DhBXRR4haD5 11.4K · DhBHHs_BJF2 39.1K · Dg-nSe3N9C7 27.7K · Dg-cn2kBr00 166K · Dg8H9CwBHU6 67.2K · Dg0z6OdPnY1 55.4K · Dg5v_BFhhz3 82.4K · Dg28hjWNzsN 94.5K · Dg0FY4wBdUS 32.7K · DgvXof7BHqH 57.8K |
+| @dailystoic (new) | 3.4M | CvpMi6ftsHm 555K* (dated 7 Aug 2023) · DhELTcoTWBk 182K · DhDkIdnz5v7 37.8K · DhBFZ8Az0sM 63.2K · Dg-ntJ1T8HC 46.8K · Dg8H9CwBHU6 67.2K · Dg75E27zhz1 97.5K · Dg5XYqYBI_E 74.2K · Dg5P2eWRioq 170K · Dg2rzVXt9U4 137K · Dg2rxzOhyLq 53.9K · Dg0X4q2zaYy 52.1K |
+
+**Productivity same-shortcode deltas, 17→18 Dec (HIGH):** @mattdavella `Dg_0bDjRHkt` 188K → **206K**, likes 4,658 → 5,150, comments 194 → 210; `DgyUuEwzBrz` 125K → 126K; rest flat. @aliabdaal `Dg_pnhwPvRc` (STAN) 13.2K → 15.2K, likes 155 → 178, comments 39 → 47; `DhA4FI2BvrR` 12.4K → 15.6K; `Dg5JuILBNSU` 54.2K → 55.8K; `DgxNlHhBPtU` 117K → 119K; older tiles +0.3–2.1K. New `DhDc3w1BXAd` 10.7K (17 Dec 20:30 IST; "Make your vision board with us at Spark 2027 ✨ Comment SPARK for the link :)", 159 likes / 20 comments per page read).
+**Correction — @aliabdaal top tile resolved:** `DhA4FI2BvrR`'s metadata `taken_at` is **16 Dec 2026 20:30 IST** ("Feeling motivated on January 1st is easy…", 180 likes / 66 comments), not 7 Dec as yesterday's report noted as unresolved. It is a normal recent reel, 15.6K today.
+**Frozen grid — @jamesclear third day:** the same 12 shortcodes and identical levels as the 16 Dec and 17 Dec reads (first 7: 306K, 188K, 162K, 69.4K, 93.5K, 82.1K, 94.8K). No new post in ≥3 days.
+**@ryanholiday / @dailystoic overlap:** both grids carry the same two shortcodes today — `DhELTcoTWBk` (182K) and `Dg8H9CwBHU6` (67.2K). `DhELTcoTWBk` is a @dailystoic reel (18 Dec 03:23 IST, 1,121 likes / 30 comments, 2.7%) featuring @ryanholiday and @borissancheztv talking to CNN about AI and ancient philosophy; original audio; **no comment keyword in the caption**. @ryanholiday's own newest reel `DhBXRR4haD5` (17 Dec 01:06 IST) is 11.4K, 192 likes / 5 comments, original audio, with a caption URL CTA to `dailystoic.com/challenge` (no comment keyword). @dailystoic's 555K top tile is metadata-dated Aug 2023 (archive).
+
+---
+
+## 4. Hashtags & keyword CTAs (HIGH where caption read)
+
+- **Comment keywords read on-page today:** `MUSE`, `DECK`, `OPEN` (@nick_saraev); `AI` (@danmartell ×2 new reels today); `AEO` (@gregisenberg new reel — caption ends "Comment AEO and I'll send you the link."); `SPARK` (@aliabdaal new reel). Carried from the 17 Dec read: `BRAIN` (@gregisenberg), `STAN` (@aliabdaal), `BIGDEAL` (@bigdeal.podcast collab on @thechrisdo grid), `FAST` (@nick_saraev), `MAP` / `TEAMS` (@hormozi).
+- **Keyword caption formats seen today:** caption-only keyword (`Comment BRAIN`, 49.7% comments-to-likes); long story + closing keyword line (`Comment AEO and I'll send you the link.`; `Comment MUSE to try Meta's New Muse 2…`); short offer line (`Comment "AI" to register for my free AI Freedom Workshop on Jan 16.`).
+- **Hashtags appear on non-keyword posts:** @lennyspodcast uses `#product #pm #ai #lennyspodcast` on its newest clip; @sahilbloom uses `#marriage #love #relationships #anniversary` on his 321K anniversary reel. None of the keyword reels sampled today carries a hashtag; the 34-account panel still shows hashtags only sporadically.
+- **Link vs comment CTA:** @ryanholiday's own reel puts the URL `dailystoic.com/challenge` in the caption with **no comment keyword**; @dailystoic's newest clip has **no CTA at all**. Do not describe the Daily Stoic pair as running the comment-keyword funnel — one post is a plain URL CTA, the other is a plain clip.
+- **No keyword CTA read in Fitness** (including the two new accounts) or on the new @lennyspodcast, @sahilbloom, @grantcardone, @buffdudes, @athleanx reels opened today.
+
+---
+
+## 5. Format & editing observations
+
+1. **Licensed calm-instrumental bed under a long story caption (@nathanbarry).** Six of his eight opened reels use soft piano / lo-fi / karaoke-instrumental beds (Penny Sound, Tazzy / no/vox, Giulio Cercato ×2, Lo-Fi Dreamers, SingYourHeartOut) while the caption carries a full essay or story. This is the first panel account where licensed music is a standing habit, not a one-off.
+2. **"Original audio" can be someone else's original.** @athleanx's newest reel `DhCUAGBxjJN` (185K) credits `original_sound_info.ig_artist = cristianap__` — the coach is posting over another creator's original sound. Attribution should follow the audio credit, not the poster.
+3. **@nick_saraev is now on a twice-a-day keyword cadence:** DECK at 20:16 IST on 17 Dec, MUSE at 13:12 IST on 18 Dec — four keyword reels on today's grid (`MUSE`, `DECK`, `OPEN`, `FAST`). DECK's comments (3,210) are 1.8× its likes (1,772) on 168K views; OPEN has more views (289K) and more likes (5,107) but a lower comment ratio (99%).
+4. **@danmartell posted four reels in ~28h** ("How to sell to ANYONE" 17 Dec 20:34; `DhBhVstBoR-` 17 Dec 02:32; `DhEGF2-hLB0` 18 Dec 02:31; `DhEhln_ByZM` 18 Dec 06:31 IST). Two identical-caption-opening "AI" reels four hours apart landed at 88.5% vs 15.7% comment-to-like (2,266 vs 91 comments). The edit and opening seconds decide whether the keyword converts.
+5. **Podcast clip as product/PM top-of-funnel:** @lennyspodcast's grid is all clips (Jeff Patton, "best PMs act like doctors, not waiters") with hashtags, 1.2K–7.5K views; a low-reach, high-specificity account — a topic source rather than a growth benchmark.
+6. **Volume without distribution:** @dickiebush posted four reels in ~9h (129–212 views on the newest three); @liamottley has not posted in ~3 days; @jamesclear's grid is frozen for a third day.
+7. **Non-keyword personal posts still carry large accounts:** @sahilbloom's 10th-anniversary reel with four hashtags is 321K (3,912 likes / 88 comments); @grantcardone's plain aphorism reel is 168K (6,490 likes / 235 comments). Comment-to-like stays at 2–4% — normal, not funnel behaviour.
+
+---
+
+## 6. What is NOT claimed
+
+- **No track is called trending or gaining momentum.** `is_trending_in_clips` read false on "Climbing to the Top", "lost in the fire (instrumental)", "Physical (Remastered 2021)" and other @nathanbarry licensed reels checked; it read **true** only on Kanye West "Runaway (feat. Pusha T)" from a non-panel Reels-feed sample. Audio-page reel counts (10K / 264K / 47K / 1.3M) are single-surface levels, not growth; the creators/owners of the top reels on those pages could not be fetched (connection timeouts) and are not identified.
+- **No audio-performance causality.** @nathanbarry's opened licensed reels span 1,125–20.1K views and his newest original reel is 3,951; the read supports "one SaaS account uses licensed instrumental beds", not "licensed audio lifts reach".
+- **YouTube Shorts is a first single-surface read only (LOW).** It is signed out, no prior reading, no timestamped repeats; sounds named are samples from opened Shorts, not trend claims. The signed-out YouTube surface served mostly generic Indian entertainment / reaction content; no niche sound pattern can be inferred.
+- **No growth rate.** Grid numbers are levels. Deltas are only same-shortcode readings on 17 Dec (morning or evening) vs 18 Dec. Not delta-claimed: @hypertrophycoach tile order shift; @drmikeisraetel / @biolayne new-shortcode grids (levels only); @zakkcolburn older tiles by position only; @megsquats' 2.6M/2.3M top tiles (likely archive, pin status not confirmed); @athleanx / @buffdudes / @sahilbloom / @grantcardone / @dailystoic / @lennyspodcast single read only.
+- **Pin/archive marking:** `*` means the tile's metadata date is months/years before today's read or the tile sits above newer posts — treated as archive, never as current reach. Pin status itself was not confirmed via a UI flag.
+- **Hashtag counts** were not measured; only presence on opened captions is reported.
+- **No claim that @dailystoic runs a comment keyword** (its newest caption has none); no claim that @hormozi's two newest reels (17–18 Dec) use a keyword (captions not read).
+- **@shaadiefit remains excluded** (6th run with no reel links/counts). Single-source caveats remain for SaaS (@thejustinwelsh shows two readable tiles) and the newly widened panels.
+
+---
+
+## 7. Handoff
+
+- **Vanguard (Outreach Ops) — audio:** first panel evidence of licensed music is @nathanbarry's 6-of-8 habit: calm piano/lo-fi/karaoke beds under essay captions, 1.1K–20.1K views, no trending flag. Treat as a format watch, not a client playbook. On YouTube Shorts: surface now readable signed out, but sample was generic Indian entertainment/podcast clips with low scatter counts — nothing to brief yet. If a client asks about "trending audio", the honest answer today is: no panel account has a trend-flagged sound; the only flag-true licensed track seen was a feed sample (Kanye West "Runaway").
+- **Vanguard — keyword funnel:** cite per-reel numbers, never account averages. Today's spread on one offer (danmartell "AI" workshop): 88.5% comment-to-like on `DhEGF2-hLB0` (2,266 comments, 2,561 likes, 82.6K views) vs 15.7% on `DhEhln_ByZM` four hours later; saraev DECK 181% (3,210 comments / 1,772 likes) vs OPEN 99% on 2.3× the views; gregisenberg AEO 35.2%. Non-keyword @danmartell SKYDIVE is still 4.2× larger on views (350K).
+- **Shortform-Lead / Echo-IG — panel widened by six accounts (34 total):** Fitness +@athleanx (2.3M) and +@buffdudes (236K); SaaS +@lennyspodcast (33.3K); Business +@sahilbloom (1M) and +@grantcardone (5.2M); Productivity +@dailystoic (3.4M). Held: @russellbrunson (1.4M, readable, backlog), @theminimalists (readable, no dates yet), @sarahs_day (cookbook creator, off-angle), @leanbeefpatty (counts not exposed). Four panel memory files updated.
+- **Volt (AI & SaaS):** @nick_saraev `DhFPY3lA3Xq` MUSE (18 Dec 13:12 IST, Meta Muse 2 on Higgsfield, 17.5K views, 42% comment-to-like), `DhAncJEg_RI` DECK (free Claude consulting-tool, 168K, 181%), @gregisenberg `DhEMlDjsZNk` AEO (free OpenAEO on GitHub, 31.3K, 35%), @danmartell AI workshop reels (82.6K / 88% vs 29.2K / 16%). All original audio.
+- **Pipeline — corrections to earlier notes:** @thedankoe's newest reel is dated **1 Nov 2026** (not 2.5 days old); @aliabdaal's `DhA4FI2BvrR` is dated **16 Dec 20:30 IST** (not 7 Dec); @jamesclear grid unchanged for a **third day**; @hormozi did post — two newer reels (17 Dec 23:34, 18 Dec 05:59 IST) sit above the tracked 16 Dec posts.
+
+---
+
+## 8. Evening addendum (19:41-20:05 IST, same day) - @nick_saraev's MUSE reel is the day's fastest climber; per-reel comment ratios hold ~4.7 hours later
+
+**Window:** Fri 18 Dec 2026, 19:41-20:05 IST (about 4.7h after the 15:17 read), Instagram signed in as @editorcyclops. **Method:** grid re-reads of 8 accounts (@nick_saraev, @danmartell, @hormozi, @gregisenberg, @nathanbarry, @mattdavella, @thedankoe, @jamesclear) plus on-page metadata for 10 reels. Deltas are same-shortcode levels at 15:17 and ~19:50 IST - two reads on one day, not a growth rate. Fitness, the other SaaS accounts and the other widened Business/Productivity accounts were not re-read in this pass.
+
+| Account | Shortcode | Type / keyword | 15:17 IST | ~19:50 IST | Delta | Comment-to-like: 15:17 -> evening |
+|---|---|---|---|---|---|---|
+| @nick_saraev | `DhFPY3lA3Xq` | MUSE (posted 13:12) | 17.5K, 308 likes / 128 comments | **45.3K, 649 / 266** | **+159%** | 42% -> 41% |
+| @nick_saraev | `DhAncJEg_RI` | DECK | 168K, 1,772 / 3,210 | 174K, 1,879 / 3,384 | +4% | 181% -> 180% |
+| @nick_saraev | `DhCfA4hBmlG` | OPEN | 289K | 299K | +3% | not re-read on page |
+| @danmartell | `DhEGF2-hLB0` | AI workshop (18 Dec 02:31) | 82.6K, 2,561 / 2,266 | 98.1K, 3,001 / 2,657 | +19% | 88.5% -> 88.5% |
+| @danmartell | `DhEhln_ByZM` | AI workshop (18 Dec 06:31) | 29.2K, 578 / 91 | 42.1K, 750 / 119 | +44% | 15.7% -> 15.9% |
+| @danmartell | `Dg-vBxgOkdn` | AI workshop (16 Dec) | 510K | 531K | +4% | not re-read on page |
+| @hormozi | `DhDxzNWIlnT` | MAP | 135K, 1,915 / 52 | 147K, 2,091 / 58 | +9% | 2.7% -> 2.8% |
+| @hormozi | `DhEd55wuLss` | aphorism, no CTA | 55.8K, 1,285 / 30 | 80.9K, 1,699 / 40 | +45% | 2.3% -> 2.4% |
+| @gregisenberg | `DhEMlDjsZNk` | AEO | 31.3K, 233 / 82 | 34.7K, 234 / 107 | +11% | 35% -> **46%** |
+| @nathanbarry | `DhDnHdJAWrF` | no CTA, original audio | 3,951, 75 / 5 | 4,461, 83 / 6 | +13% | 6.7% -> 7.2% |
+| @mattdavella | `Dg_0bDjRHkt` | non-keyword | 206K | 207K | +0.5% | not re-read on page |
+
+- **MUSE is the day's fastest climber on the evening read.** `DhFPY3lA3Xq` added 27.8K views in ~4.7h (17.5K -> 45.3K, +159%) and roughly doubled both likes (308 -> 649) and comments (128 -> 266) - the most views added in that window of any reel re-read (next: @hormozi `DhEd55wuLss` +25.1K, then @danmartell `DhEGF2-hLB0` +15.5K). Its comment-to-like held at ~41%, so the keyword kept converting at the afternoon rate. It was posted 13:12 IST and is still inside its first 24h - per the standing rule it is not qualified or scored until the second-day read.
+- **The 88% vs 16% split on @danmartell's two identical-caption "AI" reels did not converge after 4.7 more hours.** `DhEGF2-hLB0` reads 98.1K with 3,001 likes / 2,657 comments (88.5%, unchanged); `DhEhln_ByZM` reads 42.1K with 750 likes / 119 comments (15.9%). Both grew - the low-ratio reel faster on views (+44%) - but the comment-ratio gap is per-reel and persistent, not an early-hours artifact. Cite per reel, never an account average.
+- **@gregisenberg's AEO reel is the one re-read where the comment ratio rose materially: 35% -> 46%.** Comments went 82 -> 107 (+31%) while likes stayed flat (233 -> 234) and views moved 31.3K -> 34.7K - comments were still arriving after likes stalled.
+- **@hormozi's two formats stay far apart:** keyword MAP `DhDxzNWIlnT` 135K -> 147K at 2.8% comment-to-like vs the plain aphorism `DhEd55wuLss` 55.8K -> 80.9K (+45%) at 2.4%. The keyword reel still carries more views; neither is a comment engine at the level of @nick_saraev's DECK or @danmartell's `DhEGF2-hLB0`.
+- **Licensed-audio signal unchanged:** @nathanbarry's newest original-audio reel `DhDnHdJAWrF` moved 3,951 -> 4,461 (+13%, 83 likes / 6 comments); his licensed tiles edged up 1-2% (`DhBfihxgc7a` 20.1K -> 20.4K, `DhBG_yQgIgQ` 4,191 -> 4,214, `Dg-hCywAO5J` 13.6K -> 13.8K, `Dg7982QgHfh` 5,025 -> 5,059). No audio page was re-read in the evening pass and no track is called trending.
+- **No new posts on any re-checked account:** @nick_saraev newest still `DhFPY3lA3Xq` (13:12); @danmartell newest still `DhEhln_ByZM` (18 Dec 06:31); @hormozi newest still `DhEd55wuLss` (18 Dec 05:59); @gregisenberg newest still `DhEMlDjsZNk` (18 Dec 03:30); @nathanbarry newest still `DhDnHdJAWrF` (17 Dec 22:00); @mattdavella newest still `Dg_0bDjRHkt`; @thedankoe newest still `DfNDyf0qF0l` (116K, unchanged); @jamesclear grid unchanged (same shortcodes and counts as the morning read - fourth day frozen). The three pinned tiles on the @danmartell grid read 256K / 17.1M / 2.7M, unchanged.
+- **Not claimed:** no growth-rate or momentum claim - two reads ~4.7h apart on one day are levels; no Fitness or other-panel read in this pass; the @gregisenberg comment-ratio move is one reel and not called a trend; the MUSE ramp is <24h old and not scored.

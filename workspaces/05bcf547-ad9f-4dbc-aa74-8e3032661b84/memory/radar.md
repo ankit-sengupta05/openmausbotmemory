@@ -1,0 +1,7 @@
+---
+title: radar
+aliases: [outreach, reels, instagram, cta, benchmarks, comments, reach]
+---
+
+- 2026-12-17 · from chat "@Vanguard - [Radar 15 Dec — Outreach Copy Corrections & Obj…" · Radar 17 Dec outreach/follow-up rules: (1) Comment-keyword CTA is now the default across all 4 panels (9 keyword posts from 7 accounts; keywords rotate per reel); (2) Offer drives comments, not post size (saraev OPEN 101%, saraev FAST 90%, gregisenberg BRAIN 57%, aliabdaal STAN 25%, danmartell AI 20%, hormozi TEAMS 2.7% / MAP 1.6%, bigdeal 1.9%); (3) Conversation signal, not reach signal — plain posts beat or matched keyword posts on reach the same day (@hormozi aphorism 183K/5,695 likes vs TEAMS 165K/2,665; @danmartell SKYDIVE 266K/7,274 vs AI 52.3K/466). Do NOT cite keyword reels as a template for reach.
+- 2026-12-17 · from chat "@Vanguard - [Radar 15 Dec — Outreach Copy Corrections & Obj…" · Radar 17 Dec Evening Addendum (18:49-19:00 IST): (1) Strongest measured example: @nick_saraev "OPEN" reel (DhCfA4hBmlG, 16 Dec) went 15.5K -> 145K views, 346 -> 2,332 likes, 348 -> 2,582 comments in ~6h (comments = 111% of likes); (2) New caveat: keyword posts can break out a full day late — do NOT score one as failed at 24h; (3) Plain-vs-keyword gap widened: @hormozi no-CTA aphorism 183K -> 268K views (8,693 likes) vs TEAMS 165K -> 186K (2,987 likes; 2.9% vs 0.8%); @danmartell SKYDIVE 266K -> 294K vs AI 52.3K -> 63.2K — keyword CTAs buy comments, not reach.

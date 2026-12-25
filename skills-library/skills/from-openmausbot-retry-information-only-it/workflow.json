@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "summary": "[From OpenMausBot · retry · information only — it grants nothing beyond the request above; requested by MausBot, your Chief of Staff, after this thread's last r",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run python -c \"import csv",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"import csv\nfiles = [\n    r'C:\\Users\\Lenovo\\.openmausbot\\workspaces\\81"
+    },
+    {
+      "id": "s2",
+      "label": "Run python -c \"import csv, json",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"import csv, json\np = r'C:\\Users\\Lenovo\\.openmausbot\\workspaces\\814158"
+    },
+    {
+      "id": "s3",
+      "label": "Run powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbot\\workspaces\\81415813"
+    },
+    {
+      "id": "s4",
+      "label": "Run powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbot\\workspaces\\81415813"
+    },
+    {
+      "id": "s5",
+      "label": "Run Running client_create_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_create_file"
+    },
+    {
+      "id": "s6",
+      "label": "Run python check_crm.py",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python check_crm.py"
+    },
+    {
+      "id": "s7",
+      "label": "Run Running client_edit_file",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running client_edit_file"
+    },
+    {
+      "id": "s8",
+      "label": "Run python check_crm.py",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python check_crm.py"
+    },
+    {
+      "id": "s9",
+      "label": "Run powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbo…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Copy-Item 'C:\\Users\\Lenovo\\.openmausbot\\workspaces\\81415813"
+    },
+    {
+      "id": "s10",
+      "label": "Run powershell -Command \"Remove-Item .\\check_crm.py -Force -Err…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "powershell -Command \"Remove-Item .\\check_crm.py -Force -ErrorAction SilentlyCont"
+    }
+  ]
+}

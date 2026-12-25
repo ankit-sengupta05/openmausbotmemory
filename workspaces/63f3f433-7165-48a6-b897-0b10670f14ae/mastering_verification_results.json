@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "standard": "ITU-R BS.1770-4 / Cyclops R&D Standard v2.0",
+  "master_mix": {
+    "integrated_lufs": -14.5,
+    "true_peak_dbtp": -1.0,
+    "lra_lu": 2.3,
+    "raw_summary": "Summary:\n\n  Integrated loudness:\n    I:         -14.5 LUFS\n    Threshold: -24.5 LUFS\n\n  Loudness range:\n    LRA:         2.3 LU\n    Threshold: -34.1 LUFS\n    LRA low:   -15.4 LUFS\n    LRA high:  -13.1 LUFS\n\n  True peak:\n    Peak:       -1.0 dBFS\n[out#0/null @ 0000023ca4214d80] video:0KiB audio:3750KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:10.00 bitrate=N/A speed= 381x elapsed=0:00:00.02"
+  },
+  "dialogue_stem": {
+    "integrated_lufs": -13.8,
+    "true_peak_dbtp": -1.0
+  },
+  "calibration_benchmarks": {
+    "dialogue_lufs": -14.0,
+    "true_peak_ceiling_dbtp": -1.0,
+    "music_ducking_db": -14.0,
+    "pop_swoosh_pre_cue_frames": 4,
+    "pop_swoosh_pre_cue_ms": 66.67,
+    "pop_swoosh_gain_db": -6.0,
+    "glass_tap_gain_db": -9.0,
+    "cash_register_gain_db": -6.0,
+    "deep_sub_boom_gain_db": -4.0
+  },
+  "verified_files": {
+    "master_reel_audio": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\71da5ccf-f6c3-4d97-8055-eb4a923e5dce\\calibrated_audio_stems\\cyclops_master_reel_audio.wav",
+    "mastering_template": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\71da5ccf-f6c3-4d97-8055-eb4a923e5dce\\audio-mastering-template.json",
+    "sfx_playbook": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\71da5ccf-f6c3-4d97-8055-eb4a923e5dce\\sfx-playbook.md"
+  }
+}

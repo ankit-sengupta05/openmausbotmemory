@@ -1,0 +1,130 @@
+﻿{
+  "schema_version": "2.5.0",
+  "project": "Cyclops Sonic Audio-Aligned Pre-Execution Storyboard Template",
+  "aspect": "9:16",
+  "cols": 6,
+  "rows": 4,
+  "fps": 60.0,
+  "benchmark_reference": "C:\\AI Video Editor\\Refferences\\sa1.jpg",
+  "contact_sheet_policy": {
+    "layout": "resized edge-to-edge N×M grid",
+    "fit": "preserve full frame or still; no crop and no stretch",
+    "tiles": "flush with zero gutters or border lines; neutral fill only within unused tile area",
+    "timestamps": "crisp legible amber M:SS at top-left of every sampled tile",
+    "readability": "compact sheet while subject, UI, and on-screen text remain readable",
+    "supported_aspects": ["16:9", "9:16"]
+  },
+  "approval_gate": {
+    "storyboard_approved": false,
+    "confirmed_by": null,
+    "confirmed_at": null,
+    "blocking_rule": "Sonic MUST wait for Ankit Sengupta confirmation of the rendered storyboard contact sheet before running full audio mix, SFX stem rendering, or final -14.0 LUFS mastering."
+  },
+  "audio_master_targets": {
+    "preset": "original_audio_dominance",
+    "dialogue_lufs_target": -14.0,
+    "dialogue_lufs_gate": [-16.0, -14.0],
+    "true_peak_ceiling_dbfs": -1.0,
+    "bed_ducking_db_range": [-22.0, -18.0],
+    "bed_ducking_nominal_db": -21.0,
+    "zero_frame_000_dead_air": true
+  },
+  "beats": [
+    {
+      "time": "0:00",
+      "tile_sec": 0.0,
+      "title": "FRAME-1 STINGER",
+      "visual": "1.0x->1.12x scale punch. Rotoscoped foreground + Obsidian Z-space card behind.",
+      "caption": "Most founders miss this",
+      "sfx": "DEEP_SUB_BOOM + TACTILE_CLICK (-16dB)",
+      "sfx_cue_id": "DEEP_SUB_BOOM",
+      "lead_frames": 0,
+      "cue_gain_db": -16.0,
+      "ducking_db": -21.0
+    },
+    {
+      "time": "0:03",
+      "tile_sec": 3.0,
+      "title": "HOOK METRIC POP",
+      "visual": "2.5D Liquid Glass KPI badge slides up from Y+120px behind shoulder.",
+      "caption": "70% drop at 3 seconds",
+      "sfx": "POP_SWOOSH (-4f lead, -17dB)",
+      "sfx_cue_id": "POP_SWOOSH",
+      "lead_frames": -4,
+      "cue_gain_db": -17.0,
+      "ducking_db": -21.0
+    },
+    {
+      "time": "0:06",
+      "tile_sec": 6.0,
+      "title": "UI CALLOUT TILT",
+      "visual": "Perspective 3D UI panel (rotateY -8deg) with Amber #FF9500 highlight.",
+      "caption": "Look at the retention curve",
+      "sfx": "GLASS_TAP (0f, -16dB)",
+      "sfx_cue_id": "GLASS_TAP",
+      "lead_frames": 0,
+      "cue_gain_db": -16.0,
+      "ducking_db": -20.0
+    },
+    {
+      "time": "0:10",
+      "tile_sec": 10.0,
+      "title": "CUTOUT PROOF",
+      "visual": "Paper/cutout mixed-media texture card with dual-layer diffuse shadow.",
+      "caption": "Here is the exact fix",
+      "sfx": "PAPER_GLIDE (-4f lead, -18dB)",
+      "sfx_cue_id": "PAPER_GLIDE",
+      "lead_frames": -4,
+      "cue_gain_db": -18.0,
+      "ducking_db": -21.0
+    },
+    {
+      "time": "0:15",
+      "tile_sec": 15.0,
+      "title": "ROI DATA COUNTER",
+      "visual": "Animated chart climbing to +42% completion lift.",
+      "caption": "Phrase-synced pacing",
+      "sfx": "CASH_REGISTER (0f, -16dB, max 1)",
+      "sfx_cue_id": "CASH_REGISTER",
+      "lead_frames": 0,
+      "cue_gain_db": -16.0,
+      "ducking_db": -19.0
+    },
+    {
+      "time": "0:20",
+      "tile_sec": 20.0,
+      "title": "STRATEGIC SILENCE",
+      "visual": "Focal angle cut 1.0x + 220ms silence reset before key thesis.",
+      "caption": "Strip every dead pause",
+      "sfx": "SILENCE_POCKET (bed muted <=-60dBFS)",
+      "sfx_cue_id": "SILENCE_POCKET",
+      "lead_frames": 0,
+      "cue_gain_db": -60.0,
+      "ducking_db": -60.0
+    },
+    {
+      "time": "0:25",
+      "tile_sec": 25.0,
+      "title": "Z-SPACE TIMELINE",
+      "visual": "Horizontal scrubbed timeline overlay behind foreground speaker.",
+      "caption": "Zero frame-0 dead air",
+      "sfx": "POP_SWOOSH (-4f lead) + GLASS_TAP",
+      "sfx_cue_id": "POP_SWOOSH",
+      "lead_frames": -4,
+      "cue_gain_db": -17.0,
+      "ducking_db": -21.0
+    },
+    {
+      "time": "0:30",
+      "tile_sec": 30.0,
+      "title": "INFINITY LOOP",
+      "visual": "Speaker returns to neutral 1.0x frame; closing line bridges to 0:00.",
+      "caption": "And that is why...",
+      "sfx": "DEEP_SUB_BOOM (sub tail decay)",
+      "sfx_cue_id": "DEEP_SUB_BOOM",
+      "lead_frames": 0,
+      "cue_gain_db": -16.0,
+      "ducking_db": -22.0
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "creator-style-studio": {
+    "description": "Learn creator video editing styles from video archives to generate style bibles and edit plans.",
+    "enabled": true,
+    "source": "learn:C:\\Users\\Lenovo\\.openmausbot\\attachments\\2e962475-6301-4b77-8d6a-b482d2528279.zip",
+    "sha256": "ac00f11092f8602a5e58317c3e1d330295c0a0af5a76284a347207b42757ea5e",
+    "importedAt": "2026-11-19T13:28:05.233Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "referencesSha256": "2658bcd02113b834a8386d11c042f38f993eae919642f81e0dc723cca5f2b7db",
+    "appliedStageId": "d2d99ce0-3444-4931-93bd-cf69cbcf0c7c"
+  },
+  "instagram-dm-outreach": {
+    "description": "Automated rate-limited Instagram DM outreach procedure for shortlisted creator prospects.",
+    "enabled": true,
+    "source": "learn:conversation",
+    "sha256": "57d07e98df9a80ddded1557a69ad4e8288488559024e2fa11be7f5377aa87a42",
+    "importedAt": "2026-11-20T10:39:44.072Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "d2ca659d-cf89-49df-beeb-67b0760ff23e"
+  },
+  "blender-mcp": {
+    "description": "Claude-driven 3D scene building, lighting, animation, and preview checking in Blender via the official blender-mcp server (https://github.com/ahujasid/mcp-for-blender). Use when a video needs 3D product renders, spatial text, camera moves, procedural lighting, or 3D asset generation.",
+    "enabled": true,
+    "source": "learn:https://github.com/ahujasid/mcp-for-blender",
+    "sha256": "01a01e88c2d107f2934c81fc2b2f4e0f778da3d1506125d7ab4e4b5cb490e769",
+    "importedAt": "2026-11-22T09:04:36.127Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "fdd636f8-9020-4c2e-9373-89e2fe06c3d8"
+  },
+  "video-use": {
+    "description": "Transcript-driven rough cutting, multi-take selection, and automated timeline assembly using video-use (https://github.com/browser-use/video-use). Drop raw takes into a folder; parses word-level timestamped transcripts, evaluates delivery energy and flubs, selects best takes per line, and renders the tight rough cut.",
+    "enabled": true,
+    "source": "learn:https://github.com/browser-use/video-use",
+    "sha256": "f96ae5168932b3a6b0a883365186ca892e86c9615a8042791a885acbee097619",
+    "importedAt": "2026-11-22T09:04:49.684Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "460f5fa0-5506-474f-89a3-3a17277de55a"
+  },
+  "birefnet": {
+    "description": "High-resolution subject cutout, background matting, and rotoscoping using BiRefNet (https://github.com/ZhengPeng7/BiRefNet). Generates crisp alpha mattes down to hair strands, ears, and fingers to place talking-head subjects in front of dynamic 3D or motion graphic backgrounds without green screens.",
+    "enabled": true,
+    "source": "learn:https://github.com/ZhengPeng7/BiRefNet",
+    "sha256": "60edabe7e5d3a15c542745bafe67dbbec10bf209bc6ee9de19c2c8de5b7a9669",
+    "importedAt": "2026-11-22T09:05:01.337Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "cbb6fece-e769-4516-a4d6-f20e552413fe"
+  },
+  "sam2": {
+    "description": "Video object and subject tracking across frames using Meta's Segment Anything Model 2 (https://github.com/facebookresearch/sam2). Track hands, props, phones, faces, or moving graphic callouts from single click coordinates or bounding boxes across entire video clips.",
+    "enabled": true,
+    "source": "learn:https://github.com/facebookresearch/sam2",
+    "sha256": "47655419198db237d9ad107f4b5f10a03992aa5dd6c88469d4e5bced5421dd4f",
+    "importedAt": "2026-11-22T09:05:13.346Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "2a3307fd-6f15-4902-88b6-cd2eb386443e"
+  },
+  "depth-anything-v2": {
+    "description": "Monocular depth estimation and 2.5D parallax camera motion using Depth Anything V2 (https://github.com/DepthAnything/Depth-Anything-V2). Generates metric/relative depth maps from single 2D images or video frames to create dynamic 3D camera push-ins, focal rack blurs, rolling atmospheric fog, and spatial particle passes.",
+    "enabled": true,
+    "source": "learn:https://github.com/DepthAnything/Depth-Anything-V2",
+    "sha256": "1f6c520c35328b17933d7fe5dccfdbc8d57d489a730e8baa7b2131e87e4522bb",
+    "importedAt": "2026-11-22T09:05:24.800Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "e940f9bb-9087-44c5-9f5d-625f0e3aeac3"
+  },
+  "rea-video": {
+    "description": "Video deconstruction, beat-sheet shot breakdown, visual forensics, and voice/music audio splitting using rea-video (https://github.com/JuneYaooo/rea-video). Analyzes viral competitor videos and reference edits to extract cut timestamps, story-role beat sheets, pacing rhythms, and stem separations.",
+    "enabled": true,
+    "source": "learn:https://github.com/JuneYaooo/rea-video",
+    "sha256": "69b93a0fc575ef125bab28ebcca30de425a9b8cf82033998ef02f39880de7664",
+    "importedAt": "2026-11-22T09:05:35.344Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "d17d316e-5ac6-44b3-9f09-c7e4b3d248a5"
+  },
+  "openmontage": {
+    "description": "Modular end-to-end video production studio and talking-head editing pipelines using OpenMontage (https://github.com/OpenMontageInc/OpenMontage). Coordinates footage ingest, transcript parsing, rough cutting, B-roll insertion, captions, and export with free local tools.",
+    "enabled": true,
+    "source": "learn:https://github.com/OpenMontageInc/OpenMontage",
+    "sha256": "e8eef37c3747b07c3f8cd7645f3975b6bb6e5139c5e7095ddef31a54b3dcfe55",
+    "importedAt": "2026-11-22T09:05:46.670Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "0334a185-5718-4035-8af5-7a6e12a85cec"
+  },
+  "hyperframes-gsap": {
+    "description": "Programmatic web-to-video motion graphic authoring and 60fps rendering using HyperFrames (https://github.com/heygen-com/hyperframes) and official GSAP animation skills (https://github.com/greensock/gsap-skills). Describe a visual card, stat counter, text highlight, or kinetic callout in plain English; compiles to HTML/CSS, animates with GSAP timelines and springs, and renders deterministically to MP4/ProRes.",
+    "enabled": true,
+    "source": "learn:https://github.com/heygen-com/hyperframes",
+    "sha256": "95ea5dd21c4cdced236cafad30b9a580d5f71962dc93251d24e5bda6fcc8b310",
+    "importedAt": "2026-11-22T09:05:59.454Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "03f65bca-102c-4f81-be16-a1316c33b55c"
+  },
+  "manim-explainer": {
+    "description": "Programmatic explainer diagrams, system architectures, process flows, and animated mathematical charts using Manim Community Edition (https://github.com/ManimCommunity/manim). Generates frame-accurate 1080p/4K motion graphics timed to voiceover cues with custom agency color palettes on dark backgrounds.",
+    "enabled": true,
+    "source": "learn:https://github.com/ManimCommunity/manim",
+    "sha256": "c104be9a93f89b09901b251cde218b185575daf02f028d662a0494a37d70d787",
+    "importedAt": "2026-11-22T09:06:24.068Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "23cfec22-24cd-4718-80e5-80c3f3230b75"
+  },
+  "youtube-creator-shortlisting": {
+    "description": "Use when shortlisting YouTube long-form creators.",
+    "enabled": true,
+    "source": "learn:conversation",
+    "sha256": "344805593b739717eba9b2e44675f57429bc0ecbd9687ac834bd106dc41cc72a",
+    "importedAt": "2026-12-04T12:34:09.422Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "bdd57dfd-22eb-4a4c-9674-70c554aba149",
+    "storageRevision": "6d2efd7e6b9424b17abac227ac20f3828cf4f6c3de8b5773df4c1c32de2d8cfc"
+  }
+}

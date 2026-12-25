@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "summary": "Next step: Want me to have Echo-IG test-send 1 DM without the URL to see if it sticks,",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Ask Echo-IG",
+      "where": "bot",
+      "kind": "delegate",
+      "tasks": [
+        {
+          "bot": {
+            "id": "81415813-236a-4228-a485-d598bb8d142e",
+            "name": "Echo-IG",
+            "role": "Instagram Outreach & Direct Engagement Specialist"
+          },
+          "message": "In the Browser tab for @editorcyclops, test-send 1 DM to LEAD-2026-202 (@theandrewperrie) WITHOUT any external URL/link (plain text only: quick genuine compliment, individual editor framing pitching clean minimal-motion talking heads, and a low-pressure 5-minute call offer — no https:// link).\nAfter sending, wait 3 seconds, hard-reload https://www.instagram.com/direct/inbox/, and report whether the @theandrewperrie thread persists in the live inbox or disappears. Do not send any other DMs."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Review what came back and report",
+      "where": "bot",
+      "kind": "ai",
+      "deterministic": false,
+      "prompt": "Review what came back against the request and report to the person: Next step: Want me to have Echo-IG test-send 1 DM without the URL to see if it sticks,",
+      "input": {
+        "$step": "s1",
+        "path": "text"
+      },
+      "example": "Even **without** any URL, the plain-text test DM to `@theandrewperrie` showed `\"Sending\"` and then **disappeared after hard-reloading** `https://www.instagram.com/direct/inbox/`.\n\nThis confirms `@editorcyclops` is currently **blocked/restricted by Instagram** from sending cold outbound DMs in this session (not a URL filter).\n\n**Next step:** Check **Settings → Account Status** on `@editorcyclops` in the Instagram app on your phone to see if there is a temporary messaging restriction, and let me know if you want **Vanguard** to continue the **Gmail outreach** (35 non-India leads still queued) in the meantime."
+    }
+  ]
+}

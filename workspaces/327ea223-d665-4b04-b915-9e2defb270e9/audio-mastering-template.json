@@ -1,0 +1,440 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "Cyclops Tactile Audio Matrix & Mastering Rack Preset",
+  "version": "2.5.0",
+  "calibration_timestamp_ist": "2026-11-27T16:00:00+05:30",
+  "delta_source": "Standing Directive Update: Zero Frame-by-Frame Ingestion + Dual-Aspect (16:9 & 9:16) Contact Sheet Cue Spotting + Pre-Execution Storyboard Approval Gate (extending v2.4.0 Nov 27 08:00 AM IST)",
+  "extends_baseline": "v2.4.0 (2026-11-27T08:00:00+05:30)",
+  "apex_master_spec_ref": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\63f3f433-7165-48a6-b897-0b10670f14ae\\b284aee5-3a17-4aa2-9792-1b5b4db30e8e\\post_production_spec_nov27_0800ist_delta.md",
+  "author": "Sonic (Sound Design & Audio Specialist)",
+  "approved_by": "Apex (Creative Director & Production Lead)",
+  "target_format": "Dual-Aspect: Portrait 9:16 (Instagram Reels / YouTube Shorts / TikTok) & Landscape 16:9 (YouTube Long-Form / Tutorials / Podcasts)",
+  "default_preset": "original_audio_dominance",
+  "compliance": {
+    "zero_meme_sfx": true,
+    "external_benchmark_creators_referenced": false,
+    "business_account_licensing_safe": true,
+    "algorithmic_attribution_preserved": true,
+    "anti_ai_template_editorial_craft": true,
+    "zero_frame_by_frame_ingestion": true,
+    "dual_aspect_contact_sheet_spotting_required": true,
+    "pre_execution_storyboard_gate_enforced": true
+  },
+  "tactile_audio_matrix": {
+    "original_audio_dominance": {
+      "preset_id": "original_audio_dominance",
+      "rank": 1,
+      "is_default": true,
+      "locked_rank_1_for": [
+        "B2B",
+        "Real Estate",
+        "Luxury Real Estate",
+        "AI-Tech Reels"
+      ],
+      "enabled_by_default_for": [
+        "B2B",
+        "Real Estate",
+        "Luxury Real Estate",
+        "AI-Tech Reels"
+      ],
+      "licensing_and_attribution_policy": "Lock Original Audio (#1 for B2B / Real Estate) to avoid Business Account licensing blocks while preserving native algorithmic attribution.",
+      "dialogue_integrated_lufs": -14.0,
+      "pre_sum_headroom_target_lufs": -14.1,
+      "qa_gate_lufs_range": {
+        "min": -16.0,
+        "max": -14.0
+      },
+      "true_peak_ceiling_dbfs": -1.0,
+      "hpf_hz": 80.0,
+      "air_shelf_hz": 10000.0,
+      "air_shelf_gain_db": 2.0,
+      "zero_frame_000_dead_air": true,
+      "zero_frame_000_breath": true,
+      "ghost_or_music_bed_db_range": [
+        -22.0,
+        -19.0
+      ],
+      "default_ghost_or_music_bed_db": -21.0,
+      "native_oa_mix_percent": "1-3%",
+      "tactile_foley_db_range": [
+        -18.0,
+        -16.0
+      ],
+      "default_tactile_foley_db": -17.0,
+      "strategic_silence_enabled": true
+    },
+    "dialogue_rack": {
+      "track_assignment": "A1-A2 (Dialogue Master)",
+      "target_integrated_lufs": -14.0,
+      "pre_sum_headroom_target_lufs": -14.1,
+      "qa_gate_lufs_range": {
+        "min": -16.0,
+        "max": -14.0
+      },
+      "true_peak_ceiling_dbfs": -1.0,
+      "target_lra_lu": 5.0,
+      "frame_zero_policy": {
+        "zero_frame_000_dead_air": true,
+        "zero_frame_000_breath": true,
+        "max_onset_delay_ms": 0.0,
+        "leading_silence_and_breath_trim_threshold_db": -45.0,
+        "ffmpeg_gate": "silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB:detection=peak"
+      },
+      "equalizer": {
+        "high_pass_filter": {
+          "enabled": true,
+          "frequency_hz": 80.0,
+          "slope_db_oct": 18,
+          "ffmpeg_filter": "highpass=f=80:poles=2"
+        },
+        "de_mud_bell": {
+          "enabled": true,
+          "frequency_hz": 280.0,
+          "gain_db": -2.5,
+          "q_factor": 1.8,
+          "ffmpeg_filter": "equalizer=f=280:t=q:w=1.8:g=-2.5"
+        },
+        "presence_bell": {
+          "enabled": true,
+          "frequency_hz": 4200.0,
+          "gain_db": 2.0,
+          "q_factor": 1.2,
+          "ffmpeg_filter": "equalizer=f=4200:t=q:w=1.2:g=2.0"
+        },
+        "tactile_air_shelf": {
+          "enabled": true,
+          "frequency_hz": 10000.0,
+          "gain_db": 2.0,
+          "q_factor": 0.707,
+          "shelf_type": "high_shelf",
+          "ffmpeg_filter": "treble=g=2.0:f=10000:t=q:w=0.707"
+        }
+      },
+      "dynamics": {
+        "de_esser": {
+          "center_hz": 6200.0,
+          "threshold_dbfs": -18.0,
+          "max_reduction_db": 4.0
+        },
+        "compressor": {
+          "ratio": 2.5,
+          "threshold_db": -18.0,
+          "attack_ms": 12.0,
+          "release_ms": 65.0,
+          "knee_db": 2.0
+        },
+        "brickwall_limiter": {
+          "ceiling_dbfs": -1.0,
+          "lookahead_ms": 5.0,
+          "release_ms": 50.0
+        }
+      }
+    },
+    "music_bed_and_ghost_routing": {
+      "standard_music_bed": {
+        "track_assignment": "A3-A4 (Music Bed)",
+        "level_under_speech_db_range": [
+          -22.0,
+          -19.0
+        ],
+        "default_level_under_speech_db": -20.5,
+        "target_lufs_under_speech": {
+          "min": -36.0,
+          "max": -33.0
+        },
+        "vocal_pocket_carve": {
+          "frequency_hz": 2500.0,
+          "gain_db": -2.5,
+          "q_factor": 1.0
+        },
+        "sidechain_ducking": {
+          "enabled": true,
+          "control_signal": "A1-A2 Dialogue",
+          "target_reduction_db_under_speech": [
+            -22.0,
+            -19.0
+          ],
+          "attack_ms": 15.0,
+          "hold_ms": 120.0,
+          "release_ms": 250.0
+        },
+        "ducking_automation_db_range": [
+          -22.0,
+          -18.0
+        ]
+      },
+      "ghost_bed_routing": {
+        "track_assignment": "A3-A4-GHOST (Business-Safe Ambient / Ghost Bed)",
+        "intended_use": "Original Audio Dominance (#1 default for B2B, Real Estate, and AI-Tech Reels)",
+        "in_app_native_oa_mix_percent": "1-3%",
+        "embedded_ambient_bed_db_range": [
+          -22.0,
+          -19.0
+        ],
+        "embedded_ambient_bed_db": -21.0,
+        "embedded_ambient_bed_lufs": -35.0,
+        "approved_ghost_beds": [
+          "Original Audio Dominance (Voice-Led Native OA)",
+          "QKThr",
+          "November",
+          "Memory Reboot",
+          "Tactile Lo-Fi Focus"
+        ],
+        "nov27_0800ist_crossover_shorts_beds": [
+          "Flower In A Hurricane",
+          "Memory Reboot",
+          "QKThr",
+          "November",
+          "Christmas Market",
+          "Don't Tell Your Dreams (STOSLIV)",
+          "The Fate of Ophelia",
+          "Opalite",
+          "back to friends",
+          "NO BATID\u00c3O - Slowed",
+          "MONTAGEM PEGADORA (Slowed)"
+        ],
+        "spectral_carve": {
+          "hpf_hz": 160.0,
+          "vocal_pocket_hz": 2500.0,
+          "vocal_pocket_gain_db": -3.0,
+          "high_rolloff_hz": 9000.0
+        },
+        "ducking_automation_db_range": [
+          -22.0,
+          -18.0
+        ]
+      }
+    },
+    "tactile_foley_bus": {
+      "track_assignment": "A5-A8 (Tactile Foley & Pattern Interrupts)",
+      "target_gain_db_range": [
+        -18.0,
+        -16.0
+      ],
+      "default_gain_db": -17.0,
+      "meme_sfx_allowed": false,
+      "motion_sync_spec": "Aligned to 0.5s Frame-1 Motion Stingers (0.00s-0.30s) and Cutout Craft / Liquid Glass 2.5D Z-Space cards (150-250ms ease)",
+      "cues": {
+        "TACTILE_CLICK": {
+          "role": "ui_callout_click",
+          "gain_db": -16.0,
+          "pre_cue_frames_60fps": 0,
+          "pre_cue_ms": 0.0,
+          "frequency_profile": "Crisp mechanical/glass click transient 2.5kHz-6.5kHz, <35ms decay",
+          "trigger": "Liquid Glass 2.5D UI parallax card snap, cursor click, badge lock-in"
+        },
+        "PAPER_GLIDE": {
+          "role": "kinetic_slide_texture",
+          "gain_db": -18.0,
+          "pre_cue_frames_60fps": 4,
+          "pre_cue_ms": 66.67,
+          "frequency_profile": "Filtered tactile paper friction sweep 900Hz-5.5kHz, 120ms envelope",
+          "trigger": "Cutout Craft mixed-media reveal, document/receipt reveal, rotoscoped depth wipe"
+        },
+        "SUBTLE_WHOOSH": {
+          "role": "minimal_motion_transition_whoosh",
+          "gain_db": -17.5,
+          "pre_cue_frames_60fps": 4,
+          "pre_cue_ms": 66.67,
+          "frequency_profile": "Air-filtered transition sweep 250Hz-3.8kHz, zero heavy sub boom, 140ms envelope",
+          "trigger": "Z-space Liquid Glass push-in (150-250ms ease), 0.5s Frame-1 stinger transition, B-roll cut bridge"
+        },
+        "TACTILE_TOGGLE": {
+          "role": "state_switch_micro_interrupt",
+          "gain_db": -16.5,
+          "pre_cue_frames_60fps": 0,
+          "pre_cue_ms": 0.0,
+          "frequency_profile": "Dual-transient damped switch pop 1.8kHz + 4.2kHz",
+          "trigger": "UI toggle switch, visual contradiction cut, KPI highlight state change"
+        },
+        "SUBTLE_AIR_POP": {
+          "role": "kinetic_word_or_card_pop",
+          "gain_db": -17.0,
+          "pre_cue_frames_60fps": 4,
+          "pre_cue_ms": 66.67,
+          "frequency_profile": "Tight 180Hz-4kHz air pop without harsh sub mud",
+          "trigger": "Center-frame Frame-1 text pop-in, phrase-synced caption emphasis, rotoscoped callout entrance"
+        },
+        "POP_SWOOSH": {
+          "role": "motion_card_pop_and_whoosh_lead",
+          "gain_db": -17.0,
+          "pre_cue_frames_60fps": 4,
+          "pre_cue_frames_30fps": 4,
+          "pre_cue_ms_60fps": 66.67,
+          "pre_cue_ms_30fps": 133.33,
+          "lead_spec": "-4f lead before M:SS storyboard tile cut/card apex",
+          "frequency_profile": "Tight 180Hz-4.5kHz air pop + filtered whoosh tail, zero sub mud",
+          "trigger": "Storyboard M:SS metric pop, 2.5D Liquid Glass card slide-in, transition cut"
+        },
+        "GLASS_TAP": {
+          "role": "ui_callout_glass_tap",
+          "gain_db": -16.0,
+          "pre_cue_frames_60fps": 0,
+          "pre_cue_ms": 0.0,
+          "frequency_profile": "Crisp mechanical/glass transient 2.5kHz-6.5kHz, <35ms decay",
+          "trigger": "Storyboard M:SS Liquid Glass 2.5D UI callout tilt/snap, cursor tap, badge lock-in"
+        },
+        "CASH_REGISTER": {
+          "role": "roi_revenue_proof_chime",
+          "gain_db": -16.0,
+          "max_uses_per_edit": 1,
+          "tail_fade_sec": 1.1,
+          "pre_cue_frames_60fps": 0,
+          "pre_cue_ms": 0.0,
+          "frequency_profile": "Clean metallic chime 1.8kHz-8kHz, controlled tail faded by 1.1s",
+          "trigger": "Storyboard M:SS hero revenue/ROI/KPI data counter reveal (max 1 per reel/short)"
+        },
+        "DEEP_SUB_BOOM": {
+          "role": "hero_stat_or_frame1_sub_hit",
+          "gain_db": -16.0,
+          "max_body_ms": 450,
+          "lpf_hz": 400.0,
+          "pre_cue_frames_60fps": 0,
+          "pre_cue_ms": 0.0,
+          "frequency_profile": "Clean sub punch 30Hz-400Hz (LPF 400Hz), <=450ms decay, zero mud",
+          "trigger": "Storyboard M:SS Frame-1 stinger (0:00) or hero KPI number lock-in"
+        }
+      }
+    },
+    "trial_reels_multi_hook_audio_routing": {
+      "enabled": true,
+      "variants_per_core_script": [
+        2,
+        4
+      ],
+      "hook_window_sec": [
+        0.0,
+        3.0
+      ],
+      "frame_1_motion_stinger_window_sec": [
+        0.0,
+        0.3
+      ],
+      "policy": "Swap Frame-1 motion stinger Foley (SUBTLE_WHOOSH / SUBTLE_AIR_POP / TACTILE_CLICK) and 0-3s hook stem across 2-4 Trial Reels variants while locking core body stem (>3.00s) and maintaining 0ms Frame-0.00 speech onset and -14.0 LUFS continuity across splice."
+    },
+    "strategic_silence": {
+      "enabled": true,
+      "role": "Narrative and hook punctuation; micro-attention reset before key thesis, contradiction, or reveal",
+      "prohibited_at_frame_000": true,
+      "hook_punctuation_gap_ms_range": [
+        180,
+        280
+      ],
+      "default_hook_punctuation_gap_ms": 220,
+      "reveal_punctuation_gap_ms_range": [
+        250,
+        400
+      ],
+      "default_reveal_punctuation_gap_ms": 320,
+      "bed_and_foley_automation": "Hard-mute music/ghost bed and suppress Foley inside gap (zero reverb tail bleed); resume on next downbeat or tactile click",
+      "max_floor_dbfs": -60.0
+    },
+    "master_output": {
+      "compliance_standard": "ITU-R BS.1770-4",
+      "target_integrated_lufs": -14.0,
+      "qa_gate_lufs_min": -16.0,
+      "qa_gate_lufs_max": -14.0,
+      "max_true_peak_dbfs": -1.0,
+      "sample_rate_hz": 48000,
+      "bit_depth": 24,
+      "zero_frame_000_dead_air": true,
+      "zero_frame_000_breath": true
+    }
+  },
+  "nle_and_dsp_presets": {
+    "default_preset_id": "original_audio_dominance",
+    "premiere_pro": {
+      "essential_sound_original_audio_dominance": "Cyclops Original Audio Dominance v2.5.0 (-14.0 LUFS / 80Hz HPF / +2dB @ 10kHz / Ducking -18 to -22dB / Foley -16 to -18dB / Contact-Sheet Storyboard Gate)",
+      "essential_sound_dialogue": "Cyclops Tactile Dialogue (-14.0 LUFS / 80Hz HPF / +2dB @ 10kHz)",
+      "essential_sound_music_standard": "Cyclops Standard Bed (-19dB to -22dB under speech)",
+      "essential_sound_music_ghost": "Cyclops Ghost Bed (1-3% native OA / -19dB to -22dB embedded: QKThr, November, Memory Reboot)",
+      "tracks": {
+        "A1_A2": "Dialogue Master (-14.0 LUFS, -1.0 dBTP, 80Hz HPF, +2dB @ 10kHz, Frame 0.00 zero breath/dead air)",
+        "A3_A4": "Original Audio Dominance / Ghost Bed (-19dB to -22dB under speech; -21.0dB nominal / 1-3% native OA; hard-muted on strategic silence)",
+        "A5": "TACTILE_CLICK (-16.0 dB, 0f offset)",
+        "A6": "PAPER_GLIDE (-18.0 dB, -4f pre-cue)",
+        "A7": "SUBTLE_WHOOSH (-17.5 dB, -4f pre-cue)",
+        "A8": "TACTILE_TOGGLE / SUBTLE_AIR_POP (-16.5 to -17.0 dB)"
+      }
+    },
+    "ffmpeg_filtergraph_original_audio_dominance": "[0:a]silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB:detection=peak,highpass=f=80:poles=2,equalizer=f=280:t=q:w=1.8:g=-2.5,equalizer=f=4200:t=q:w=1.2:g=2.0,treble=g=2.0:f=10000:t=q:w=0.707,loudnorm=I=-14.0:TP=-1.0:LRA=5.0[dia];[1:a]highpass=f=160,equalizer=f=2500:t=q:w=1.0:g=-3.0,lowpass=f=9000,loudnorm=I=-14.0:TP=-1.0:LRA=3.0,volume=-21.0dB[ghost];[2:a]volume=-16.0dB[f_click];[3:a]volume=-18.0dB[f_glide];[4:a]volume=-17.5dB[f_whoosh];[5:a]volume=-16.5dB[f_toggle];[dia][ghost][f_click][f_glide][f_whoosh][f_toggle]amix=inputs=6:duration=first:normalize=0,alimiter=limit=-1.0dB:level=disabled[out]",
+    "ffmpeg_filtergraph_standard": "[0:a]silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB:detection=peak,highpass=f=80:poles=2,equalizer=f=280:t=q:w=1.8:g=-2.5,equalizer=f=4200:t=q:w=1.2:g=2.0,treble=g=2.0:f=10000:t=q:w=0.707,loudnorm=I=-14.0:TP=-1.0:LRA=5.0[dia];[1:a]highpass=f=120,equalizer=f=2500:t=q:w=1.0:g=-2.5,loudnorm=I=-14.0:TP=-1.0:LRA=4.0,volume=-20.5dB[bed];[2:a]volume=-16.0dB[f_click];[3:a]volume=-18.0dB[f_glide];[4:a]volume=-17.5dB[f_whoosh];[5:a]volume=-16.5dB[f_toggle];[dia][bed][f_click][f_glide][f_whoosh][f_toggle]amix=inputs=6:duration=first:normalize=0,alimiter=limit=-1.0dB:level=disabled[out]",
+    "ffmpeg_filtergraph_ghost_bed": "[0:a]silenceremove=start_periods=1:start_duration=0:start_threshold=-45dB:detection=peak,highpass=f=80:poles=2,equalizer=f=280:t=q:w=1.8:g=-2.5,equalizer=f=4200:t=q:w=1.2:g=2.0,treble=g=2.0:f=10000:t=q:w=0.707,loudnorm=I=-14.0:TP=-1.0:LRA=5.0[dia];[1:a]highpass=f=160,equalizer=f=2500:t=q:w=1.0:g=-3.0,lowpass=f=9000,loudnorm=I=-14.0:TP=-1.0:LRA=3.0,volume=-21.0dB[ghost];[2:a]volume=-16.0dB[f_click];[3:a]volume=-18.0dB[f_glide];[4:a]volume=-17.5dB[f_whoosh];[5:a]volume=-16.5dB[f_toggle];[dia][ghost][f_click][f_glide][f_whoosh][f_toggle]amix=inputs=6:duration=first:normalize=0,alimiter=limit=-1.0dB:level=disabled[out]"
+  },
+  "contact_sheet_master_sop_ref": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\63f3f433-7165-48a6-b897-0b10670f14ae\\POST_PRODUCTION_CONTACT_SHEET_AND_STORYBOARD_SOP.md",
+  "sonic_audio_contact_sheet_sop_ref": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\SONIC_AUDIO_CONTACT_SHEET_AND_STORYBOARD_SOP.md",
+  "visual_cue_spotting_policy": {
+    "frame_by_frame_ingestion_banned": true,
+    "prohibited_patterns": [
+      "Individual per-frame JPG/PNG dumps (frame_01.jpg, frame_02.png, ...)",
+      "ffmpeg -vf fps=... frame_%04d.png",
+      "Unresized full-res frame-by-frame visual inspection"
+    ],
+    "benchmark_reference": "C:\\AI Video Editor\\Refferences\\sa1.jpg",
+    "generator_cli": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\63f3f433-7165-48a6-b897-0b10670f14ae\\scripts\\generate_contact_sheet.py",
+    "sonic_spotting_cli": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\scripts\\spot_audio_from_contact_sheet.py",
+    "timestamp_badge_style": {
+      "format": "M:SS",
+      "position": "top-left",
+      "text_hex": "#F8C83C",
+      "outline": "dark_shadow_outline",
+      "edge_to_edge_zero_padding": true
+    },
+    "tile_fit_policy": {
+      "layout": "resized edge-to-edge N×M grid",
+      "source_fit": "preserve full frame/still; no crop and no stretch",
+      "tile_edges": "flush with zero gutters or border lines; neutral fill only in unused tile area",
+      "timestamp_coverage": "legible top-left M:SS on every sampled tile, including decode-failure placeholders",
+      "readability": "compact sheet while subject, UI, and on-screen text remain readable"
+    },
+    "aspect_grids": {
+      "16:9": {
+        "cols": 6,
+        "rows": 6,
+        "max_tiles": 36,
+        "tile_width_px": 320,
+        "tile_height_px": 180,
+        "sheet_width_px": 1920,
+        "sheet_height_px": 1080,
+        "matches_sa1_benchmark": true
+      },
+      "9:16_standard_le_65s": {
+        "duration_condition": "<= 65s",
+        "cols": 6,
+        "rows": 4,
+        "max_tiles": 24,
+        "tile_width_px": 180,
+        "tile_height_px": 320,
+        "sheet_width_px": 1080,
+        "sheet_height_px": 1280
+      },
+      "9:16_extended_gt_65s": {
+        "duration_condition": "> 65s",
+        "cols": 9,
+        "rows": 4,
+        "max_tiles": 36,
+        "tile_width_px": 180,
+        "tile_height_px": 320,
+        "sheet_width_px": 1620,
+        "sheet_height_px": 1280
+      }
+    }
+  },
+  "pre_execution_storyboard_gate": {
+    "mandatory": true,
+    "owner_confirmation_required_from": "Ankit Sengupta",
+    "approval_field": "storyboard_approved",
+    "block_full_mix_and_sfx_render_until_approved": true,
+    "storyboard_template_ref": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\scripts\\audio_cue_storyboard_template.json",
+    "department_storyboard_schema_ref": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\63f3f433-7165-48a6-b897-0b10670f14ae\\scripts\\storyboard_template.json",
+    "dialogue_gate_lufs_range": [
+      -16.0,
+      -14.0
+    ],
+    "ducking_automation_db_range": [
+      -22.0,
+      -18.0
+    ],
+    "post_render_qa_requires_single_contact_sheet_and_ebur128": true
+  }
+}

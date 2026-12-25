@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "summary": "continue all the tasks that failed and resume from where everyone left off i have changed the account so despite of the limit reached message continue with the",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-ChildItem -Force | Select-Object Name,Length,LastWriteTime'",
+      "cwd": "."
+    },
+    {
+      "id": "s2",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737' -Directory -Recurse -Depth 4 -ErrorAction SilentlyContinue | Where-Object { \"'$_.Name -eq '\"'youtube-creator-shortlisting' } | Select-Object -ExpandProperty FullName\"",
+      "cwd": "."
+    },
+    {
+      "id": "s3",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content youtube_creator_sprint_handoff.md; Get-Content youtube_creator_activity_log.md -Tail 160'",
+      "cwd": "."
+    },
+    {
+      "id": "s4",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\.agents\\\\skills' -Recurse -Filter SKILL.md -ErrorAction SilentlyContinue | Where-Object { \"'$_.FullName -match '\"'youtube-creator-shortlisting' } | Select-Object -ExpandProperty FullName\"",
+      "cwd": "."
+    },
+    {
+      "id": "s5",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content youtube_creator_activity_log.md -Tail 55'",
+      "cwd": "."
+    },
+    {
+      "id": "s6",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command 'Get-Content youtube_creator_sprint_handoff.md -Tail 90'",
+      "cwd": "."
+    },
+    {
+      "id": "s7",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\skills\\\\.revisions\\\\6d2efd7e6b9424b17abac227ac20f3828cf4f6c3de8b5773df4c1c32de2d8cfc\\\\SKILL.md' -Raw\"",
+      "cwd": "."
+    },
+    {
+      "id": "s8",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content 'C:\\\\Users\\\\Lenovo\\\\.agents\\\\skills\\\\agent-reach\\\\SKILL.md' -Raw\"",
+      "cwd": "."
+    },
+    {
+      "id": "s9",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b' -Recurse -Depth 3 -File | Where-Object { \"'$_.Name -match '\"'youtube|creator|scout|volt|pipeline|watcher|lane|crm|sprint' } | Select-Object FullName,Length,LastWriteTime | Sort-Object LastWriteTime -Descending\"",
+      "cwd": "."
+    },
+    {
+      "id": "s10",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; \"'$rows=Import-Csv (Join-Path $p '\"'youtube_creator_audit_register.csv'); \"'$rows | Group-Object lane,status | Sort-Object Name | ForEach-Object { [pscustomobject]@{Lane=$_.Group[0].lane;Status=$_.Group[0].status;Count=$_.Count} } | Format-Table -AutoSize; Select-String -Path (Join-Path $p '\"'youtube_creator_activity_log.md') -Pattern 'Scout-ICP|Cipher|Forge|Shortform-Lead|Pipeline|Watcher|Volt' | Select-Object -Last 40 | ForEach-Object { \"'$_.Line }'",
+      "cwd": "."
+    },
+    {
+      "id": "s11",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b' -Recurse -Depth 4 -File | Where-Object { \"'$_.Name -match '\"'youtube|creator|scout|volt|pipeline|watcher|lane|crm|sprint' } | Sort-Object LastWriteTime -Descending | Select-Object @{n='Relative';e={\"'$_.FullName.Replace('\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\','')}},Length,LastWriteTime | Format-Table -Wrap\"",
+      "cwd": "."
+    },
+    {
+      "id": "s12",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\youtube_creator_audit_register.csv'; \"'$r=Import-Csv $p; $r[0].PSObject.Properties.Name -join '\"', '; \"'$r | Select-Object -Last 30 | Select-Object creator_id,creator_name,lane,status,last_audited,next_action | Format-Table -Wrap'",
+      "cwd": "."
+    },
+    {
+      "id": "s13",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\youtube_creator_audit_register.csv'; \"'$r=Import-Csv $p; $r | Group-Object lane_agent,status | ForEach-Object { [pscustomobject]@{Agent=$_.Group[0].lane_agent;Status=$_.Group[0].status;Count=$_.Count} } | Sort-Object Agent,Status | Format-Table -AutoSize; $r | Where-Object { $_.status -eq '\"'incomplete' } | Select-Object -Last 22 creator_name,lane_agent,last_audited_at,search_batch_id,next_action | Format-Table -Wrap\"",
+      "cwd": "."
+    },
+    {
+      "id": "s14",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\youtube_creator_audit_register.csv'; \"'$r=Import-Csv $p; $r | Where-Object { $_.status -eq '\"'incomplete' -and \"'$_.lane_agent -match '\"'Shortform-Lead|Cipher|Watcher|Volt|Scout-ICP — business' } | Select-Object creator_name,lane_agent,professional_base,subscriber_count,views_mean,not_shortlisted_reason,next_action | Format-List\"",
+      "cwd": "."
+    },
+    {
+      "id": "s15",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; @'\n## 2026-12-04 18:38 Asia/Calcutta — continuation triage before resuming stalled lanes\n- Read the current sprint handoff and activity log, inspected the shared audit-register statuses, and checked current bot/thread availability and outstanding assignments. No assignment from this conversation remains outstanding; the Dec 4 lane/re-run threads are closed, except the Instagram audit waiting on the person. Vanguard is currently marked unavailable (needs setup); Echo-IG is waiting on the Instagram connection.\n- Current register totals: 138 records — 46 incomplete, 77 excluded, 14 duplicate, 1 identity mismatch, 0 qualified. These are register status counts only; no outreach was sent in this check.\n- Explicit remaining cursors: Scout-ICP batch 002 metadata screen for its 12 saved channel URLs (no new search); Volt batch 004 video audit for 13 saved channel IDs (no new search); Pipeline exact CRM/reference identity scan plus seven saved Gmail Sent recipient queries from 18:28; Shortform-Lead's 10 incomplete records (continue saved channel feeds and gate checks only); Cipher's single incomplete Reventure Consulting row (narrowly recover missing subscriber/source evidence); Watcher's two incomplete rows need only the missing subscriber/base evidence. Do not repeat completed searches or contact creators.\n- The Watcher recovery report also records a limit interruption after eight of ten metadata records; retry only that existing failed thread and reconcile it against the completed Mia McGrath audit already logged at 18:28.\n- Next: resume only these cursors on their existing agent work threads where possible; record each accepted retry/assignment and any refusal/blocker before more searching occurs.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_activity_log.md'); @'\n## Continuation checkpoint — 2026-12-04 18:38 Asia/Calcutta\nCurrent local register status: 138 records (46 incomplete, 77 excluded, 14 duplicate, 1 identity mismatch, 0 qualified). Last inspected cursors: Scout-ICP 12 saved channels for metadata only; Volt 13 saved IDs for latest-upload audit; Pipeline exact CRM/Gmail Sent preflight; Shortform-Lead 10 incomplete records; Cipher one cached Reventure Consulting row; Watcher two incomplete records plus one failed recovery thread at the eight-of-ten video-metadata point. No new search or outreach was performed in this triage. Current roster shows Vanguard unavailable and Echo-IG waiting for Instagram connection; no conversation assignment is outstanding. Continue from these saved rows and log each result before another search. See the activity log for the full pre-resume status.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_sprint_handoff.md'); 'checkpoint appended'\"",
+      "cwd": "."
+    },
+    {
+      "id": "s16",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; @'\n## 2026-12-04 18:39 Asia/Calcutta — failed-thread retries accepted\n- Retried Watcher's existing #Dec 4 Watcher Failed Task Recovery thread (84e3f6d2-7104-4a7f-ab19-f83d46beb701). The retry was accepted and is running as a new request; instruction: continue after the eight-of-ten checkpoint, reconcile the existing 10-video audit, and avoid repeating completed work.\n- Retried Vanguard's existing #Dec 4 YouTube Sprint — Finish Pending Lanes thread (434f5a5c-d7b5-4f75-85e7-7de27329f154). The retry was accepted and is running as a new request; instruction: continue the existing lane coordination, check whether setup is resolved, and report a precise blocker if not.\n- Neither result has returned yet. No new creator search, CRM mutation, contact, or outreach was performed by this turn. Wait for these existing runs to return before opening duplicate lane assignments; then reconcile their outputs against the 18:38 local register and update the checkpoint.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_activity_log.md'); @'\n## 2026-12-04 18:39 Asia/Calcutta — retry state\nWatcher’s existing failed recovery thread and Vanguard’s existing pending-lanes thread were each retried once after the owner said the account had changed. Both retries were accepted and are running; no result has returned yet. Do not open duplicate lane jobs until these runs report. No new research or outreach was done in the retry step.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_sprint_handoff.md'); 'retry checkpoint appended'\"",
+      "cwd": "."
+    },
+    {
+      "id": "s17",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command \"Get-Content 'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\memory\\\\work-log.md' -Raw\"",
+      "cwd": "."
+    },
+    {
+      "id": "s18",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; \"'$r=Import-Csv (Join-Path $p '\"'youtube_creator_audit_register.csv'); \"'$r | Group-Object status | ForEach-Object { [pscustomobject]@{Status=$_.Name;Count=$_.Count} } | Format-Table -AutoSize; Get-Item (Join-Path $p '\"'youtube_creator_audit_register.csv'),(Join-Path \"'$p '\"'youtube_creator_activity_log.md') | Select-Object Name,Length,LastWriteTime; Get-Content (Join-Path \"'$p '\"'youtube_creator_activity_log.md') -Tail 45\"",
+      "cwd": "."
+    },
+    {
+      "id": "s19",
+      "label": "Ask 392110ea",
+      "where": "bot",
+      "kind": "delegate",
+      "tasks": [
+        {
+          "bot": {
+            "id": "392110ea-24f5-4bc0-8d15-44e56f534294",
+            "name": "Watcher",
+            "role": "Competitive Researcher"
+          },
+          "message": "Continue your Dec 4 audit correction. The owner wants the shared ledger reusable. Repair Mia McGrath's existing register row using the exact ten URLs/dates/views already in the 18:28 activity-log entry; do not query YouTube again. Fill record key/channel ID, all ten upload triplets, n/sum/mean, exclusion reason and next action. Preserve other rows. Then narrowly check whether Ontario Real Estate with Mike Carpino and Money Degree have cached/direct public subscriber/base evidence; otherwise leave them incomplete with a precise next action. Do not rerun completed trend scans or contact anyone. Shared handoff files are in C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b: youtube_creator_sprint_handoff.md, youtube_creator_audit_register.csv, youtube_creator_activity_log.md. Read them if accessible; if not, report the specific access blocker and attach only a concise delta.",
+          "doneWhen": "Mia's row contains all logged source evidence and arithmetic, or you report the unrepairable field. The two rows have source-backed values or precise blockers. No new query or outreach."
+        }
+      ],
+      "review": {
+        "rounds": 1
+      }
+    },
+    {
+      "id": "s20",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\youtube_creator_audit_register.csv'; \"'$r=Import-Csv $p; $r | Where-Object {$_.status -eq '\"'incomplete' -and \"'$_.lane_agent -eq '\"'Shortform-Lead'} | Select-Object -ExpandProperty creator_name; \"'$r | Where-Object {$_.status -eq '\"'incomplete' -and \"'$_.lane_agent -eq '\"'AI/SaaS/tech (Volt)'} | Select-Object -ExpandProperty creator_name; \"'$r | Where-Object {$_.status -eq '\"'incomplete' -and \"'$_.lane_agent -eq '\"'Scout-ICP — business/education'} | Select-Object -ExpandProperty creator_name\"",
+      "cwd": "."
+    },
+    {
+      "id": "s21",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b\\\\youtube_creator_audit_register.csv'; Import-Csv \"'$p | Where-Object {$_.lane_agent -eq '\"'Cipher'} | Select-Object creator_name,status,channel_id,youtube_url,not_shortlisted_reason,dedup_source | Format-Table -Wrap\"",
+      "cwd": "."
+    },
+    {
+      "id": "s22",
+      "label": "Ask a9cda65e, 7adb00ac, f2b81ae9, 8556bab6, decf3109 and a94e5141",
+      "where": "bot",
+      "kind": "delegate",
+      "tasks": [
+        {
+          "bot": {
+            "id": "a9cda65e-e827-4caf-821d-8ab595e36a00",
+            "name": "Scout-ICP",
+            "role": "ICP Creator Discovery & Screener"
+          },
+          "message": "Resume Scout's saved business/education metadata cursor only: Federico Bolanos (@FedericoBolanos), AI Maskman (@AImaskman), Saqlain Khan (@The_SaqlainKhan), Digital Sculler (@digitalsculler), All About Money (@all_about_money_making), Digital Dollars (@digitaldollars5), Grow with Alex (@growwithalex), Dhruv Rathee (@dhruvrathee), MegaloMedia (@megalomedia), E'Calm (@emmiescalm), DecodingYT (@decodingyt), Invisible Gyan (@Invisiblegyan_official). These are the 12 saved URLs from batch 002. Do not rerun discovery. Verify subscriber band and professional-base sources/date; only in-band candidates proceed through missing gates from saved feeds. Check exact channel ID/URL against register/CRM. India channel-country/topics are not proof of professional base. Update each row and append a checkpoint before any later lookup. No contact/outreach. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "All 12 saved rows have source-backed status or precise blockers; no repeat discovery or outreach."
+        },
+        {
+          "bot": {
+            "id": "7adb00ac-182d-43b6-a048-0452a32ddc45",
+            "name": "Cipher",
+            "role": "Finance & Real Estate Outreach Specialist"
+          },
+          "message": "Continue the saved finance/real-estate lane from your latest Dec 4 report. Vanguard reported 0 qualified / 5 incomplete / 5 CRM duplicates; treat that as a lead only. Reconcile the exact ten identities and match evidence to the shared register, including CRM key/URL or email for each duplicate; do not relabel unrelated older records. Then narrowly resolve the one shared incomplete Reventure Consulting (Nick Gerli) row (https://www.youtube.com/@ReventureConsulting/videos) using cached/public evidence only; no broad discovery. Log exact source/date, status and next action. No contact/outreach. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "Reported 5/5 outcomes are reconciled to exact evidence, Reventure is verified or has a precise blocker, and the register/activity log are updated."
+        },
+        {
+          "bot": {
+            "id": "f2b81ae9-2e47-4ae4-be3b-5637dd2bafc4",
+            "name": "Volt",
+            "role": "AI & SaaS Outreach Specialist"
+          },
+          "message": "Resume only Volt's saved batch 004 IDs: How I AI UCRYY7IEbkHLH_ScJCu9eWDQ; InsiderForce UC8L6EV01fAJ2A0sDpsQ-T5g; The Tech Girl UCjzWsRM05uCgkSEELJZWciA; kaye.creatives UCDHy_qf3CJ8azlfbJKEGIHw; Rourke UCv7m_ohx9SNmgeyOScsG_Pw; Tristen O'Brien UCruPFdKtGG8Oz5dvha6WWgA; ItsKeaton UCROsCSoY7I_QZuS4QGQckOA; BridgeMind UCwaTGE53GLGC3fDClVl_7TA; Edward Sturm UCDxhBSgPvrFvyXLdpmygDhg; Nick Automates UCUX5AP1M0mBbgUi_WklPbOQ; Code With Yousaf UCZyFxfw1M44QyjRv751MlGg; Withmesravani_ UCYed9SRwNY_EU1bwDH54m6A; AI Unboxed UCi369jkK9Ro-MrElPQzuqkw. Do not discover new channels. Vanguard mentioned two potential qualifiers; identify and verify those only if they are in this set, with all ten URLs/dates/views, professional base, cadence, public $250/edit evidence and exact dedup. Mark qualified only if every gate passes. Checkpoint each batch; no contact/outreach. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "All 13 saved IDs have final evidence-backed statuses or precise blockers; any two claimed qualifiers are reconciled to all gates. No new discovery or outreach."
+        },
+        {
+          "bot": {
+            "id": "8556bab6-b95c-4f6c-b556-e2ceef5edb23",
+            "name": "Shortform-Lead",
+            "role": "Short-Form Creator Acquisition Lead"
+          },
+          "message": "Resume all incomplete Shortform-Lead rows from the shared register (Hridyam Jain, HinExp, Mubasshir Official, Arif Xplained, Shubham Rajput, Kalliopi Lyviaki, PureBusiness, Old Money Documentaries, Open Residency; there may be duplicate-version rows for Open Residency—preserve and reconcile them). Continue from saved upload cursors. Do not repeat completed metadata already recorded for Kalliopi Lyviaki, Old Money Documentaries, PureBusiness or Open Residency; complete only missing gates/business/dedup from cached evidence. Channel country and India-focused topics are leads, not proof of professional base. Update row statuses and checkpoint before further lookup. No discovery or contact/outreach. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "Every saved incomplete row has an evidence-backed status or exact blocker, with duplicate-version rows reconciled; no repeated checks or outreach."
+        },
+        {
+          "bot": {
+            "id": "decf3109-1d7c-47a7-9fd9-1f7a41238fe7",
+            "name": "Forge",
+            "role": "Agency & Media Outreach Specialist"
+          },
+          "message": "Resume only the interrupted coaches/entrepreneurs lane from its last saved cursor. Reconcile your existing Dec 4 report with the shared register first; do not repeat candidates or completed checks. Finish saved candidate gates and record exact source set, examined IDs, status counts, evidence, cursor and next step in the shared activity log; update the register before any next search. Keep 50k–150k subscribers, >=95k mean across latest ten eligible long-form uploads, cadence, eligible professional base and public evidence for $250/edit strict; no guessed contacts or outreach. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "Forge's saved lane is completed with evidence/checkpoint or returned with exact blockers, without repeated search or outreach."
+        },
+        {
+          "bot": {
+            "id": "a94e5141-68ee-40aa-a628-82c812ba7845",
+            "name": "Pipeline",
+            "role": "Pipeline & Workflow Coordinator"
+          },
+          "message": "Continue the saved exact-key CRM/Gmail Sent preflight from the 18:28 activity log. Check the candidate channel IDs/YouTube URLs and these seven saved public business email queries against the current CRM, supplied reference and connected Gmail Sent only: Colabaihustle@gmail.com; aivideoschool@welovecreators.org; aixplore06@gmail.com; business@jbxyt.com; aiwithselin@gmail.com; soorya.aaradhya@gmail.com; Hridyamjain@gmail.com. Record exact match evidence (CRM key/URL/email; Sent recipient/subject/date/thread ID); update only relevant dedup fields. Do not restart historical broad Sent pagination, infer from names, or send messages. Append timestamped results/cursor. Shared local files: C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_sprint_handoff.md, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_audit_register.csv, C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\youtube_creator_activity_log.md. File attachments are unavailable because shared attachment storage is full; use these paths if readable and report any access problem.",
+          "doneWhen": "The saved exact-key scan and seven recipient queries have source-backed outcomes, relevant dedup fields are updated, and no outreach was sent."
+        }
+      ],
+      "review": {
+        "rounds": 1
+      }
+    },
+    {
+      "id": "s23",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; @'\n## 2026-12-04 18:45 Asia/Calcutta — reconciliation and direct lane re-dispatch\n- Watcher retry returned completed: Mia McGrath's latest-ten audit is confirmed from the 18:28 log (10 videos, 136,515 total, 13,651.5 mean; excluded on views). Watcher found that the register row is missing its record ID and all ten URL/date/view cells. No register edit was made by Watcher. His checkpoint is now included in this activity log; repair is assigned back to Watcher.\n- Vanguard retry returned completed but did not resume lane work: its report said the provider still was not signed in. The current roster subsequently listed Vanguard as available, but no new Vanguard work was run. Remaining lanes were routed directly to the available specialists.\n- First re-dispatch attempts with file attachments were refused because shared attachment storage is full; nothing was sent on those attempts. Path-only briefs were then accepted for Watcher (request b4085a5d-3bbd-4830-8d8c-ea25d4390550), Scout-ICP (492bb7ce-3256-42e4-a5a5-d7d6bf2549b3), Cipher (603cbee3-3b09-486d-bf0c-27ecb879a496), Volt (664a8f9b-bfd2-4e75-a452-6f2380ce41ba), Shortform-Lead (c0bcb085-44fa-4946-b41f-fffaa6232f26), and Forge (86d59c13-782f-415f-a15d-51a042b9277e). These are assigned/queued, not completed.\n- Pipeline's exact CRM/Gmail Sent dedup continuation was not sent: after five new threads were opened this turn, the tool refused a sixth and explicitly instructed not to retry. It remains the only requested lane not dispatched; the 18:28 exact-key/7-address cursor is preserved above.\n- Current local register still shows 138 records: 46 incomplete, 77 excluded, 14 duplicate, 1 identity mismatch, 0 qualified. The queued agents have not yet returned updates to this workspace. No outreach or CRM mutation occurred in this dispatch step.\n- Next: wait for the accepted specialist results to return and reconcile their evidence into this register. Pipeline dedup requires another turn because of the five-new-thread cap.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_activity_log.md'); @'\n## Follow-up dispatch — 2026-12-04 18:45 Asia/Calcutta\nWatcher confirmed the ten-video arithmetic for Mia McGrath but flagged missing ten-upload cells and a blank key in the shared register; correction is queued with Watcher. Vanguard's retry did not coordinate lanes due to its provider sign-in report. Path-only continuations are queued for Scout-ICP, Cipher, Volt, Shortform-Lead and Forge; their request IDs and scope are in the activity log. Pipeline's CRM/Gmail dedup continuation was not sent because the five-new-thread limit refused a sixth thread; do not claim it is assigned. Current register totals remain 138 (46 incomplete, 77 excluded, 14 duplicate, 1 identity mismatch, 0 qualified), with no outreach.\n'@ | Add-Content -LiteralPath (Join-Path \"'$p '\"'youtube_creator_sprint_handoff.md'); 'dispatch outcomes logged'\"",
+      "cwd": "."
+    },
+    {
+      "id": "s24",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; \"'$f=Join-Path $p '\"'youtube_creator_audit_register.csv'; \"'$l=Join-Path $p '\"'youtube_creator_activity_log.md'; \"'$rows=Import-Csv $f; $rows | Group-Object status | ForEach-Object { [pscustomobject]@{Status=$_.Name;Count=$_.Count} } | Format-Table -AutoSize; Get-Item $f,$l | Select-Object Name,Length,LastWriteTime; $rows | Where-Object {$_.creator_name -eq '\"'Mia McGrath'} | Select-Object record_id,creator_name,channel_id,status,eligible_longform_uploads_n,views_sum,views_mean,upload_1_url,upload_1_date,upload_1_views,upload_10_url,upload_10_date,upload_10_views,not_shortlisted_reason | Format-List; \"'$rows | Where-Object {$_.lane_agent -eq '\"'Shortform-Lead'} | Group-Object status | ForEach-Object {[pscustomobject]@{Lane='Shortform-Lead';Status=\"'$_.Name;Count=$_.Count}} | Format-Table -AutoSize; Get-Content $l -Tail 70'",
+      "cwd": "."
+    },
+    {
+      "id": "s25",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$root='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\15df73e4-5ed5-49d9-9551-6353fe649737\\\\a20190ee-696d-403a-a19f-0f04142a946b'; \"'$r=Import-Csv (Join-Path $root '\"'youtube_creator_audit_register.csv'); 'LANE_COUNTS'; \"'$r | Group-Object lane_agent,status | Sort-Object Name | ForEach-Object {[pscustomobject]@{Lane=$_.Group[0].lane_agent;Status=$_.Group[0].status;Count=$_.Count}} | Format-Table -AutoSize; '\"'MIA_UPLOAD_CELLS'; \"'$m=$r|Where-Object {$_.creator_name -eq '\"'Mia McGrath'}; 1..10 | ForEach-Object {\"'$n=$_; [pscustomobject]@{N=$n;Url=[bool]$m.\"upload_${n}_url\";Date=[bool]$m.\"upload_${n}_date\";Views=[bool]$m.\"upload_${n}_views\"}} | Format-Table -AutoSize; '\"'KEY_ROWS'; \"'$r | Where-Object {$_.lane_agent -in @('\"'Scout-ICP — business/education','AI/SaaS/tech (Volt)','Cipher','Forge','Shortform-Lead')} | Select-Object creator_name,lane_agent,status,subscriber_count,views_mean,not_shortlisted_reason,dedup_status | Format-Table -Wrap\"",
+      "cwd": "."
+    },
+    {
+      "id": "s26",
+      "label": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "\"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\" -Command '$p='\"'C:\\\\Users\\\\Lenovo\\\\.openmausbot\\\\task-workspaces\\\\a9cda65e-e827-4caf-821d-8ab595e36a00\\\\103aedc2-2d32-4c6f-8960-1a185233675b\\\\youtube_creator_metadata_continuation_2026-12-04.csv'; if (Test-Path -LiteralPath \"'$p) { Get-Item -LiteralPath $p | Select-Object FullName,Length,LastWriteTime; $r=Import-Csv -LiteralPath $p; if ($r.Count -gt 0) { $r[0].PSObject.Properties.Name -join '\"', '; \"'$r | Select-Object -First 12 | Format-List } } else { '\"'artifact path unavailable' }\"",
+      "cwd": "."
+    },
+    {
+      "id": "s27",
+      "label": "Review what came back and report",
+      "where": "bot",
+      "kind": "ai",
+      "deterministic": false,
+      "prompt": "Review what came back against the request and report to the person: continue all the tasks that failed and resume from where everyone left off i have changed the account so despite of the limit reached message continue with the handed task for each agent",
+      "input": {
+        "$step": "s22",
+        "path": "text"
+      },
+      "example": "I’ll verify the updated shared register and handoff, then record which specialist work is complete and what is still waiting on your Browser tab."
+    }
+  ]
+}

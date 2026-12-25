@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "summary": "acnkowledge the issue and deleate the duplicate prs and see the email and git message",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Search emails",
+      "where": "app",
+      "kind": "app",
+      "app": "gmail",
+      "tool": "gmail.search_emails",
+      "args": {
+        "max_results": 10,
+        "query": "OrgExplorer OR loungemesh OR fossasia OR aossie"
+      }
+    },
+    {
+      "id": "s2",
+      "label": "Ask GSoC-Lead",
+      "where": "bot",
+      "kind": "delegate",
+      "tasks": [
+        {
+          "bot": {
+            "id": "44ed2836-b546-4ca8-9a89-1ecb5ec8d33b",
+            "name": "GSoC-Lead",
+            "role": "GSoC 2027 Strategy & Selection Lead"
+          },
+          "message": "From Ankit's Gmail:\n1. **Close `fossasia/loungemesh#322`:** `@Mateeb-Haider` commented `@Saksham-Sirohi Duplicate of #297. Close this in favour of that issue.` Please close PR `#322` politely acknowledging the duplicate.\n2. **Review `AOSSIE-Org/OrgExplorer#494`:** `@coderabbitai[bot]` requested changes (`Assert the options in both organization dropdowns. Preserve organization identity in the repository lookup`). Please inspect those review comments, fix any valid issue cleanly, verify full local build/tests pass with zero errors, and push the verified update."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "label": "Review what came back and report",
+      "where": "bot",
+      "kind": "ai",
+      "deterministic": false,
+      "prompt": "Review what came back against the request and report to the person: acnkowledge the issue and deleate the duplicate prs and see the email and git message",
+      "input": {
+        "$step": "s2",
+        "path": "text"
+      },
+      "example": "Done:\n\n- **`fossasia/loungemesh#322`:** **Closed** (duplicate of `#297`).\n- **`AOSSIE-Org/OrgExplorer#494`:** Addressed both `@coderabbitai[bot]` review comments and pushed commit `7c97829` (`src/pages/AnalyticsPage.jsx` now preserves org identity in `filteredPulls`; `src/pages/AnalyticsPage.dropdown.test.jsx` asserts both dropdowns and `OrgB` + `shared` = `67.0%`).\n  - **Verified:** `npm run build` passed (2.72s) and `npx vitest run src/pages/AnalyticsPage.dropdown.test.jsx` passed (**3/3**)."
+    }
+  ]
+}

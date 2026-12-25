@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "calibration_version": "2.4.0 (Nov 27, 2026 08:00 AM IST Delta)",
+  "schema_and_compliance_checks": {
+    "matrix_schema_valid": true,
+    "radar_schema_valid": true,
+    "original_audio_dominance_locked_rank_1_b2b_real_estate": true,
+    "nov27_0800ist_crossover_shorts_beds_count": 11,
+    "nov27_0800ist_crossover_shorts_beds_indexed": [
+      "Flower In A Hurricane",
+      "Memory Reboot",
+      "QKThr",
+      "November",
+      "Christmas Market",
+      "Don't Tell Your Dreams (STOSLIV)",
+      "The Fate of Ophelia",
+      "Opalite",
+      "back to friends",
+      "NO BATID\u00c3O - Slowed",
+      "MONTAGEM PEGADORA (Slowed)"
+    ],
+    "nov27_ghost_beds_indexed": [
+      "QKThr",
+      "November",
+      "Memory Reboot"
+    ],
+    "ig_active_movers_indexed_count": 7,
+    "yt_active_movers_indexed_count": 11,
+    "trial_reels_multi_hook_audio_routing_configured": true,
+    "strategic_silence_configured": true,
+    "compliance_zero_meme_sfx_and_zero_external_creators": true
+  },
+  "dsp_measurements": {
+    "dialogue_master": {
+      "integrated_lufs": -14.18,
+      "true_peak_dbfs": -5.24,
+      "lra_lu": 0.3,
+      "threshold_lufs": -24.18
+    },
+    "original_audio_dominance_minus_21_0db_with_strategic_silence": {
+      "integrated_lufs": -14.45,
+      "true_peak_dbfs": -4.76,
+      "lra_lu": 0.2,
+      "threshold_lufs": -24.45
+    },
+    "bed_upper_boundary_minus_19_0db": {
+      "integrated_lufs": -14.11,
+      "true_peak_dbfs": -4.66,
+      "lra_lu": 0.3,
+      "threshold_lufs": -24.11
+    },
+    "bed_lower_boundary_minus_22_0db": {
+      "integrated_lufs": -14.13,
+      "true_peak_dbfs": -4.8,
+      "lra_lu": 0.2,
+      "threshold_lufs": -24.13
+    }
+  },
+  "frame_0_00_dead_air_and_breath_check": {
+    "raw_before_gate": {
+      "frame_0_duration_ms": 16.67,
+      "frame_0_peak_dbfs": -120.0,
+      "frame_0_rms_dbfs": -120.0,
+      "zero_dead_air_and_breath_passed": false
+    },
+    "master_after_gate": {
+      "frame_0_duration_ms": 16.67,
+      "frame_0_peak_dbfs": -8.07,
+      "frame_0_rms_dbfs": -17.25,
+      "zero_dead_air_and_breath_passed": true
+    }
+  },
+  "strategic_silence_punctuation_check": {
+    "window_sec": [
+      2.01,
+      2.24
+    ],
+    "duration_ms": 230.0,
+    "peak_dbfs": -120.0,
+    "rms_dbfs": -120.0,
+    "silence_floor_passed": true
+  },
+  "deliverable_paths": {
+    "nov27_0800ist_audio_matrix": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\daa4c84b-1ece-44e5-a853-a2da150e84c0\\tactile_audio_matrix_nov27_0800ist_delta.json",
+    "nov27_0800ist_audio_radar_index": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\daa4c84b-1ece-44e5-a853-a2da150e84c0\\audio_radar_index_nov27_0800ist_delta.json",
+    "nov27_0800ist_audio_report": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\daa4c84b-1ece-44e5-a853-a2da150e84c0\\SONIC_NOV27_0800IST_AUDIO_REPORT.md",
+    "verification_script": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\daa4c84b-1ece-44e5-a853-a2da150e84c0\\verify_tactile_audio_matrix_nov27_0800ist.py",
+    "verification_results": "C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\daa4c84b-1ece-44e5-a853-a2da150e84c0\\tactile_verification_results_nov27_0800ist.json"
+  },
+  "synced_shared_paths": {
+    "audio_mastering_template": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\audio-mastering-template.json",
+    "audio_radar_index": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\audio_radar_index.json",
+    "sfx_playbook": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\sfx-playbook.md",
+    "mastering_verification_results": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\mastering_verification_results.json"
+  }
+}

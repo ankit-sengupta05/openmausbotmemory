@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "summary": "Run Run mcp_browser_agent_browser_open, Run Run mcp_agents_request_sign_in, Run Run mcp_browser_agent_browser_get_url, Run Run mcp_browser_agent_browser_snapsho",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run Run mcp_browser_agent_browser_open",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Run mcp_browser_agent_browser_open"
+    },
+    {
+      "id": "s2",
+      "label": "Run Run mcp_agents_request_sign_in",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Run mcp_agents_request_sign_in"
+    },
+    {
+      "id": "s3",
+      "label": "Run Run mcp_browser_agent_browser_get_url",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Run mcp_browser_agent_browser_get_url"
+    },
+    {
+      "id": "s4",
+      "label": "Run Run mcp_browser_agent_browser_snapshot",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Run mcp_browser_agent_browser_snapshot"
+    },
+    {
+      "id": "s5",
+      "label": "Run Run mcp_browser_agent_browser_open",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Run mcp_browser_agent_browser_open"
+    }
+  ]
+}

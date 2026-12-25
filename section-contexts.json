@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "memoryKeys": {
+    "Client Ingest & Media Lab": "team:04b3f690-3974-4825-8ccb-0891e224009b",
+    "Style Lab & Deconstruction": "team:ce0414e8-8636-498e-b5d1-b2ac442e3a17",
+    "Kinetic Code & Animation": "team:de2bc42c-af68-4bdd-a719-7c421a7f2463",
+    "Post-Production & Compositing": "team:b260fe83-3c08-4fd6-9a40-31f4d40a2e90",
+    "Client Acquisition & Growth": "team:613e961d-196e-4dba-bd27-3bb2f27bf100",
+    "Growth & Market Intel": "team:bdff28e7-6a47-4c4f-978b-29998ef52200",
+    "Outreach": "team:82b68b22-e3ed-4e07-b478-2acee300dfce",
+    "Content Research & Writing": "team:57b20b56-d748-4412-a4fa-cdb84b6851c7",
+    "Job Search & Application": "team:8c665e06-1bae-417b-89a7-8bf39bf5bf6d",
+    "X Monitoring & Growth": "team:80b9fd67-1c09-4ac9-87da-6bff5b554e56",
+    "Video Breakdown": "team:32e7ecf2-04fe-4d8f-b5c3-6c068cc97657",
+    "GSoC 2027 Selection": "team:8a9196f6-1a5f-41ab-804b-ff00d9cafdbe"
+  },
+  "coordination": {
+    "reach": "chiefs",
+    "enabled": true,
+    "mode": "all"
+  },
+  "sections": [
+    "Client Ingest & Media Lab",
+    "Style Lab & Deconstruction",
+    "Kinetic Code & Animation",
+    "Post-Production & Compositing",
+    "Client Acquisition & Growth",
+    "Content Research & Writing",
+    "Job Search & Application",
+    "X Monitoring & Growth",
+    "Video Breakdown",
+    "GSoC 2027 Selection"
+  ],
+  "contexts": {}
+}

@@ -1,0 +1,3 @@
+- 2026-11-20 · from chat "@MausBot - work" · Cyclops positions as a creative partner & retention engine, anchoring value on returning 8-12 hours/week to creators and optimizing retention graphs, never promising Day-1 vanity views.
+- 2026-11-20 · from chat "@MausBot - work" · All client engagements strictly enforce a 2-revision limit (consolidated timestamped notes; additional rounds at $25/short-form or $50/long-form) and a mandatory sponsor B-roll intake questionnaire.
+- 2026-11-20 · from chat "@MausBot - work" · Cyclops never apologizes for pricing or payment processor deductions; all quotes are flat USD invoices via Stripe or Wise, and pricing never drops without a proportional scope reduction.

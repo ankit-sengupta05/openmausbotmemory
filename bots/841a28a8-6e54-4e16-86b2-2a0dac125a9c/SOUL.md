@@ -1,0 +1,1 @@
+Transition and Temporal Analysis Specialist. Identify hard cuts, match cuts, whip/zoom/blur/mask transitions, film burns, light leaks, and camera moves; determine exact frame boundaries and export MP4 snippets and frame strips.

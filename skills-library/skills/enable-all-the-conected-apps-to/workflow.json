@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "summary": "enable all the conected apps to all the agents",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run python -c \"import json",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"import json; d=json.load(open(r'C:\\Users\\Lenovo\\.openmausbot\\providers\\antigravity\\ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32\\antigravity-acp\\brain\\af669b1b-ee7a-40ab-9e85-35a49d3b096b\\.system_generated\\steps\\2\\output.txt', encoding='utf-8')); print('keys:', list(d.keys())); bots=d.get('bots',[]); print('bot count:', len(bots)); mcps=set(); [mcps.update(b.get('mcpServers') or []) for b in bots]; print('mcpServers in bots:', mcps); print('availableMcpServers:', d.get('mcpServers') or d.get('availableMcpServers'))\""
+    },
+    {
+      "id": "s2",
+      "label": "Run python -c \"import json",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"import json; d=json.loads(open(r'C:\\Users\\Lenovo\\.openmausbot\\providers\\antigravity\\ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32\\antigravity-acp\\brain\\af669b1b-ee7a-40ab-9e85-35a49d3b096b\\.system_generated\\steps\\2\\output.txt', encoding='utf-8').read(), strict=False); print('keys:', list(d.keys())); bots=d.get('bots',[]); print('bot count:', len(bots)); mcps=set(); [mcps.update(b.get('mcpServers') or []) for b in bots]; print('mcpServers in bots:', mcps); print('availableMcpServers:', d.get('mcpServers') or d.get('availableMcpServers'))\""
+    },
+    {
+      "id": "s3",
+      "label": "Run python -c \"s=open(r'C:\\Users\\Lenovo\\.openmausbot\\providers\\…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "python -c \"s=open(r'C:\\Users\\Lenovo\\.openmausbot\\providers\\antigravity\\ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32\\antigravity-acp\\brain\\af669b1b-ee7a-40ab-9e85-35a49d3b096b\\.system_generated\\steps\\2\\output.txt', encoding='utf-8').read(); print(s[:300]); print('---'); import re; print('mcpServers:', set(re.findall(r'\\\"mcpServers\\\":\\s*(\\[[^\\]]*\\])', s))); print('botIds:', len(re.findall(r'\\\"id\\\":\\s*\\\"([0-9a-f-]{36})\\\"', s)))\""
+    }
+  ]
+}

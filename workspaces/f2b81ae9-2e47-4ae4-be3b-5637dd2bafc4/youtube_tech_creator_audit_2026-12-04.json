@@ -1,0 +1,2141 @@
+﻿{
+    "title": "YouTube tech creator prospect audit",
+    "as_of": "2026-12-04",
+    "status": "INCOMPLETE ? 19 candidates have reported Sep?Nov watch-page checks, but their exact date records were not preserved in this audit; no candidate is counted as fully sourceable pending date, niche, CRM, and contact review.",
+    "screening_gates": {
+        "latest_10_mean_views_minimum": 95000,
+        "latest_upload_days_maximum": 45,
+        "required_months": [
+            "2026-09",
+            "2026-10",
+            "2026-11"
+        ],
+        "subscribers_minimum": 50000
+    },
+    "source_method": "Public YouTube channel Videos pages; rounded view labels and displayed durations are recorded for the latest 10 eligible long-form uploads. Exact cadence was checked through watch-page uploadDate metadata; the raw date records are retained only for the separately noted TechLinked research.",
+    "counts": {
+        "crm_duplicates_excluded": 1,
+        "candidates_screened": 38,
+        "fully_verified_qualifiers": 0,
+        "unique_provisional_rows": 19,
+        "preliminary_passes": 19,
+        "cadence_checked_candidates": 19
+    },
+    "limitations": [
+        "Prior Browser work checked Sep/Oct/Nov uploadDate metadata for 19 retained candidates, but the exact dates and corresponding video URLs were not preserved in their rows; they remain provisional and are not counted as fully sourceable.",
+        "Rendered view labels are rounded, so means are estimates.",
+        "Only explicitly published public contact values are included; blanks mean none was extracted, not that none exists.",
+        "TechLinked is a team/news channel and is listed separately; it is not counted as an individual creator.",
+        "No outreach was sent."
+    ],
+    "creators": [
+        {
+            "creator": "Marques Brownlee",
+            "handle": "@MKBHD",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCBJycsmduvYEL83R_U4JriQ",
+            "source_page_url": "https://www.youtube.com/@MKBHD/videos",
+            "subscribers_display": "21.5M subscribers",
+            "mean_views_latest_10_displayed": 8370000,
+            "latest_upload_relative_age": "6d ago",
+            "observed_months": [
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "business@MKBHD.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "MKBHD: Quality Tech Videos | YouTuber | Geek | Consumer Electronics | Tech Head | Internet Personality!\n\nbusiness@MKBHD.com\n\nNYC",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
+                    "url": "https://www.youtube.com/watch?v=ZvqYNSnsIDY",
+                    "view_count_display": "4.8M",
+                    "relative_age": "6d ago",
+                    "duration": "30:22"
+                },
+                {
+                    "title": "I've Been Keeping This A Secret",
+                    "url": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
+                    "view_count_display": "4.4M",
+                    "relative_age": "8d ago",
+                    "duration": "17:31"
+                },
+                {
+                    "title": "I'm Starting Over",
+                    "url": "https://www.youtube.com/watch?v=cc5C8hRblBY",
+                    "view_count_display": "6.1M",
+                    "relative_age": "10d ago",
+                    "duration": "21:36"
+                },
+                {
+                    "title": "Can You Trust MKBHD?",
+                    "url": "https://www.youtube.com/watch?v=KTDJiVpSDTI",
+                    "view_count_display": "4.1M",
+                    "relative_age": "2w ago",
+                    "duration": "14:19"
+                },
+                {
+                    "title": "Macbook PROLED Review: It's Not About That",
+                    "url": "https://www.youtube.com/watch?v=hdMszZ2ah5Q",
+                    "view_count_display": "6.9M",
+                    "relative_age": "3w ago",
+                    "duration": "15:14"
+                },
+                {
+                    "title": "Meta VR Glasses: What Vision Pro 2 COULD Have Been!",
+                    "url": "https://www.youtube.com/watch?v=_x58r9TBois",
+                    "view_count_display": "8.4M",
+                    "relative_age": "3w ago",
+                    "duration": "8:01"
+                },
+                {
+                    "title": "OLED iPad Mini is The Most Apple Product They've Ever Appled",
+                    "url": "https://www.youtube.com/watch?v=g6Die8gVFn0",
+                    "view_count_display": "12M",
+                    "relative_age": "1mo ago",
+                    "duration": "13:00"
+                },
+                {
+                    "title": "Macbook PROLED XDR Impressions: They Said They Wouldn't!",
+                    "url": "https://www.youtube.com/watch?v=2reQut8WNGc",
+                    "view_count_display": "12M",
+                    "relative_age": "1mo ago",
+                    "duration": "10:54"
+                },
+                {
+                    "title": "iPhone Duo Review: First Generation Fun!",
+                    "url": "https://www.youtube.com/watch?v=ESABTN4VtrA",
+                    "view_count_display": "13M",
+                    "relative_age": "1mo ago",
+                    "duration": "29:05"
+                },
+                {
+                    "title": "The NEW Tesla Roadster: My Honest Reaction",
+                    "url": "https://www.youtube.com/watch?v=scwlR0QHGOk",
+                    "view_count_display": "12M",
+                    "relative_age": "1mo ago",
+                    "duration": "22:45"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Mrwhosetheboss",
+            "handle": "@Mrwhosetheboss",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCMiJRAwDNSNzuYeN2uWa0pA",
+            "source_page_url": "https://www.youtube.com/@Mrwhosetheboss/videos",
+            "subscribers_display": "23.2M subscribers",
+            "mean_views_latest_10_displayed": 13150000,
+            "latest_upload_relative_age": "8d ago",
+            "observed_months": [
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Let's become the Greatest Tech Community on the Planet ðŸŒ\n\nI'm Arun Maini and I'm on a mission to make the most FUN and USEFUL Tech videos on the Planet! ðŸ™\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "The iPhone Duoâ€™s Bizarre Comeback",
+                    "url": "https://www.youtube.com/watch?v=SyLzrF7LeUY",
+                    "view_count_display": "6.5M",
+                    "relative_age": "8d ago",
+                    "duration": "10:45"
+                },
+                {
+                    "title": "Why GTA 6 Broke the Internet.",
+                    "url": "https://www.youtube.com/watch?v=NrF4mkTmuTU",
+                    "view_count_display": "13M",
+                    "relative_age": "2w ago",
+                    "duration": "48:37"
+                },
+                {
+                    "title": "The Dark Side of Chinaâ€™s Perfect Cars",
+                    "url": "https://www.youtube.com/watch?v=awjlMCCdqXw",
+                    "view_count_display": "22M",
+                    "relative_age": "2w ago",
+                    "duration": "27:07"
+                },
+                {
+                    "title": "I Tested 42 Years of Phones. Everyone Was Wrong.",
+                    "url": "https://www.youtube.com/watch?v=HVLUtJWlcJY",
+                    "view_count_display": "10M",
+                    "relative_age": "3w ago",
+                    "duration": "37:21"
+                },
+                {
+                    "title": "I Tested the Most Downloaded 3D Printed Tech!",
+                    "url": "https://www.youtube.com/watch?v=Yg2t5w8vj5Q",
+                    "view_count_display": "7.9M",
+                    "relative_age": "4w ago",
+                    "duration": "21:29"
+                },
+                {
+                    "title": "iPhone Duo is Messier Than You Think",
+                    "url": "https://www.youtube.com/watch?v=Xrxy_W78SKk",
+                    "view_count_display": "11M",
+                    "relative_age": "1mo ago",
+                    "duration": "20:31"
+                },
+                {
+                    "title": "I tested the most Futuristic Tech - it scared me.",
+                    "url": "https://www.youtube.com/watch?v=nQdXp6HKKik",
+                    "view_count_display": "25M",
+                    "relative_age": "1mo ago",
+                    "duration": "24:32"
+                },
+                {
+                    "title": "Xiaomi made an iPhone Duo. Itâ€™s Unhinged.",
+                    "url": "https://www.youtube.com/watch?v=eYBEJBfq_Zs",
+                    "view_count_display": "19M",
+                    "relative_age": "2mo ago",
+                    "duration": "17:18"
+                },
+                {
+                    "title": "iPhone 18 Pro Review - My Last iPhone?",
+                    "url": "https://www.youtube.com/watch?v=PjAyUhf52D0",
+                    "view_count_display": "6.1M",
+                    "relative_age": "2mo ago",
+                    "duration": "13:34"
+                },
+                {
+                    "title": "iPhone 18 Pro Unboxing - This Needs Explaining",
+                    "url": "https://www.youtube.com/watch?v=n6hPB3Arr_M",
+                    "view_count_display": "11M",
+                    "relative_age": "2mo ago",
+                    "duration": "12:19"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Unbox Therapy",
+            "handle": "@UnboxTherapy",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCsTcErHg8oDvUnTzoqsYeNw",
+            "source_page_url": "https://www.youtube.com/@UnboxTherapy/videos",
+            "subscribers_display": "25.7M subscribers",
+            "mean_views_latest_10_displayed": 1167000,
+            "latest_upload_relative_age": "6d ago",
+            "observed_months": [
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Where products get naked.\n\nHere you will find a variety of videos showcasing the coolest products on the planet. From the newest smartphone to surprising gadgets and technology you never knew existed. It's all here on Unbox Therapy.\n\nBusiness / professional inquiries ONLY - jack [at] unboxtherapy.com\n(please don't use YouTube inbox)",
+            "latest_10_video_evidence": [
+                {
+                    "title": "LG's New MASSIVE 120-inch Screen + GTA 6 Gameplay",
+                    "url": "https://www.youtube.com/watch?v=aMGVoTBGqwc",
+                    "view_count_display": "999K",
+                    "relative_age": "6d ago",
+                    "duration": "11:22"
+                },
+                {
+                    "title": "Unboxing the YESOUL T5 Treadmill...",
+                    "url": "https://www.youtube.com/watch?v=WN14ucoXt1U",
+                    "view_count_display": "1M",
+                    "relative_age": "12d ago",
+                    "duration": "10:16"
+                },
+                {
+                    "title": "In Search of the Ultimate Pocket Camera... XTRA MUSE 2 PRO",
+                    "url": "https://www.youtube.com/watch?v=Wwq6lvZ5PPA",
+                    "view_count_display": "997K",
+                    "relative_age": "2w ago",
+                    "duration": "9:59"
+                },
+                {
+                    "title": "This Thing Runs On Android?",
+                    "url": "https://www.youtube.com/watch?v=Qw6UAdGL14s",
+                    "view_count_display": "974K",
+                    "relative_age": "1mo ago",
+                    "duration": "9:13"
+                },
+                {
+                    "title": "Smartphones Are Getting OUT of Controlâ€¦",
+                    "url": "https://www.youtube.com/watch?v=8ULFcCPEBAM",
+                    "view_count_display": "1.3M",
+                    "relative_age": "1mo ago",
+                    "duration": "13:52"
+                },
+                {
+                    "title": "Samsung Z Fold8 Ultra: The Evolution of Folding Phones",
+                    "url": "https://www.youtube.com/watch?v=3EVdxel81Q8",
+                    "view_count_display": "1.3M",
+                    "relative_age": "1mo ago",
+                    "duration": "6:16"
+                },
+                {
+                    "title": "Apple iPhone Duo Unboxing and First Impressions",
+                    "url": "https://www.youtube.com/watch?v=gyUqMHDSn2I",
+                    "view_count_display": "1.5M",
+                    "relative_age": "1mo ago",
+                    "duration": "21:29"
+                },
+                {
+                    "title": "Xiaomi 18 Pro Max Unboxing: The REAL Pro Max?",
+                    "url": "https://www.youtube.com/watch?v=LiQGoDnv2EQ",
+                    "view_count_display": "1.3M",
+                    "relative_age": "1mo ago",
+                    "duration": "13:37"
+                },
+                {
+                    "title": "The Ultimate All-In-One Workstation",
+                    "url": "https://www.youtube.com/watch?v=6NLHltCsTsQ",
+                    "view_count_display": "1M",
+                    "relative_age": "1mo ago",
+                    "duration": "11:42"
+                },
+                {
+                    "title": "iPhone 18 Pro Max Unboxing: Worth the Upgrade?",
+                    "url": "https://www.youtube.com/watch?v=I6nYySJavMg",
+                    "view_count_display": "1.3M",
+                    "relative_age": "2mo ago",
+                    "duration": "11:17"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Dave2D",
+            "handle": "@Dave2D",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCVYamHliCI9rw1tHR1xbkfw",
+            "source_page_url": "https://www.youtube.com/@Dave2D/videos",
+            "subscribers_display": "3.68M subscribers",
+            "mean_views_latest_10_displayed": 1179400,
+            "latest_upload_relative_age": "4w ago",
+            "observed_months": [
+                "2026-01",
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Hey everyone! My name is Dave Lee and I make quality videos about useful tech.\nIf you're into that kinda stuff, subscribe!\n\nThanks for all the support =)",
+            "latest_10_video_evidence": [
+                {
+                    "title": "MacBook Pro OLED Review - Is Touch ACTUALLY Useful?",
+                    "url": "https://www.youtube.com/watch?v=m8lhB9qFhYo",
+                    "view_count_display": "915K",
+                    "relative_age": "4w ago",
+                    "duration": "11:16"
+                },
+                {
+                    "title": "The NEW MacBook Pro - First Impressions",
+                    "url": "https://www.youtube.com/watch?v=gHZ7JYPOd1M",
+                    "view_count_display": "1.5M",
+                    "relative_age": "1mo ago",
+                    "duration": "8:37"
+                },
+                {
+                    "title": "iPhone Duo Review - \"Apple Knows Best\"",
+                    "url": "https://www.youtube.com/watch?v=1vj_AHonNdA",
+                    "view_count_display": "1.1M",
+                    "relative_age": "1mo ago",
+                    "duration": "16:28"
+                },
+                {
+                    "title": "The Laptop for 71% of People",
+                    "url": "https://www.youtube.com/watch?v=ZedAs9P7yE8",
+                    "view_count_display": "1.4M",
+                    "relative_age": "1mo ago",
+                    "duration": "10:27"
+                },
+                {
+                    "title": "2026 Mac Mini -  CRAZY FAST! (M5 Pro / M5 Ultra)",
+                    "url": "https://www.youtube.com/watch?v=dDVsNmiSzwQ",
+                    "view_count_display": "1.2M",
+                    "relative_age": "2mo ago",
+                    "duration": "7:20"
+                },
+                {
+                    "title": "iPhone 18 Pro Max Review - Apple's Hyping The Wrong Thing",
+                    "url": "https://www.youtube.com/watch?v=eHYaESEzFHc",
+                    "view_count_display": "1.3M",
+                    "relative_age": "2mo ago",
+                    "duration": "11:49"
+                },
+                {
+                    "title": "My Steam Frame Review",
+                    "url": "https://www.youtube.com/watch?v=SxdbKaDgvOA",
+                    "view_count_display": "1.2M",
+                    "relative_age": "2mo ago",
+                    "duration": "19:32"
+                },
+                {
+                    "title": "iPhone Duo Impressions - They NAILED This",
+                    "url": "https://www.youtube.com/watch?v=CEgynoERrqc",
+                    "view_count_display": "2.1M",
+                    "relative_age": "2mo ago",
+                    "duration": "13:00"
+                },
+                {
+                    "title": "Google Pixel 11 Pro XL gotâ€¦ Worse?",
+                    "url": "https://www.youtube.com/watch?v=jD-3zMQmjTY",
+                    "view_count_display": "476K",
+                    "relative_age": "3mo ago",
+                    "duration": "10:41"
+                },
+                {
+                    "title": "The Short Samsung Fold 8 - First Look",
+                    "url": "https://www.youtube.com/watch?v=N_ZrjKeDcfw",
+                    "view_count_display": "603K",
+                    "relative_age": "4mo ago",
+                    "duration": "5:43"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "NetworkChuck",
+            "handle": "@NetworkChuck",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ",
+            "source_page_url": "https://www.youtube.com/@NetworkChuck/videos",
+            "subscribers_display": "5.49M subscribers",
+            "mean_views_latest_10_displayed": 557600,
+            "latest_upload_relative_age": "2d ago",
+            "observed_months": [
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "chuck@networkchuck.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "Welcome to NetworkChuck!\n\nI LOVE Information Technology!! My goal is to help as MANY PEOPLE AS POSSIBLE jump into a career in the IT field through obtaining IT Certifications. I talk about Cisco Certifications, CompTIA, AWS, Microsoft...pretty much EVERYTHING in IT. As a CBT Nuggets Trainer, it's also my passion to TEACH information technology and to make it FUN. \n\nIf your goals are to obtain your CCNA, CompTIA A+, CompTIA Network+...I'm here to help you with that goal in any way I can!\n\n*****Interested in Sponsoring NetworkChuck? Email chuck@networkchuck.com",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Solve a Christmas Hacking Mystery with Me â€” DAY 1 TryHackMe 2026",
+                    "url": "https://www.youtube.com/watch?v=QabsECDD8ZM",
+                    "view_count_display": "180K",
+                    "relative_age": "2d ago",
+                    "duration": "16:10"
+                },
+                {
+                    "title": "Skylight Calendar? I Built My Own (and It's Better)",
+                    "url": "https://www.youtube.com/watch?v=qiE3QlP8YDc",
+                    "view_count_display": "760K",
+                    "relative_age": "3d ago",
+                    "duration": "21:01"
+                },
+                {
+                    "title": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+                    "url": "https://www.youtube.com/watch?v=_rUMZwo_bY0",
+                    "view_count_display": "464K",
+                    "relative_age": "6d ago",
+                    "duration": "17:01"
+                },
+                {
+                    "title": "you need to self-host Github RIGHT NOW!!",
+                    "url": "https://www.youtube.com/watch?v=jHnQycWHW-s",
+                    "view_count_display": "267K",
+                    "relative_age": "7d ago",
+                    "duration": "25:41"
+                },
+                {
+                    "title": "you need to self-host Google Photos RIGHT NOW!!",
+                    "url": "https://www.youtube.com/watch?v=Z9q4S0Phq_Q",
+                    "view_count_display": "334K",
+                    "relative_age": "8d ago",
+                    "duration": "25:48"
+                },
+                {
+                    "title": "How to Actually Code with AI (ft. Matt Pocock)",
+                    "url": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+                    "view_count_display": "822K",
+                    "relative_age": "13d ago",
+                    "duration": "2:02:36"
+                },
+                {
+                    "title": "you need to learn Git RIGHT NOW!!",
+                    "url": "https://www.youtube.com/watch?v=c5TSRxrDEK8",
+                    "view_count_display": "594K",
+                    "relative_age": "2w ago",
+                    "duration": "36:52"
+                },
+                {
+                    "title": "i wired my toilet to a Raspberry Pi",
+                    "url": "https://www.youtube.com/watch?v=m1NtVno-y7Q",
+                    "view_count_display": "121K",
+                    "relative_age": "3w ago",
+                    "duration": "11:03"
+                },
+                {
+                    "title": "you need to use Herdr RIGHT NOW!!",
+                    "url": "https://www.youtube.com/watch?v=9_FzA-J9S2E",
+                    "view_count_display": "834K",
+                    "relative_age": "3w ago",
+                    "duration": "20:31"
+                },
+                {
+                    "title": "local AI's biggest problem... they solved it?",
+                    "url": "https://www.youtube.com/watch?v=cFdoXn6yvE4",
+                    "view_count_display": "1.2M",
+                    "relative_age": "1mo ago",
+                    "duration": "23:37"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Ali Abdaal",
+            "handle": "@AliAbdaal",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCoOae5nYA7VqaXzerajD0lg",
+            "source_page_url": "https://www.youtube.com/@AliAbdaal/videos",
+            "subscribers_display": "6.71M subscribers",
+            "mean_views_latest_10_displayed": 133900,
+            "latest_upload_relative_age": "3d ago",
+            "observed_months": [
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "I'm Ali - doctor turned entrepreneur, YouTuber, and author of the New York Times bestseller Feel-Good Productivity. \n\nOn this channel, we explore the skills that school didn't teach you - productivity, personal development, how to become financially free, how to build your own independent business. These are the skills I learned through trial-and-error while trying to build my own business alongside medical school at Cambridge University. After years of trying, learning and making mistakes, I ended up in a life I could never have imagined. On this YouTube channel, I try my best to share everything I've learned (and that I'm continuing to learn) along the way :) \n\nThe channel's been active since 2017, when I first started vlogging my life as a medical student and sharing study tips. Since then, I graduated, became a doctor, worked full-time in the UK's NHS (including during COVID), started a business, grew it to 7-figures, wrote a book, got married and had a baby girl :)\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "i'm begging you to start a YouTube channel",
+                    "url": "https://www.youtube.com/watch?v=1_qcGHcEgQo",
+                    "view_count_display": "144K",
+                    "relative_age": "3d ago",
+                    "duration": "12:04"
+                },
+                {
+                    "title": "If I Wanted to Make $10k/Month in 2027, I'd Do This",
+                    "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+                    "view_count_display": "96K",
+                    "relative_age": "5d ago",
+                    "duration": "56:01"
+                },
+                {
+                    "title": "The 9-5 Trap, Explained",
+                    "url": "https://www.youtube.com/watch?v=vghv2DLGvVg",
+                    "view_count_display": "192K",
+                    "relative_age": "8d ago",
+                    "duration": "16:10"
+                },
+                {
+                    "title": "How I'd Make Money in 2027 (If I Had to Start Over)",
+                    "url": "https://www.youtube.com/watch?v=PiwBdhcpsxQ",
+                    "view_count_display": "95K",
+                    "relative_age": "10d ago",
+                    "duration": "12:59"
+                },
+                {
+                    "title": "This One AI Prompt Will Organise Your Entire Life",
+                    "url": "https://www.youtube.com/watch?v=Y0-xv7bNVvU",
+                    "view_count_display": "190K",
+                    "relative_age": "13d ago",
+                    "duration": "21:37"
+                },
+                {
+                    "title": "If I Started a Business While Working Full-Time, I'd Do This",
+                    "url": "https://www.youtube.com/watch?v=L9GHmwO4-uw",
+                    "view_count_display": "108K",
+                    "relative_age": "2w ago",
+                    "duration": "19:35"
+                },
+                {
+                    "title": "How to Get Rich (My Talk at a Business School)",
+                    "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
+                    "view_count_display": "119K",
+                    "relative_age": "3w ago",
+                    "duration": "37:52"
+                },
+                {
+                    "title": "I Ranked Every Productivity Tool From Worst to Best",
+                    "url": "https://www.youtube.com/watch?v=uRCskQbL1KY",
+                    "view_count_display": "163K",
+                    "relative_age": "3w ago",
+                    "duration": "25:21"
+                },
+                {
+                    "title": "The Most Valuable Sales Training Youâ€™ll Ever Watch",
+                    "url": "https://www.youtube.com/watch?v=DDB7E6aUJa8",
+                    "view_count_display": "87K",
+                    "relative_age": "1mo ago",
+                    "duration": "1:38:57"
+                },
+                {
+                    "title": "Everything's Changing - 2026 Life Update",
+                    "url": "https://www.youtube.com/watch?v=DrZNvkOgZRE",
+                    "view_count_display": "145K",
+                    "relative_age": "1mo ago",
+                    "duration": "37:28"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Austin Evans",
+            "handle": "@austinevans",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCXGgrKt94gR6lmN4aN3mYTg",
+            "source_page_url": null,
+            "subscribers_display": "5.87M subscribers",
+            "mean_views_latest_10_displayed": 1073800,
+            "latest_upload_relative_age": "5d ago",
+            "observed_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "The best of technology from gaming PCs to smartphones and everything in between. Whether it's finding out if that new gadget is worth it, discovering the coolest of retro and cutting edge tech or testing the latest smartphone you'll find it all here. \n\nChannel Staff:\n\nHost - Austin Evans\nProducers - Kenneth Bolido, Matt Ansini, Alex and Kinsey\nCamera - Adriana\nVideo Editors - Rio, Will\nShort Form - Chris, Riley",
+            "latest_10_video_evidence": [
+                {
+                    "title": "I Bought Amazon's \"Frequently Returned\" Tech",
+                    "url": "https://www.youtube.com/watch?v=jEWE4ko6BHU",
+                    "view_count_display": "1.2M",
+                    "relative_age": "5d ago",
+                    "duration": "18:34"
+                },
+                {
+                    "title": "You Donâ€™t NEED an Expensive Handheld",
+                    "url": "https://www.youtube.com/watch?v=XG7dxcEs0Hg",
+                    "view_count_display": "778K",
+                    "relative_age": "10d ago",
+                    "duration": "21:53"
+                },
+                {
+                    "title": "The Cyber Monday Tech to ACTUALLY Buy",
+                    "url": "https://www.youtube.com/watch?v=ZzM63jPARIc",
+                    "view_count_display": "1M",
+                    "relative_age": "2w ago",
+                    "duration": "20:30"
+                },
+                {
+                    "title": "The Next Xbox Isn't a PC - Project Helix",
+                    "url": "https://www.youtube.com/watch?v=_nXTL1MgA5s",
+                    "view_count_display": "416K",
+                    "relative_age": "2w ago",
+                    "duration": "11:36"
+                },
+                {
+                    "title": "Was I WRONG About 8GB of RAM? HP OmniBook 5",
+                    "url": "https://www.youtube.com/watch?v=-s_yWJ5Lt-E",
+                    "view_count_display": "243K",
+                    "relative_age": "2w ago",
+                    "duration": "8:22"
+                },
+                {
+                    "title": "I Found a Store WORSE Than DKOldies - Retro vGames",
+                    "url": "https://www.youtube.com/watch?v=kI9EbAFlQ-s",
+                    "view_count_display": "1.5M",
+                    "relative_age": "3w ago",
+                    "duration": "21:30"
+                },
+                {
+                    "title": "The Best MacBook You Can't Buy - MacBook Pro OLED Review",
+                    "url": "https://www.youtube.com/watch?v=iXIYCcidW2I",
+                    "view_count_display": "401K",
+                    "relative_age": "4w ago",
+                    "duration": "11:31"
+                },
+                {
+                    "title": "I Bought the Best Selling Tech on AliExpress...",
+                    "url": "https://www.youtube.com/watch?v=8dMv5NxYI88",
+                    "view_count_display": "1.2M",
+                    "relative_age": "1mo ago",
+                    "duration": "24:51"
+                },
+                {
+                    "title": "The New Switch 2 is BETTER",
+                    "url": "https://www.youtube.com/watch?v=tOJlEjBqdd4",
+                    "view_count_display": "2.9M",
+                    "relative_age": "1mo ago",
+                    "duration": "7:53"
+                },
+                {
+                    "title": "The Worst Folding iPhone Theyâ€™ll Ever Make - iPhone Duo",
+                    "url": "https://www.youtube.com/watch?v=4_SCEAr2ioI",
+                    "view_count_display": "1.1M",
+                    "relative_age": "1mo ago",
+                    "duration": "13:45"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "The Tech Chap",
+            "handle": "@Thetechchap",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCzlXf-yUIaOpOjEjPrOO9TA",
+            "source_page_url": null,
+            "subscribers_display": "1.66M subscribers",
+            "mean_views_latest_10_displayed": 346900,
+            "latest_upload_relative_age": "6d ago",
+            "observed_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Hello! I'm Tom, and I'm one of the biggest content creators for tech, gadgets and lifestyle. \n\nBased in the UK, I test and review the latest Phones, Laptops, TVs, PC Hardware, Cars & More - to help you make the right buying decision.\n\nNew videos are posted weekly, and I share much more on Instagram & TikTok! \n\nCheers!\nTom\n___\n#Phones | #Laptops | #TV | #Cars | #PC | #Gaming | #Gadgets ",
+            "latest_10_video_evidence": [
+                {
+                    "title": "I Replaced My TV with a 120â€ 4K Projector! (LG CineBeam AI 4K UST Projector)",
+                    "url": "https://www.youtube.com/watch?v=Dbn-Dkw6Y80",
+                    "view_count_display": "68K",
+                    "relative_age": "6d ago",
+                    "duration": "10:44"
+                },
+                {
+                    "title": "Xiaomi 18 Pro Max Review - is this PEAK Phone?",
+                    "url": "https://www.youtube.com/watch?v=8v47Qy4POvo",
+                    "view_count_display": "302K",
+                    "relative_age": "2w ago",
+                    "duration": "9:42"
+                },
+                {
+                    "title": "Ring Drone Cam & Rover Cam - HANDS-ON!",
+                    "url": "https://www.youtube.com/watch?v=1NARFzFzZdo",
+                    "view_count_display": "108K",
+                    "relative_age": "3w ago",
+                    "duration": "5:28"
+                },
+                {
+                    "title": "MacBook Pro OLED Review - Forget the Touchscreenâ€¦",
+                    "url": "https://www.youtube.com/watch?v=5kcIzTAPl1s",
+                    "view_count_display": "500K",
+                    "relative_age": "4w ago",
+                    "duration": "13:25"
+                },
+                {
+                    "title": "1 Week with the iPad Mini OLED - is this a dealbreaker?",
+                    "url": "https://www.youtube.com/watch?v=5tqm_9eR02Y",
+                    "view_count_display": "411K",
+                    "relative_age": "1mo ago",
+                    "duration": "14:16"
+                },
+                {
+                    "title": "MacBook Pro OLED first impressions - this is a BIG deal.",
+                    "url": "https://www.youtube.com/watch?v=YQ96T5RwETw",
+                    "view_count_display": "369K",
+                    "relative_age": "1mo ago",
+                    "duration": "6:19"
+                },
+                {
+                    "title": "I tried XREAL Aura... and it's absolutely unreal!",
+                    "url": "https://www.youtube.com/watch?v=T3-fTfrFZ_k",
+                    "view_count_display": "487K",
+                    "relative_age": "1mo ago",
+                    "duration": "16:04"
+                },
+                {
+                    "title": "NEW iPad Mini (2026) First Impressions!",
+                    "url": "https://www.youtube.com/watch?v=CYGx1MncWTY",
+                    "view_count_display": "295K",
+                    "relative_age": "1mo ago",
+                    "duration": "4:48"
+                },
+                {
+                    "title": "The Truth about the iPhone Duo - Answering YOUR Questions!",
+                    "url": "https://www.youtube.com/watch?v=T_ss6pfkzhc",
+                    "view_count_display": "175K",
+                    "relative_age": "1mo ago",
+                    "duration": "18:54"
+                },
+                {
+                    "title": "OPPO Find X10 Pro Max - Phone of the Year?",
+                    "url": "https://www.youtube.com/watch?v=iALaYSvwvv0",
+                    "view_count_display": "754K",
+                    "relative_age": "1mo ago",
+                    "duration": "12:09"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Cleo Abram",
+            "handle": "@CleoAbram",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC415bOPUcGSamy543abLmRA",
+            "source_page_url": null,
+            "subscribers_display": "9.17M subscribers",
+            "mean_views_latest_10_displayed": 3910000,
+            "latest_upload_relative_age": "3d ago",
+            "observed_months": [
+                "2024-12",
+                "2025-12",
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "When people see better futures, they help build them. HUGE* If True.\n\nCleo Abram is the video journalist behind HUGE* If True, an optimistic show about how technology can build a better future. HUGE* is an antidote to the doom-and-gloom tech coverage, helping millions of people see whatâ€™s possible â€“ because when they see better futures, they help build them. On HUGE*, she has explored humanoid robots, supersonic planes, deep space, and more. On HUGE* Conversations, her in-depth interview series, she has interviewed many of the worldâ€™s most consequential leaders including Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman, and Nobel Prize-winner Dr. Jennifer Doudna. Cleo was a producer at Vox and director for Netflixâ€™s Explained.\n\nIf you'd like to sponsor a HUGE* If True episode, reach out at the email below.\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "So You Just Cut A Deep Sea Internet Cable",
+                    "url": "https://www.youtube.com/watch?v=IiccMHqXxVo",
+                    "view_count_display": "2.4M",
+                    "relative_age": "3d ago",
+                    "duration": "16:17"
+                },
+                {
+                    "title": "This Crazy Experiment Just Won A Nobel Prize",
+                    "url": "https://www.youtube.com/watch?v=kRpahwRFWZA",
+                    "view_count_display": "2.2M",
+                    "relative_age": "2w ago",
+                    "duration": "39:20"
+                },
+                {
+                    "title": "Neuralinkâ€™s Newest Brain Chip Isnâ€™t What You Think",
+                    "url": "https://www.youtube.com/watch?v=Vna0hkq7U1g",
+                    "view_count_display": "3M",
+                    "relative_age": "1mo ago",
+                    "duration": "17:48"
+                },
+                {
+                    "title": "The Most Likely Place to Find Aliens",
+                    "url": "https://www.youtube.com/watch?v=YkEwyFpxWFc",
+                    "view_count_display": "2.6M",
+                    "relative_age": "1mo ago",
+                    "duration": "39:06"
+                },
+                {
+                    "title": "The Biggest Launch Since ChatGPT",
+                    "url": "https://www.youtube.com/watch?v=1LRvMRC_pfY",
+                    "view_count_display": "2M",
+                    "relative_age": "1mo ago",
+                    "duration": "1:08:21"
+                },
+                {
+                    "title": "The Sun Is Weirder Than You Think",
+                    "url": "https://www.youtube.com/watch?v=eNkxTjirY-Q",
+                    "view_count_display": "10M",
+                    "relative_age": "2mo ago",
+                    "duration": "18:14"
+                },
+                {
+                    "title": "Somethingâ€™s Happening to the Ozone Hole",
+                    "url": "https://www.youtube.com/watch?v=yWgHx0HE8m8",
+                    "view_count_display": "8.5M",
+                    "relative_age": "3mo ago",
+                    "duration": "16:09"
+                },
+                {
+                    "title": "The Massive Machine Hidden in the Deep Ocean",
+                    "url": "https://www.youtube.com/watch?v=GjDlPhwsdCs",
+                    "view_count_display": "3.8M",
+                    "relative_age": "4mo ago",
+                    "duration": "15:55"
+                },
+                {
+                    "title": "The $1 Trillion Problem Diamonds Can Solve",
+                    "url": "https://www.youtube.com/watch?v=HKJC84RLhyU",
+                    "view_count_display": "3.6M",
+                    "relative_age": "5mo ago",
+                    "duration": "16:41"
+                },
+                {
+                    "title": "Jony Ive Shows The Real Process Behind the Ferrari Luce",
+                    "url": "https://www.youtube.com/watch?v=K-o0r2zSgCE",
+                    "view_count_display": "1M",
+                    "relative_age": "6mo ago",
+                    "duration": "45:17"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "ColdFusion",
+            "handle": "@ColdFusion",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC4QZ_LsYcvcq7qOsOhpAX4A",
+            "source_page_url": null,
+            "subscribers_display": "5.27M subscribers",
+            "mean_views_latest_10_displayed": 1270500,
+            "latest_upload_relative_age": "3d ago",
+            "observed_months": [
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "dagogo@coldfusioncollective.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "Hi, my name is Dagogo Altraide and I create and narrate all the videos on here.\nThis channel aims to let you experience the cutting edge of the world around us in a relaxed atmosphere.\nLearn the captivating stories about how our world came to be and also learn what's happening in the cutting edge today.\n\n--- New Thinking Book written by Dagogo Altraide ---\nLearn the stories of those who invented the things we use everyday. This book is rated the 9th best technology history book of all time by Book Authority!\nAudio Book: https://goo.gl/p8auh3\nGet the book on Amazon US: http://bit.ly/NewThinkingbook\nAmazon India Link: https://goo.gl/qJCC1T\nAmazon UK link: https://goo.gl/RBxisf\nEbook on Google Play: http://bit.ly/NewThinkingGooglePlay\n\nMERCH:\n\nINTERNATIONAL: https://store.coldfusioncollective.com/\nAUSTRALIA: https://shop.coldfusioncollective.com/\n\nContact | *Business ONLY* dagogo@coldfusioncollective.com\n\nJoin the fun on instagram: \n\n@ColdFusiontv\n\nFacebook | www.facebook.com/coldfusiontv",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Volkswagen is in Serious Crisis",
+                    "url": "https://www.youtube.com/watch?v=HogW-SBsYE4",
+                    "view_count_display": "1.1M",
+                    "relative_age": "3d ago",
+                    "duration": "23:07"
+                },
+                {
+                    "title": "Why Xbox is Dying",
+                    "url": "https://www.youtube.com/watch?v=qV-JDd4V41k",
+                    "view_count_display": "1.1M",
+                    "relative_age": "5d ago",
+                    "duration": "24:31"
+                },
+                {
+                    "title": "Something Strange is Going on With NVIDIA",
+                    "url": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
+                    "view_count_display": "1.1M",
+                    "relative_age": "8d ago",
+                    "duration": "18:53"
+                },
+                {
+                    "title": "The NVIDIA Scandal Goes Deeper than You Think",
+                    "url": "https://www.youtube.com/watch?v=PptRrzYY61w",
+                    "view_count_display": "2.9M",
+                    "relative_age": "2w ago",
+                    "duration": "26:23"
+                },
+                {
+                    "title": "How 3 Million People Got Locked Out of their Bank",
+                    "url": "https://www.youtube.com/watch?v=pjNnDQgAvOw",
+                    "view_count_display": "920K",
+                    "relative_age": "2w ago",
+                    "duration": "16:24"
+                },
+                {
+                    "title": "The Man Who Refused to be a Trillionaire",
+                    "url": "https://www.youtube.com/watch?v=FsEbLPqeo7k",
+                    "view_count_display": "585K",
+                    "relative_age": "3w ago",
+                    "duration": "25:40"
+                },
+                {
+                    "title": "Why Apple Seems Confused",
+                    "url": "https://www.youtube.com/watch?v=Sb1_j9A25nQ",
+                    "view_count_display": "1M",
+                    "relative_age": "1mo ago",
+                    "duration": "12:24"
+                },
+                {
+                    "title": "Why Everyone Stopped Buying GoPro",
+                    "url": "https://www.youtube.com/watch?v=25ckBnzay8Y",
+                    "view_count_display": "1.4M",
+                    "relative_age": "1mo ago",
+                    "duration": "21:58"
+                },
+                {
+                    "title": "Bill Gatesâ€™ Daughter is in Trouble",
+                    "url": "https://www.youtube.com/watch?v=P8CVqDKeOKk",
+                    "view_count_display": "1.5M",
+                    "relative_age": "1mo ago",
+                    "duration": "17:48"
+                },
+                {
+                    "title": "AI Keeps Pissing Off Mathematicians",
+                    "url": "https://www.youtube.com/watch?v=SoLWCYnc-Bs",
+                    "view_count_display": "1.1M",
+                    "relative_age": "1mo ago",
+                    "duration": "22:17"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Lex Fridman",
+            "handle": "@lexfridman",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA",
+            "source_page_url": null,
+            "subscribers_display": "5.08M subscribers",
+            "mean_views_latest_10_displayed": 1443600,
+            "latest_upload_relative_age": "2d ago",
+            "observed_months": [
+                "2025-12",
+                "2026-01",
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Lex Fridman Podcast and other videos.\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+                    "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+                    "view_count_display": "629K",
+                    "relative_age": "2d ago",
+                    "duration": "3:40:02"
+                },
+                {
+                    "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money | Lex Fridman Podcast #505",
+                    "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
+                    "view_count_display": "407K",
+                    "relative_age": "2w ago",
+                    "duration": "3:21:14"
+                },
+                {
+                    "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
+                    "url": "https://www.youtube.com/watch?v=2hJkprFnzhY",
+                    "view_count_display": "1.1M",
+                    "relative_age": "3w ago",
+                    "duration": "2:53:49"
+                },
+                {
+                    "title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
+                    "url": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
+                    "view_count_display": "1.9M",
+                    "relative_age": "1mo ago",
+                    "duration": "3:34:27"
+                },
+                {
+                    "title": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
+                    "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
+                    "view_count_display": "2.1M",
+                    "relative_age": "1mo ago",
+                    "duration": "1:30:18"
+                },
+                {
+                    "title": "Psychiatry, Insane Asylums, Mental Illness, ECT, Lobotomies, Freud & Jung | Lex Fridman Podcast #502",
+                    "url": "https://www.youtube.com/watch?v=s7d2d8FhevU",
+                    "view_count_display": "1.2M",
+                    "relative_age": "2mo ago",
+                    "duration": "3:36:56"
+                },
+                {
+                    "title": "DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux | Lex Fridman Podcast #501",
+                    "url": "https://www.youtube.com/watch?v=NYFGCESmikA",
+                    "view_count_display": "2.4M",
+                    "relative_age": "3mo ago",
+                    "duration": "5:15:51"
+                },
+                {
+                    "title": "Khabib Nurmagomedov: Dagestan, MMA, UFC, Islam, Conor, Fedor & Football | Lex Fridman Podcast #500",
+                    "url": "https://www.youtube.com/watch?v=l6USUAIKJls",
+                    "view_count_display": "2.2M",
+                    "relative_age": "and Khabib Nurmagomedov",
+                    "duration": "3:12:58"
+                },
+                {
+                    "title": "Gary Gallagher: American Civil War, Slavery, Lincoln, Grant & Lee | Lex Fridman Podcast #499",
+                    "url": "https://www.youtube.com/watch?v=XyXBwO5jYpw",
+                    "view_count_display": "1.2M",
+                    "relative_age": "4mo ago",
+                    "duration": "3:46:18"
+                },
+                {
+                    "title": "The Rise and Fall of the Roman Empire and the Byzantine Empire | Lex Fridman Podcast #498",
+                    "url": "https://www.youtube.com/watch?v=pv1TUJSEM2k",
+                    "view_count_display": "1.3M",
+                    "relative_age": "5mo ago",
+                    "duration": "3:51:47"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "iJustine",
+            "handle": "@iJustine",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCey_c7U86mJGz1VJWH5CYPA",
+            "source_page_url": null,
+            "subscribers_display": "7.05M subscribers",
+            "mean_views_latest_10_displayed": 290900,
+            "latest_upload_relative_age": "9d ago",
+            "observed_months": [
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "I'm iJustine and I love tech, travel, gaming, health gadgets, scuba diving and ðŸ’œ jiu jitsu. My channel focuses on all things tech in every aspect of life! Subscribe and join the fam â˜ºï¸ðŸ™ðŸ»\n\nâœ‰ï¸ Business inquires only:  iJustine at addition-llc dot com \n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Antigravity A1 360 Drone: My Smart Cameraman on a Seaside Hike",
+                    "url": "https://www.youtube.com/watch?v=Hb-43HIZDZA",
+                    "view_count_display": "25K",
+                    "relative_age": "9d ago",
+                    "duration": "8:20"
+                },
+                {
+                    "title": "I got my first 3D Printer! The Bambu Lab P2S â€” hereâ€™s what happened!",
+                    "url": "https://www.youtube.com/watch?v=GGScVjQr1xM",
+                    "view_count_display": "378K",
+                    "relative_age": "2w ago",
+                    "duration": "10:50"
+                },
+                {
+                    "title": "HomeView is here!",
+                    "url": "https://www.youtube.com/watch?v=M9sHX0HpYIo",
+                    "view_count_display": "580K",
+                    "relative_age": "3w ago",
+                    "duration": "11:05"
+                },
+                {
+                    "title": "I Tried Metaâ€™s New AI Agentâ€¦ Meet Piggy ðŸ·",
+                    "url": "https://www.youtube.com/watch?v=GzzHaM8IAhI",
+                    "view_count_display": "45K",
+                    "relative_age": "3w ago",
+                    "duration": "8:14"
+                },
+                {
+                    "title": "Touching my Mac! The new PROLED MacBook Pro is here!",
+                    "url": "https://www.youtube.com/watch?v=QTaRLfPa3oc",
+                    "view_count_display": "363K",
+                    "relative_age": "4w ago",
+                    "duration": "16:26"
+                },
+                {
+                    "title": "iPad Mini with nano-texture OLED Display!",
+                    "url": "https://www.youtube.com/watch?v=SfrYti6fx2c",
+                    "view_count_display": "225K",
+                    "relative_age": "1mo ago",
+                    "duration": "10:26"
+                },
+                {
+                    "title": "You NEED to see this Halloween Pokemon Haul! ðŸŽƒ",
+                    "url": "https://www.youtube.com/watch?v=ns9XgJYYE4U",
+                    "view_count_display": "41K",
+                    "relative_age": "1mo ago",
+                    "duration": "6:04"
+                },
+                {
+                    "title": "iPhone Duo Day at The Apple Store Los Angeles!",
+                    "url": "https://www.youtube.com/watch?v=q8XjBdqOb-0",
+                    "view_count_display": "242K",
+                    "relative_age": "1mo ago",
+                    "duration": "6:42"
+                },
+                {
+                    "title": "iPhone Duo Unboxing, set up and first impressions!",
+                    "url": "https://www.youtube.com/watch?v=YPdYDxo3Bqk",
+                    "view_count_display": "547K",
+                    "relative_age": "1mo ago",
+                    "duration": "16:36"
+                },
+                {
+                    "title": "iPhone Duo Review - A week with the folding iPhone!",
+                    "url": "https://www.youtube.com/watch?v=QkAbWwFoH7c",
+                    "view_count_display": "463K",
+                    "relative_age": "1mo ago",
+                    "duration": "10:57"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Techquickie",
+            "handle": "@techquickie",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC0vBXGSyV14uvJ4hECDOl0Q",
+            "source_page_url": null,
+            "subscribers_display": "4.3M subscribers",
+            "mean_views_latest_10_displayed": 461700,
+            "latest_upload_relative_age": "6d ago",
+            "observed_months": [
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "partnerships@linusmediagroup.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "It's time to dive a little deeper into your favorite gadgetsÂ or trending tech topics! \n\nThe TechQuickie team is here to help you understand everything from the latest USB specs to how Wi-fi works on airplanes.  \n\nSponsorship Inquiries: partnerships@linusmediagroup.com\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Why PlayStation Controllers Donâ€™t Just Work On PC",
+                    "url": "https://www.youtube.com/watch?v=uM9pHKDPhtY",
+                    "view_count_display": "694K",
+                    "relative_age": "6d ago",
+                    "duration": "6:55"
+                },
+                {
+                    "title": "What is Tailscale?",
+                    "url": "https://www.youtube.com/watch?v=TvB6HBcyKU4",
+                    "view_count_display": "410K",
+                    "relative_age": "13d ago",
+                    "duration": "9:16"
+                },
+                {
+                    "title": "Why Windows Search Sucks",
+                    "url": "https://www.youtube.com/watch?v=AnvSVZM96MY",
+                    "view_count_display": "237K",
+                    "relative_age": "2w ago",
+                    "duration": "9:23"
+                },
+                {
+                    "title": "Why Is Your Monitor Set to 59.94 Hz?",
+                    "url": "https://www.youtube.com/watch?v=Nm8iwVQ9O-A",
+                    "view_count_display": "872K",
+                    "relative_age": "1mo ago",
+                    "duration": "8:03"
+                },
+                {
+                    "title": "Phone Batteries Are Huge Now. What's the Catch?",
+                    "url": "https://www.youtube.com/watch?v=M0WmqLfIeQ0",
+                    "view_count_display": "531K",
+                    "relative_age": "1mo ago",
+                    "duration": "10:32"
+                },
+                {
+                    "title": "Are Foldable Phones Using Glass?",
+                    "url": "https://www.youtube.com/watch?v=72pyU1ZRun0",
+                    "view_count_display": "198K",
+                    "relative_age": "1mo ago",
+                    "duration": "7:19"
+                },
+                {
+                    "title": "Why Are Googlebooks So Weird?",
+                    "url": "https://www.youtube.com/watch?v=vvnUZVL7PE8",
+                    "view_count_display": "195K",
+                    "relative_age": "1mo ago",
+                    "duration": "9:46"
+                },
+                {
+                    "title": "What is Wi-Fi 8",
+                    "url": "https://www.youtube.com/watch?v=uMhdcq2rqUU",
+                    "view_count_display": "994K",
+                    "relative_age": "1mo ago",
+                    "duration": "9:18"
+                },
+                {
+                    "title": "How to Install Apps on Linux",
+                    "url": "https://www.youtube.com/watch?v=E5p4TgCNd1I",
+                    "view_count_display": "263K",
+                    "relative_age": "1mo ago",
+                    "duration": "9:08"
+                },
+                {
+                    "title": "How to Buy a VR Headset",
+                    "url": "https://www.youtube.com/watch?v=NS1Qlu1JTOs",
+                    "view_count_display": "223K",
+                    "relative_age": "2mo ago",
+                    "duration": "11:16"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "PhoneBuff",
+            "handle": "@PhoneBuff",
+            "youtube_channel_url": "https://www.youtube.com/channel/UChYU73igK5wQhWAXPh3X8PA",
+            "source_page_url": null,
+            "subscribers_display": "1.7M subscribers",
+            "mean_views_latest_10_displayed": 519900,
+            "latest_upload_relative_age": "7d ago",
+            "observed_months": [
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "david@phonebuff.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "It's not official until it's done #phonebuffstyle! Business Inquiries david@phonebuff.com\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "AI glasses that actually make sense â€“ RayNeo iO",
+                    "url": "https://www.youtube.com/watch?v=-z22yfdEaIk",
+                    "view_count_display": "287K",
+                    "relative_age": "7d ago",
+                    "duration": "11:24"
+                },
+                {
+                    "title": "Linux vs. Windows 11 Battery Test (Lab Tested)",
+                    "url": "https://www.youtube.com/watch?v=LJ2PqxE6kGM",
+                    "view_count_display": "470K",
+                    "relative_age": "2w ago",
+                    "duration": "9:17"
+                },
+                {
+                    "title": "iPhone Duo vs. 18 Pro Max vs. 18 Pro vs. Air vs. 17 Battery Test",
+                    "url": "https://www.youtube.com/watch?v=bGA-u8tne-Y",
+                    "view_count_display": "442K",
+                    "relative_age": "2w ago",
+                    "duration": "10:01"
+                },
+                {
+                    "title": "The Most Powerful Smartphone (2026) â€“ REDMAGIC 12 Pro",
+                    "url": "https://www.youtube.com/watch?v=xDHHvWxxbxc",
+                    "view_count_display": "513K",
+                    "relative_age": "3w ago",
+                    "duration": "9:19"
+                },
+                {
+                    "title": "iPhone 18 Pro vs. Google Pixel 11 Pro Camera Test (Lab Tested)",
+                    "url": "https://www.youtube.com/watch?v=4CB20EWtQ3Q",
+                    "view_count_display": "458K",
+                    "relative_age": "1mo ago",
+                    "duration": "15:07"
+                },
+                {
+                    "title": "iPhone 18 Pro Max vs. Galaxy S26 Ultra Camera Test (Lab Tested)",
+                    "url": "https://www.youtube.com/watch?v=stC9odBFlkw",
+                    "view_count_display": "642K",
+                    "relative_age": "1mo ago",
+                    "duration": "13:14"
+                },
+                {
+                    "title": "iPhone Duo Drop Test!",
+                    "url": "https://www.youtube.com/watch?v=nh34YMlN2mM",
+                    "view_count_display": "759K",
+                    "relative_age": "1mo ago",
+                    "duration": "8:29"
+                },
+                {
+                    "title": "iPhone 18 Pro Max vs. Galaxy S26 Ultra Battery Test",
+                    "url": "https://www.youtube.com/watch?v=nWCiH4GjJts",
+                    "view_count_display": "389K",
+                    "relative_age": "1mo ago",
+                    "duration": "8:00"
+                },
+                {
+                    "title": "iPhone 18 Pro Max vs. Galaxy S26 Ultra Speed Test",
+                    "url": "https://www.youtube.com/watch?v=EtkMraNy5mk",
+                    "view_count_display": "659K",
+                    "relative_age": "2mo ago",
+                    "duration": "7:54"
+                },
+                {
+                    "title": "How Far Behind Is the Pixelâ€™s Performance?",
+                    "url": "https://www.youtube.com/watch?v=SDrYPFzkq2Y",
+                    "view_count_display": "580K",
+                    "relative_age": "2mo ago",
+                    "duration": "11:41"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "UrAvgConsumer",
+            "handle": "@UrAvgConsumer",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC9fSZHEh6XsRpX-xJc6lT3A",
+            "source_page_url": null,
+            "subscribers_display": "3.47M subscribers",
+            "mean_views_latest_10_displayed": 199100,
+            "latest_upload_relative_age": "5d ago",
+            "observed_months": [
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "UrAvgConsumer@gmail.com",
+                "UrAvgGf@gmail.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "Just your average guy who loves tech and giving his opinions on it.\n\nFor business inquires please email UrAvgConsumer@gmail.com and UrAvgGf@gmail.com. \n\nFollow us on Instagram ðŸ”¥\nJudner, @uravgconsumer: http://bit.ly/1Q7GoH4\nArie, @uravggf: http://bit.ly/2fq9Ngf\n\nMeet the Team! \nJudner Aura, host\nArielle Aura, production lead\n\nWant to send us something? Send here:\n\nJudner Aura\n163 E Main Street\nPMB 280\nLittle Falls, NJ 07424\n\n\nDO NOT ACCEPT EMAILS FROM uravgconsumerreviews@gmail.com OR ANY OTHER EMAILS NOT LISTED ABOVE.",
+            "latest_10_video_evidence": [
+                {
+                    "title": "My MASSIVE Tech Unboxing! - Holiday edition",
+                    "url": "https://www.youtube.com/watch?v=ns8Qe4MmL-w",
+                    "view_count_display": "174K",
+                    "relative_age": "5d ago",
+                    "duration": "15:27"
+                },
+                {
+                    "title": "Early Black Friday Tech Deals I'd Actually Buy in 2026",
+                    "url": "https://www.youtube.com/watch?v=FcbjtutGk8k",
+                    "view_count_display": "119K",
+                    "relative_age": "8d ago",
+                    "duration": "14:05"
+                },
+                {
+                    "title": "I Created The Ultimate Gamer's Paradise",
+                    "url": "https://www.youtube.com/watch?v=fOPI75td4Ks",
+                    "view_count_display": "656K",
+                    "relative_age": "12d ago",
+                    "duration": "20:35"
+                },
+                {
+                    "title": "I Replaced Every Chair in My Studio",
+                    "url": "https://www.youtube.com/watch?v=9Nkgl0RIMBw",
+                    "view_count_display": "127K",
+                    "relative_age": "2w ago",
+                    "duration": "13:17"
+                },
+                {
+                    "title": "Building a Smart Home in 2026!",
+                    "url": "https://www.youtube.com/watch?v=kNY9zrl5DYY",
+                    "view_count_display": "73K",
+                    "relative_age": "3w ago",
+                    "duration": "13:19"
+                },
+                {
+                    "title": "iPhone Duo: My Favorite Accessories So Far!",
+                    "url": "https://www.youtube.com/watch?v=rSMgft_byEA",
+                    "view_count_display": "264K",
+                    "relative_age": "4w ago",
+                    "duration": "16:52"
+                },
+                {
+                    "title": "Don't Choose the Wrong Gaming Headset for GTA 6.",
+                    "url": "https://www.youtube.com/watch?v=XWyAA48n_TU",
+                    "view_count_display": "103K",
+                    "relative_age": "1mo ago",
+                    "duration": "8:25"
+                },
+                {
+                    "title": "This Desk Setup is from the FUTURE ðŸ¤¯",
+                    "url": "https://www.youtube.com/watch?v=gI-pagg3bZo",
+                    "view_count_display": "53K",
+                    "relative_age": "1mo ago",
+                    "duration": "5:43"
+                },
+                {
+                    "title": "My Massive Tech Unboxing 69.0!",
+                    "url": "https://www.youtube.com/watch?v=BLqB_QGfPnw",
+                    "view_count_display": "265K",
+                    "relative_age": "1mo ago",
+                    "duration": "24:49"
+                },
+                {
+                    "title": "iPhone Duo VS iPhone 18 Pro: Which One Should You Actually Buy?",
+                    "url": "https://www.youtube.com/watch?v=U8SjAVLlUFk",
+                    "view_count_display": "157K",
+                    "relative_age": "1mo ago",
+                    "duration": "14:28"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Jarrod'sTech",
+            "handle": "@JarrodsTech",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC2Rzju32yQPkQ7oIhmeuLwg",
+            "source_page_url": null,
+            "subscribers_display": "804K subscribers",
+            "mean_views_latest_10_displayed": 150600,
+            "latest_upload_relative_age": "6d ago",
+            "observed_months": [
+                "2025-12",
+                "2026-01",
+                "2026-02",
+                "2026-06",
+                "2026-07",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Independent gaming laptop reviews, comparisons, buying advice & live deal tracking.\n\nI go beyond spec sheets with detailed testing, accurate benchmarks, thermal testing, battery life results, screen measurements, game performance, and more to help you choose the right gaming laptop.\n\nI also run the GamingLaptop.Deals website, where we track the best current prices on gaming laptops across major retailers, so you can save money on your next gaming laptop.\n\nSubscribe for honest gaming laptop reviews and practical advice before you buy.\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "The Best Gaming Laptop Deals for Black Friday 2026 & Cyber Monday (US Only)",
+                    "url": "https://www.youtube.com/watch?v=VpHqOQvEwAE",
+                    "view_count_display": "69K",
+                    "relative_age": "6d ago",
+                    "duration": "20:13"
+                },
+                {
+                    "title": "Gaming Laptop Awards 2026",
+                    "url": "https://www.youtube.com/watch?v=O2YXGizETfw",
+                    "view_count_display": "102K",
+                    "relative_age": "9d ago",
+                    "duration": "8:13"
+                },
+                {
+                    "title": "Here's What Gaming Laptop I'd Buy at Every Price Range",
+                    "url": "https://www.youtube.com/watch?v=QwThHTJX4bU",
+                    "view_count_display": "113K",
+                    "relative_age": "13d ago",
+                    "duration": "21:58"
+                },
+                {
+                    "title": "Ranking All Gaming Laptops I Tested In 2026!",
+                    "url": "https://www.youtube.com/watch?v=iWm_ZQPTJA8",
+                    "view_count_display": "139K",
+                    "relative_age": "2w ago",
+                    "duration": "29:00"
+                },
+                {
+                    "title": "The 7 Levels of Gaming Laptops",
+                    "url": "https://www.youtube.com/watch?v=lAmbYoahUaY",
+                    "view_count_display": "211K",
+                    "relative_age": "2w ago",
+                    "duration": "12:33"
+                },
+                {
+                    "title": "Top 5 BEST Gaming Laptops of 2026!",
+                    "url": "https://www.youtube.com/watch?v=J-jrH3_pS9I",
+                    "view_count_display": "413K",
+                    "relative_age": "3w ago",
+                    "duration": "8:14"
+                },
+                {
+                    "title": "Should You Buy a Gaming Laptop Now or Wait for 2027?",
+                    "url": "https://www.youtube.com/watch?v=4KzztalFQgg",
+                    "view_count_display": "195K",
+                    "relative_age": "3w ago",
+                    "duration": "6:37"
+                },
+                {
+                    "title": "This Gaming Laptop is Water Cooled! - XMG Neo 16 (2026) Review",
+                    "url": "https://www.youtube.com/watch?v=naoRc62tJWQ",
+                    "view_count_display": "73K",
+                    "relative_age": "1mo ago",
+                    "duration": "22:11"
+                },
+                {
+                    "title": "MSI Raider 16 Max (2026) Review - One of the Fastest",
+                    "url": "https://www.youtube.com/watch?v=cNKTpBlfsv8",
+                    "view_count_display": "97K",
+                    "relative_age": "1mo ago",
+                    "duration": "22:47"
+                },
+                {
+                    "title": "The Best Razer Blade 16 Ever! But it's Still Hard to Recommend",
+                    "url": "https://www.youtube.com/watch?v=0uG3mmPGGuI",
+                    "view_count_display": "94K",
+                    "relative_age": "2mo ago",
+                    "duration": "30:18"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Modern MBA",
+            "handle": "@ModernMBA",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCbzVRTkX3bzNZuBd9In4XyA",
+            "source_page_url": null,
+            "subscribers_display": "858K subscribers",
+            "mean_views_latest_10_displayed": 428400,
+            "latest_upload_relative_age": "11d ago",
+            "observed_months": [
+                "2025-12",
+                "2026-01",
+                "2026-03",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Every business runs on strategy - it's the difference between winning and losing.  \n\nWhile most business content skim the surface, Modern MBA dives deep into financials, dynamics, models, and politics.  We analyze the strategies of the Fortune 500 giants alongside the overlooked industries that keep the world moving with insight that you won't get from a search engine or LLM.\n\nModern MBA is watched by over 2 million executives, founders, and professionals each month across global business hubs like New York City, London, Singapore, Chicago, Los Angeles, Toronto, and Sydney.\n\nEach case study is grounded in original, experience-driven analysisâ€”built from years of leading multi-million dollar products inside corporate America. Originals are produced by Emmy-winning, former VICE and Netflix talent.\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Bars Have 90% Margins. Most Still Go Broke.",
+                    "url": "https://www.youtube.com/watch?v=qxm2ZViNfiE",
+                    "view_count_display": "538K",
+                    "relative_age": "11d ago",
+                    "duration": "1:01:25"
+                },
+                {
+                    "title": "How Private Equity Bought Every Gym in America",
+                    "url": "https://www.youtube.com/watch?v=IGZE7EhYsQo",
+                    "view_count_display": "416K",
+                    "relative_age": "1mo ago",
+                    "duration": "40:54"
+                },
+                {
+                    "title": "Why Buffets Suddenly Disappeared",
+                    "url": "https://www.youtube.com/watch?v=PU1zr8ka-0s",
+                    "view_count_display": "852K",
+                    "relative_age": "2mo ago",
+                    "duration": "38:34"
+                },
+                {
+                    "title": "Why Elite Colleges Need to Reject You",
+                    "url": "https://www.youtube.com/watch?v=mLW0STRZHR4",
+                    "view_count_display": "174K",
+                    "relative_age": "3mo ago",
+                    "duration": "44:49"
+                },
+                {
+                    "title": "The $60 Omakase Is Killing the $250 One",
+                    "url": "https://www.youtube.com/watch?v=JAmLnjhHEgQ",
+                    "view_count_display": "341K",
+                    "relative_age": "4mo ago",
+                    "duration": "45:58"
+                },
+                {
+                    "title": "Nobody Makes Money Renting Cars",
+                    "url": "https://www.youtube.com/watch?v=AM1HJUC7YNg",
+                    "view_count_display": "309K",
+                    "relative_age": "4mo ago",
+                    "duration": "31:16"
+                },
+                {
+                    "title": "How MLMs Make Money When Their Sellers Don't",
+                    "url": "https://www.youtube.com/watch?v=_LFOH9PGvv0",
+                    "view_count_display": "211K",
+                    "relative_age": "5mo ago",
+                    "duration": "41:47"
+                },
+                {
+                    "title": "How Microsoft Wasted $113 Billion on Xbox",
+                    "url": "https://www.youtube.com/watch?v=BJ3PhlQ609w",
+                    "view_count_display": "653K",
+                    "relative_age": "5mo ago",
+                    "duration": "45:51"
+                },
+                {
+                    "title": "Why U.S. Airlines Don't Compete on Service",
+                    "url": "https://www.youtube.com/watch?v=yXlKVghVQbo",
+                    "view_count_display": "159K",
+                    "relative_age": "5mo ago",
+                    "duration": "37:59"
+                },
+                {
+                    "title": "How A Single Hedge Fund Killed Chipotle",
+                    "url": "https://www.youtube.com/watch?v=2vibT_eZdD4",
+                    "view_count_display": "631K",
+                    "relative_age": "5mo ago",
+                    "duration": "46:23"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Veritasium",
+            "handle": "@veritasium",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA",
+            "source_page_url": null,
+            "subscribers_display": "21.5M subscribers",
+            "mean_views_latest_10_displayed": 10970000,
+            "latest_upload_relative_age": "8d ago",
+            "observed_months": [
+                "2026-01",
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [
+                "contact@veritasium.com"
+            ],
+            "instagram_handle": "",
+            "description_public": "An element of truth - videos about science, education, and anything else we find interesting.\n\nFor all enquiries email us at contact@veritasium.com\n",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Scientists Said This Wave Was Impossible",
+                    "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+                    "view_count_display": "12M",
+                    "relative_age": "8d ago",
+                    "duration": "28:04"
+                },
+                {
+                    "title": "Randomness is a lie. Let me explain",
+                    "url": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
+                    "view_count_display": "5.7M",
+                    "relative_age": "2w ago",
+                    "duration": "38:48"
+                },
+                {
+                    "title": "I finally saw quantum physics with my own eyes... (It's spookier than I expected)",
+                    "url": "https://www.youtube.com/watch?v=KfODG5REyss",
+                    "view_count_display": "23M",
+                    "relative_age": "4w ago",
+                    "duration": "1:05:56"
+                },
+                {
+                    "title": "Relativity is so much weirder than we thought...",
+                    "url": "https://www.youtube.com/watch?v=eyZEqSPeMwg",
+                    "view_count_display": "8.8M",
+                    "relative_age": "1mo ago",
+                    "duration": "34:28"
+                },
+                {
+                    "title": "Fiber Optics are so much cooler than I thought",
+                    "url": "https://www.youtube.com/watch?v=NiCgcUTL9_Q",
+                    "view_count_display": "17M",
+                    "relative_age": "1mo ago",
+                    "duration": "34:32"
+                },
+                {
+                    "title": "We're trying something new...",
+                    "url": "https://www.youtube.com/watch?v=ONAuUyml0yI",
+                    "view_count_display": "1.4M",
+                    "relative_age": "2mo ago",
+                    "duration": "5:08"
+                },
+                {
+                    "title": "The Insane Real Engineering of the Nazi Enigma Machine",
+                    "url": "https://www.youtube.com/watch?v=JsBZOcqZerk",
+                    "view_count_display": "22M",
+                    "relative_age": "2mo ago",
+                    "duration": "47:42"
+                },
+                {
+                    "title": "We sent a camera to space to film the solar eclipse",
+                    "url": "https://www.youtube.com/watch?v=J1WoNuemKOg",
+                    "view_count_display": "2.8M",
+                    "relative_age": "3mo ago",
+                    "duration": "22:45"
+                },
+                {
+                    "title": "Is spider web really stronger than steel?",
+                    "url": "https://www.youtube.com/watch?v=wt4p2oalmRY",
+                    "view_count_display": "10M",
+                    "relative_age": "4mo ago",
+                    "duration": "26:58"
+                },
+                {
+                    "title": "Why does every mammal get 1 billion heartbeats in their life?",
+                    "url": "https://www.youtube.com/watch?v=tL9Lw250spc",
+                    "view_count_display": "7M",
+                    "relative_age": "4mo ago",
+                    "duration": "35:32"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        },
+        {
+            "creator": "Wendover Productions",
+            "handle": "@Wendoverproductions",
+            "youtube_channel_url": "https://www.youtube.com/channel/UC9RM-iSvTu1uPJb8X5yp3EQ",
+            "source_page_url": null,
+            "subscribers_display": "4.92M subscribers",
+            "mean_views_latest_10_displayed": 1184100,
+            "latest_upload_relative_age": "2d ago",
+            "observed_months": [
+                "2025-12",
+                "2026-01",
+                "2026-02",
+                "2026-03",
+                "2026-04",
+                "2026-05",
+                "2026-06",
+                "2026-07",
+                "2026-08",
+                "2026-09",
+                "2026-10",
+                "2026-11",
+                "2026-12"
+            ],
+            "preliminary_gate_status": "Preliminary only",
+            "cadence_exact_dates_verified": true,
+            "contact_emails_explicitly_published": [],
+            "instagram_handle": "",
+            "description_public": "Wendover Productions is all about explaining how our world works. From travel, to economics, to geography, to marketing and more, every video will leave you with a little better understanding of our world. New videos go out every other Tuesday.",
+            "latest_10_video_evidence": [
+                {
+                    "title": "The Decay of the National Park Service",
+                    "url": "https://www.youtube.com/watch?v=uyCqyj-MDNg",
+                    "view_count_display": "680K",
+                    "relative_age": "2d ago",
+                    "duration": "24:38"
+                },
+                {
+                    "title": "The Airport Lounge Race",
+                    "url": "https://www.youtube.com/watch?v=HDfFSvCD8j0",
+                    "view_count_display": "1M",
+                    "relative_age": "12d ago",
+                    "duration": "19:03"
+                },
+                {
+                    "title": "Why There Are So Many Different Hotel Brands",
+                    "url": "https://www.youtube.com/watch?v=Fz9vY4DVCQ8",
+                    "view_count_display": "1.3M",
+                    "relative_age": "3w ago",
+                    "duration": "20:03"
+                },
+                {
+                    "title": "Waymo vs Tesla",
+                    "url": "https://www.youtube.com/watch?v=2hx9r7JE6mg",
+                    "view_count_display": "1M",
+                    "relative_age": "1mo ago",
+                    "duration": "18:58"
+                },
+                {
+                    "title": "America's Most Illegal Military Base",
+                    "url": "https://www.youtube.com/watch?v=vIGub9r4a2o",
+                    "view_count_display": "1M",
+                    "relative_age": "1mo ago",
+                    "duration": "23:49"
+                },
+                {
+                    "title": "Why Botswana Got So Wealthy",
+                    "url": "https://www.youtube.com/watch?v=PXuQ5ZEBfTA",
+                    "view_count_display": "1.2M",
+                    "relative_age": "2mo ago",
+                    "duration": "18:43"
+                },
+                {
+                    "title": "How the Channel Tunnel Works",
+                    "url": "https://www.youtube.com/watch?v=gLkbK8h_9fc",
+                    "view_count_display": "2.3M",
+                    "relative_age": "2mo ago",
+                    "duration": "23:27"
+                },
+                {
+                    "title": "Why the Ikea Business Model Wins",
+                    "url": "https://www.youtube.com/watch?v=2gpRaJMjHbc",
+                    "view_count_display": "1M",
+                    "relative_age": "3mo ago",
+                    "duration": "18:29"
+                },
+                {
+                    "title": "How Taiwan is Preparing to Get Invaded",
+                    "url": "https://www.youtube.com/watch?v=2iHPVsyv4GU",
+                    "view_count_display": "1.8M",
+                    "relative_age": "3mo ago",
+                    "duration": "16:56"
+                },
+                {
+                    "title": "Why Texas Wins",
+                    "url": "https://www.youtube.com/watch?v=dzmoALgtB1Q",
+                    "view_count_display": "561K",
+                    "relative_age": "3mo ago",
+                    "duration": "19:16"
+                }
+            ],
+            "cadence_verified_months": [
+                "2026-09",
+                "2026-10",
+                "2026-11"
+            ],
+            "cadence_verification_source": "Prior Browser checks of public watch-page uploadDate metadata (reported in the research handoff).",
+            "cadence_date_evidence_persisted": false,
+            "verification_status": "Cadence checked; exact date records were not preserved in this audit, so not counted as fully sourceable."
+        }
+    ],
+    "excluded_candidates": [
+        {
+            "creator": "SuperSaf",
+            "handle": "@SuperSaf",
+            "youtube_channel_url": "https://www.youtube.com/channel/UCIrrRLyFMVmmL9NDAU2obJA",
+            "reason": "Excluded: the prior watch-page checks did not verify a November 2026 upload."
+        }
+    ],
+    "reviewed_additional_candidates": [
+        {
+            "creator": "TechLinked",
+            "handle": "@TechLinked",
+            "channel_url": "https://www.youtube.com/@TechLinked/videos",
+            "channel_type": "Team-produced tech-news channel; not an individual creator.",
+            "individual_creator_fit": "Not counted in the individual-creator prospect total.",
+            "subscribers_display": "1.98M subscribers",
+            "latest_upload_relative_age": "1d ago (page checked 2026-12-04)",
+            "mean_views_latest_10_displayed_estimate": 553300,
+            "mean_views_note": "Estimated from rounded YouTube view labels; latest 10 videos each had a displayed duration of 8:19 or longer.",
+            "latest_10_video_evidence": [
+                {
+                    "title": "Oh he admitted it",
+                    "url": "https://www.youtube.com/watch?v=bqzkO9C5rIw",
+                    "view_count_display": "421K",
+                    "duration": "10:34",
+                    "relative_age": "1d ago"
+                },
+                {
+                    "title": "Is it finally over?",
+                    "url": "https://www.youtube.com/watch?v=x8bz5FTpo-Q",
+                    "view_count_display": "613K",
+                    "duration": "9:04",
+                    "relative_age": "3d ago"
+                },
+                {
+                    "title": "Agh, Google Made It Worse!",
+                    "url": "https://www.youtube.com/watch?v=5Ea2LyiryRY",
+                    "view_count_display": "618K",
+                    "duration": "11:05",
+                    "relative_age": "6d ago"
+                },
+                {
+                    "title": "It?s happening, Rockstar",
+                    "url": "https://www.youtube.com/watch?v=MhZzeAMprK8",
+                    "view_count_display": "885K",
+                    "duration": "11:06",
+                    "relative_age": "8d ago"
+                },
+                {
+                    "title": "Yaaay Number Go Back Up",
+                    "url": "https://www.youtube.com/watch?v=kibDx91B6eg",
+                    "view_count_display": "414K",
+                    "duration": "10:14",
+                    "relative_age": "10d ago"
+                },
+                {
+                    "title": "The ?Good Guys? Just Sold Out",
+                    "url": "https://www.youtube.com/watch?v=lKfft75VvfQ",
+                    "view_count_display": "514K",
+                    "duration": "12:32",
+                    "relative_age": "13d ago"
+                },
+                {
+                    "title": "Really, YouTube?",
+                    "url": "https://www.youtube.com/watch?v=6WD2dZsJU9I",
+                    "view_count_display": "596K",
+                    "duration": "11:56",
+                    "relative_age": "2w ago"
+                },
+                {
+                    "title": "So WTF Happened Here?",
+                    "url": "https://www.youtube.com/watch?v=w2VoBbhOVcQ",
+                    "view_count_display": "405K",
+                    "duration": "8:19",
+                    "relative_age": "2w ago"
+                },
+                {
+                    "title": "What will Nvidia do now?",
+                    "url": "https://www.youtube.com/watch?v=yzeGWuNxreo",
+                    "view_count_display": "473K",
+                    "duration": "11:42",
+                    "relative_age": "2w ago"
+                },
+                {
+                    "title": "Nvidia?s in trouble?",
+                    "url": "https://www.youtube.com/watch?v=M7-3umWvpaw",
+                    "view_count_display": "594K",
+                    "duration": "8:38",
+                    "relative_age": "3w ago"
+                }
+            ],
+            "exact_upload_date_evidence": [
+                {
+                    "month": "2026-09",
+                    "title": "It?s Ternus Time",
+                    "uploadDate": "2026-09-02T17:27:18-07:00",
+                    "url": "https://www.youtube.com/watch?v=urj0cSCd514"
+                },
+                {
+                    "month": "2026-10",
+                    "title": "What happened to Reddit",
+                    "uploadDate": "2026-10-02T17:51:12-07:00",
+                    "url": "https://www.youtube.com/watch?v=fThppBugFXk"
+                },
+                {
+                    "month": "2026-11",
+                    "title": "Time for a Rebrand",
+                    "uploadDate": "2026-11-02T16:35:11-08:00",
+                    "url": "https://www.youtube.com/watch?v=XtXqvoiwUZs"
+                }
+            ],
+            "contact_details": "No professional contact value was captured; do not infer one.",
+            "crm_manifest_match": "No TechLinked match found in the CRM or outreach manifest text search.",
+            "screening_result": "Numeric/cadence evidence appears to pass, but held outside the individual-creator list due to team-channel fit and incomplete contact/identity review."
+        }
+    ]
+}

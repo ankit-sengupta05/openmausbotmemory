@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "summary": "research and reach ou to 20 more uniqle clients",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run Sent to Vanguard",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Sent to Vanguard"
+    },
+    {
+      "id": "s2",
+      "label": "Run Vanguard replied",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Vanguard replied"
+    },
+    {
+      "id": "s3",
+      "label": "Run Resumed with Vanguard results, reviewing",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Resumed with Vanguard results, reviewing"
+    },
+    {
+      "id": "s4",
+      "label": "Run Copy-Item -Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\07…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Copy-Item -Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\07e28c00-636b-4c03-8b6c"
+    },
+    {
+      "id": "s5",
+      "label": "Run Copy-Item -Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\a9…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Copy-Item -Path \"C:\\Users\\Lenovo\\.openmausbot\\workspaces\\a94e5141-68ee-40aa-a628"
+    }
+  ]
+}

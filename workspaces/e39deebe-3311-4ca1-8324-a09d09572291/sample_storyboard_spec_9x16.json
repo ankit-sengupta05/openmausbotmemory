@@ -1,0 +1,67 @@
+{
+  "project_id": "northstar_core01_9x16",
+  "client_name": "Northstar SaaS",
+  "aspect": "9:16",
+  "beats": [
+    {
+      "beat_id": "B01-HOOK",
+      "timestamp_sec": 0.0,
+      "shot_type": "frame_1_stinger",
+      "on_screen_text": "WHY YOUR DEMO LOSES BUYERS",
+      "visual_summary": "0.3s contradiction cut + speaker cutout + 2.5D dashboard card",
+      "motion_spec": "1.00x->1.12x ease 200ms",
+      "sfx_cue": "TACTILE_CLICK -16dB",
+      "safe_zone_verified": true
+    },
+    {
+      "beat_id": "B02-PROBLEM",
+      "timestamp_sec": 3.0,
+      "shot_type": "talking_head_ui",
+      "on_screen_text": "50% DROP AT 0:03",
+      "visual_summary": "Liquid Glass metric card left-offset inside X:216-864",
+      "motion_spec": "2.5D parallax 220ms",
+      "sfx_cue": "SUBTLE_AIR_POP -17dB",
+      "safe_zone_verified": true
+    },
+    {
+      "beat_id": "B03-PROOF",
+      "timestamp_sec": 12.0,
+      "shot_type": "ui_callout",
+      "on_screen_text": "LEAD WITH THE OUTCOME",
+      "visual_summary": "Annotated retention curve comparing feature-first vs pain-first",
+      "motion_spec": "Liquid Glass slide 180ms",
+      "sfx_cue": "PAPER_GLIDE -18dB",
+      "safe_zone_verified": true
+    },
+    {
+      "beat_id": "B04-BREAK",
+      "timestamp_sec": 22.0,
+      "shot_type": "pattern_interrupt",
+      "on_screen_text": "3-SECOND FIX",
+      "visual_summary": "Clean dark backdrop + center editorial headline + 220ms silence",
+      "motion_spec": "Scale settle 160ms",
+      "sfx_cue": "SILENCE 220ms + TACTILE_TOGGLE",
+      "safe_zone_verified": true
+    },
+    {
+      "beat_id": "B05-STEP1",
+      "timestamp_sec": 28.0,
+      "shot_type": "talking_head_callout",
+      "on_screen_text": "CUT THE PREAMBLE",
+      "visual_summary": "Rotoscoped speaker foreground + blurred timeline trim overlay",
+      "motion_spec": "Trim wipe 200ms",
+      "sfx_cue": "SUBTLE_WHOOSH -17.5dB",
+      "safe_zone_verified": true
+    },
+    {
+      "beat_id": "B06-CTA",
+      "timestamp_sec": 38.0,
+      "shot_type": "outro_loop",
+      "on_screen_text": "SAVE FOR YOUR NEXT DEMO",
+      "visual_summary": "Tight speaker frame + subtle Opalite bed tail",
+      "motion_spec": "Ease settle 200ms",
+      "sfx_cue": "TACTILE_CLICK -16dB",
+      "safe_zone_verified": true
+    }
+  ]
+}

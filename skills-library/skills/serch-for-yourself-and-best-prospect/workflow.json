@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "summary": "serch for yourself and best prospect to reachout",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run Running search_web",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running search_web"
+    },
+    {
+      "id": "s2",
+      "label": "Run Running search_web",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running search_web"
+    },
+    {
+      "id": "s3",
+      "label": "Run Running search_web",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Running search_web"
+    },
+    {
+      "id": "s4",
+      "label": "Run Copy-Item -Path \"competitor_and_prospect_outreach_dossier.m…",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Copy-Item -Path \"competitor_and_prospect_outreach_dossier.md\" -Destination \"C:\\U"
+    },
+    {
+      "id": "s5",
+      "label": "Run Sent to Vanguard",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Sent to Vanguard"
+    },
+    {
+      "id": "s6",
+      "label": "Run Sent to Shortform-Lead",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Sent to Shortform-Lead"
+    },
+    {
+      "id": "s7",
+      "label": "Run Sent to Echo-IG",
+      "where": "bot",
+      "kind": "shell",
+      "run": "Sent to Echo-IG"
+    }
+  ]
+}

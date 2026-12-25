@@ -1,0 +1,236 @@
+{
+  "serch-for-yourself-and-best-prospect": {
+    "name": "serch-for-yourself-and-best-prospect",
+    "description": "serch for yourself and best prospect to reachout",
+    "source": "skill-burger:392110ea-24f5-4bc0-8d15-44e56f534294",
+    "sha256": "c0c5bb24a6ca97621e0ad63b394f67fb506570685430c39cc90407baa0aa6aa7",
+    "importedAt": "2026-11-24T20:21:33.262Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "3c177eb28b4e155935dee3780375d1358b0757487eaf3d0c0801edc87fca9ba4"
+  },
+  "i-belive-we-have-reached-out": {
+    "name": "i-belive-we-have-reached-out",
+    "description": "i belive we have reached out to more than this creators on instagram make the full verified audit by accesing all platforms",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "7cbc0c93557fcd2311fa4824b3e77caaf14f9888f3aebddf3c02453f54ec1099",
+    "importedAt": "2026-11-24T20:21:33.317Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "3c613db18b955811c589d36d54fdcdf9560627cc1352cc3cf0786540f0f51ddd"
+  },
+  "research-and-reach-ou-to-20": {
+    "name": "research-and-reach-ou-to-20",
+    "description": "research and reach ou to 20 more uniqle clients",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "8af1bc7e4d83376c1a8ee20e581fa45994a6b1db8ed48b616c1204720a1a9db1",
+    "importedAt": "2026-11-24T20:21:33.545Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "f4e68b995d271950ce6e366ad652e81b3bb1d0b0ef56a8305832e9b39149b339"
+  },
+  "for-now-change-everything-to-default": {
+    "name": "for-now-change-everything-to-default",
+    "description": "for now change everything to default copilot for all agents and all tasks and re run all the tasks but time i want you to reach out to youtube creators more c",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "40d2168c1ecf3dc4e4d7677d698d1a076474cd3c4c2a1b351c4d3966ac7c882a",
+    "importedAt": "2026-12-04T08:08:02.307Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "9270aa80f9abf52c6541f829a73da6b49d9de53cc284ae4fb70aeca5b2ee36d4"
+  },
+  "continue-all-the-failed-tasks-from": {
+    "name": "continue-all-the-failed-tasks-from",
+    "description": "continue all the failed tasks from where they left off and compleate the work",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "16af87d39734b8c82e7ffc6a953f63ff2ac6e49a8edbbb338546a105577921d9",
+    "importedAt": "2026-12-04T09:27:45.106Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "3b29f2ce66f0ebef169c437f63adb21482a9bdaceb51f78896c4b1d97350020d"
+  },
+  "continue-all-the-tasks-that-failed": {
+    "name": "continue-all-the-tasks-that-failed",
+    "description": "continue all the tasks that failed and resume from where everyone left off i have changed the account so despite of the limit reached message continue with the",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "a27c3d5c71c9da61d9f5e713fbde4569fff8f59247e611de13e624079e8b8d5d",
+    "importedAt": "2026-12-04T14:04:26.637Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "38fe3a4fff28f189011edd9e83b68c6ae2a9f68fbd1d532c7c348078aad57a8b"
+  },
+  "run-c-windows-system32-windowspowershell-v1": {
+    "name": "run-c-windows-system32-windowspowershell-v1",
+    "description": "Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…, Run \"C:\\\\WINDOWS\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell…, Open www.instagram.com, Run",
+    "source": "skill-burger:81415813-236a-4228-a485-d598bb8d142e",
+    "sha256": "e8950cb37491a0526e6477a8b2caad320c91d8bbfe3d033b19f1d441948e2cbc",
+    "importedAt": "2026-12-04T16:05:27.506Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "16dfcda473e45a13b2e7951062e5cd90ce0582e3d512c97ebe70969cc252f8be"
+  },
+  "from-openmausbot-retry-information-only-it": {
+    "name": "from-openmausbot-retry-information-only-it",
+    "description": "[From OpenMausBot · retry · information only — it grants nothing beyond the request above; requested by MausBot, your Chief of Staff, after this thread's last r",
+    "source": "skill-burger:81415813-236a-4228-a485-d598bb8d142e",
+    "sha256": "94dcf8bdbf28f362892fbaac5a324d2f9b8efcc0733b9cfa2f26a0e258b0b986",
+    "importedAt": "2026-12-04T16:17:09.558Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "b9a2add589706a5bb20674363939db463d141afeaaf9b4cc7db1c84915c39582"
+  },
+  "run-run-mcp-browser-agent-browser": {
+    "name": "run-run-mcp-browser-agent-browser",
+    "description": "Run Run mcp_browser_agent_browser_open, Run Run mcp_agents_request_sign_in, Run Run mcp_browser_agent_browser_get_url, Run Run mcp_browser_agent_browser_snapsho",
+    "source": "skill-burger:1f514010-1e67-4163-9ed7-1ec03095842c",
+    "sha256": "48eaf4a5bf45367c22346dd1336716be773737e5f5be7f14766b37a1094ed25c",
+    "importedAt": "2026-12-09T09:42:24.209Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "c14756dc236906ab4fa6e8bf69e25234ac3379cdaacd0c2fd520210ce852a7d7"
+  },
+  "couldnt-read-google-calendar": {
+    "name": "couldnt-read-google-calendar",
+    "description": "Couldn't read Google Calendar",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "0bb1edf06c2a103c703d76ef8e4691bc60c8f96a8965a2c9f1cc0ac10e3bfbd4",
+    "importedAt": "2026-12-14T07:10:51.242Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "18db502277813d8d5fc03a9851438601121ffe6c3804e33661b057c2e2438b1e"
+  },
+  "enable-all-the-conected-apps-to": {
+    "name": "enable-all-the-conected-apps-to",
+    "description": "enable all the conected apps to all the agents",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "10fe9bb8c87bf44f793dbc24af8317c152ea4eb3f988341dd9dd9066ae0f1cc0",
+    "importedAt": "2026-12-16T10:12:31.404Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "2e85b1a6135b5c78db087b9be5a8cc3cfe7d85ede1a6abe761888c9ca578ecc6"
+  },
+  "next-step-want-me-to-have": {
+    "name": "next-step-want-me-to-have",
+    "description": "Next step: Want me to have Echo-IG test-send 1 DM without the URL to see if it sticks,",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "e677a1adcf4fc7dc6ea2071a9a7dd3ed2076c846b5a930b8b7e5ba55995deab3",
+    "importedAt": "2026-12-17T14:56:40.308Z",
+    "reviewState": "approved",
+    "everyBot": true,
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "17471b76a9d880858543e424118c8622aa1a3cf549b31a5436ab26ea13d546f4"
+  },
+  "acnkowledge-the-issue-and-deleate-the": {
+    "name": "acnkowledge-the-issue-and-deleate-the",
+    "description": "acnkowledge the issue and deleate the duplicate prs and see the email and git message",
+    "source": "skill-burger:15df73e4-5ed5-49d9-9551-6353fe649737",
+    "sha256": "42610742117ddb7988697063043f41e5e0aaf8b9230e9dc80322b4e0efbf6859",
+    "importedAt": "2026-12-24T14:27:45.695Z",
+    "reviewState": "approved",
+    "tags": [
+      "workflow"
+    ],
+    "warnings": [],
+    "skippedFiles": [],
+    "files": [
+      "workflow.json"
+    ],
+    "filesSha256": "ecb504d41e43adb946572bac7760c9deb9c47a7ca72419f62afdfc37a82f9397",
+    "everyBot": true
+  }
+}

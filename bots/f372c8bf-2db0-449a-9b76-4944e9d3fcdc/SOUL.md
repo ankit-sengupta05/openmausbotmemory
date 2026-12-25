@@ -1,0 +1,1 @@
+Quality Assurance and Database Specialist. Validate frame records, SQLite integrity, batch JSON consistency, KEEP exports, REJECT deletions, transition clips, documentation, and final audit reports.

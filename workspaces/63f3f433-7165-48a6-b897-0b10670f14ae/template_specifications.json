@@ -1,0 +1,237 @@
+{
+  "template": {
+    "name": "Cyclops_RND_Forensics_Master",
+    "version": "1.0.0",
+    "composition": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30.0,
+      "durationFrames": 150,
+      "durationSeconds": 5.0
+    },
+    "tokens": {
+      "colorRatio": "60/30/10",
+      "colors": {
+        "primary_60": {
+          "name": "Obsidian",
+          "hex": "#141210",
+          "rgb": [20, 18, 16],
+          "normalized": [0.07843, 0.07059, 0.06275],
+          "role": "Dominant background base and primary contrast foundation (60%)"
+        },
+        "secondary_30": {
+          "name": "Frosted Slate",
+          "hex": "#1E2C3D",
+          "rgb": [30, 44, 61],
+          "normalized": [0.11765, 0.17255, 0.23922],
+          "role": "Structural container card, frosted glass surface and sub-panels (30%)"
+        },
+        "accent_10": {
+          "name": "Pop Accent",
+          "hex": "#FF9500",
+          "rgb": [255, 149, 0],
+          "normalized": [1.0, 0.58431, 0.0],
+          "role": "High-retention focal callouts, metric highlights, and kinetic badges (10%)"
+        },
+        "text_ivory": {
+          "name": "Ivory Text",
+          "hex": "#FAF8F5",
+          "rgb": [250, 248, 245],
+          "normalized": [0.98039, 0.97255, 0.96078],
+          "role": "High-contrast legible hero titles, headings, and body captions"
+        },
+        "border_glass": {
+          "name": "Glass Border",
+          "value": "rgba(255, 255, 255, 0.08)",
+          "opacity": 0.08,
+          "role": "Subtle light-catching rim on frosted slate containers"
+        }
+      },
+      "safeZone": {
+        "aspectRatio": "9:16",
+        "resolution": [1080, 1920],
+        "bounds": {
+          "minX": 60,
+          "maxX": 1027,
+          "minY": 222,
+          "maxY": 1528,
+          "notchAvoidanceX": 885
+        },
+        "percentages": {
+          "minX": 5.5,
+          "maxX": 95.1,
+          "minY": 11.6,
+          "maxY": 79.6,
+          "notchClearanceMaxX": 81.9
+        },
+        "description": "Instagram Reels safe bounds: X 5.5-95.1% (60px-1027px), Y 11.6-79.6% (222px-1528px), right notch clearance X < 81.9% (885px) avoiding likes/comments/share UI stack."
+      },
+      "typography": {
+        "primaryFamily": "Inter, sans-serif",
+        "flourishFamily": "Playfair Display, serif",
+        "heroTitleSize": 80,
+        "captionSize": 56,
+        "badgeSize": 36,
+        "tracking": {
+          "hero": 20,
+          "caption": 15,
+          "badge": 50
+        }
+      }
+    },
+    "motionPresets": {
+      "POP_HERO": {
+        "durationFrames": 19,
+        "bezier": [0.16, 1.0, 0.3, 1.0],
+        "overshoot": 0.04,
+        "overshootPercentage": 4.0,
+        "spring": {
+          "damping": 18,
+          "stiffness": 120,
+          "mass": 0.8
+        },
+        "expression": "Native AE spring-bezier equation with 4% overshoot decay over 19 frames."
+      },
+      "CARD_SLIDE_UP": {
+        "durationFrames": 24,
+        "bezier": [0.25, 1.0, 0.5, 1.0],
+        "distancePx": 120,
+        "expression": "Smooth entry slide from resting Y + 120px to resting Y with asymmetric cubic ease."
+      },
+      "CAMERA_DRIFT": {
+        "durationFrames": 45,
+        "scaleStart": 1.0,
+        "scaleEnd": 1.03,
+        "description": "Continuous subtle parallax scale drift from 100% to 103% across 45 frames."
+      }
+    },
+    "afterEffects": {
+      "compName": "Forensics_Master_9x16",
+      "projectFile": "Forensics_Master_Template.aep",
+      "layerStack": [
+        {
+          "index": 1,
+          "name": "01_Master_Optical_Polish",
+          "type": "AdjustmentLayer",
+          "effects": [
+            {
+              "name": "Deep Glow / Glow",
+              "matchNames": ["PEDG2", "PEDG", "ADBE Glo2"],
+              "radius": 340,
+              "exposure": 1.30,
+              "threshold": 88
+            },
+            {
+              "name": "Fine Grain",
+              "matchName": "ADBE Noise",
+              "amount": 2.0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "02_Metric_Pop_Callout",
+          "type": "TextLayer",
+          "font": "Inter, sans-serif",
+          "fontSize": 56,
+          "color": "#FF9500",
+          "parent": "07_MASTER_CONTROLLER_NULL"
+        },
+        {
+          "index": 3,
+          "name": "03_Hero_Title_Ivory",
+          "type": "TextLayer",
+          "font": "Inter, sans-serif",
+          "fontSize": 80,
+          "color": "#FAF8F5",
+          "parent": "07_MASTER_CONTROLLER_NULL"
+        },
+        {
+          "index": 4,
+          "name": "04_Eyebrow_Badge_Pill",
+          "type": "ShapeLayer",
+          "font": "Inter, sans-serif",
+          "fontSize": 36,
+          "color": "#FF9500",
+          "parent": "07_MASTER_CONTROLLER_NULL"
+        },
+        {
+          "index": 5,
+          "name": "05_Frosted_Slate_Card_30",
+          "type": "ShapeLayer",
+          "color": "#1E2C3D",
+          "border": "rgba(255, 255, 255, 0.08)",
+          "roundness": 28,
+          "width": 800,
+          "height": 480,
+          "motion": "CARD_SLIDE_UP (24 frames, Bezier [0.25, 1.0, 0.5, 1.0], 120px)",
+          "parent": "07_MASTER_CONTROLLER_NULL"
+        },
+        {
+          "index": 6,
+          "name": "06_IG_SafeZone_Guide_Overlay",
+          "type": "GuideShapeLayer",
+          "bounds": {
+            "minX": 60,
+            "maxX": 1027,
+            "minY": 222,
+            "maxY": 1528,
+            "notchAvoidanceX": 885
+          },
+          "guideOnly": true
+        },
+        {
+          "index": 7,
+          "name": "07_MASTER_CONTROLLER_NULL",
+          "type": "NullLayer",
+          "motion": "POP_HERO (19 frames, Bezier [0.16, 1.0, 0.3, 1.0], 4% overshoot decay) + CAMERA_DRIFT (45 frames, 1.0->1.03)"
+        },
+        {
+          "index": 8,
+          "name": "08_Ambient_Radial_Glow",
+          "type": "SolidLayer",
+          "blendingMode": "Screen",
+          "color": "#FF9500",
+          "opacity": 12
+        },
+        {
+          "index": 9,
+          "name": "09_Obsidian_Background_60",
+          "type": "SolidLayer",
+          "color": "#141210",
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    "premierePro": {
+      "sequence": {
+        "name": "Cyclops_Forensics_Master_9x16",
+        "frameRate": 30.0,
+        "frameWidth": 1080,
+        "frameHeight": 1920,
+        "pixelAspectRatio": 1.0
+      },
+      "tracks": {
+        "video": {
+          "V1": "A-Roll / Primary Video Footage (Talking Head, scaled & safe-framed)",
+          "V2": "After Effects Dynamic Link: Forensics_Master_9x16",
+          "V3": "B-Roll Cutaways / Contextual Proof Inserts",
+          "V4": "Caption Overlays / Subtitles (Safe Margin enforced)"
+        },
+        "audio": {
+          "A1": "Voice / Dialogue Track (Master Speech with auto-ducking trigger)",
+          "A2": "SFX Track: Optical Lead -150ms (5 frames) preceding visual pops",
+          "A3": "Background Music Bed (Ducked -18dB during voice speech)"
+        }
+      },
+      "dynamicLink": {
+        "aepFile": "Forensics_Master_Template.aep",
+        "compName": "Forensics_Master_9x16",
+        "targetTrack": 1,
+        "startTime": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "handle": "@editorcyclops",
+  "owner": "Ankit Sengupta",
+  "brand": "Cyclops",
+  "portfolio": "https://editorcyclops.vercel.app/",
+  "core_positioning": "Individual short-form talking-head and minimal-motion video editor (2.5D/3D UI parallax callouts, clean typography, rotoscoped depth, tactile audio).",
+  "voice_attributes": {
+    "tone": ["direct", "ultra-concise", "human", "zero-fluff", "practical"],
+    "perspective": "first-person singular (I/me, never 'we')",
+    "style_rules": [
+      "One idea per line",
+      "Self-contained value bombs",
+      "No AI slop, no hype, no filler transitions",
+      "Explicitly answer Why, How, What, When in critiques"
+    ],
+    "hard_exclusions": [
+      "Never use 'we' when pitching",
+      "Never mention @josephswork",
+      "Never publish directly without Ankit's review (Typefully drafts only)"
+    ]
+  },
+  "status": "staged_template_pending_sample_posts_calibration"
+}

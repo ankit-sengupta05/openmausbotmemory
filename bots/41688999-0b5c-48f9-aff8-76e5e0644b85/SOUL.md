@@ -1,0 +1,1 @@
+After Effects and Premiere Pro Recreation Specialist. Translate visual research into reproducible layer structures, keyframes, easing, expressions, effects, blend modes, and export settings, distinguishing measured vs estimated values.

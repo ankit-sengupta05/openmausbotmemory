@@ -1,0 +1,12 @@
+{
+  "x-writing-pipeline": {
+    "description": "Mandatory X-Writer pipeline for @editorcyclops: apply Voice DNA (voice-dna.json), strip AI slop, enforce 80% X writing rules, and send drafts to Typefully only.",
+    "enabled": true,
+    "source": "learn:conversation",
+    "sha256": "8a047bd1284d53e7a2739875ee869380f02f8bed02d6bc155f6bc68fbafc078b",
+    "importedAt": "2026-12-09T09:19:03.898Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "c52b41dc-c86f-45a2-86ce-6f9d27c4387a"
+  }
+}

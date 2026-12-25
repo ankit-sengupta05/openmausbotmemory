@@ -1,0 +1,233 @@
+{
+  "3D Objects & Models": {
+    "count": 4,
+    "subCategories": {
+      "GLTF/GLB 3D Model": 4
+    },
+    "extensions": {
+      ".glb": 4
+    }
+  },
+  "Animated Backgrounds & Textures": {
+    "count": 436,
+    "subCategories": {
+      "BG from nox": 9,
+      "Background": 51,
+      "TOPOGRAPHY": 10,
+      "backgrounds": 9,
+      "bokeh": 6,
+      "Nox Graphic / Texture": 209,
+      "Nox Texture / Paper": 42,
+      "Textures": 100
+    },
+    "extensions": {
+      ".mp4": 73,
+      ".mov": 12,
+      ".jpeg": 5,
+      ".jpg": 264,
+      ".png": 74,
+      ".png!d": 1,
+      ".jpg!d": 2,
+      ".webp": 1,
+      ".gif": 4
+    }
+  },
+  "Green Screen & Stock Animations": {
+    "count": 8,
+    "subCategories": {
+      "Chroma-Key Stock VFX": 8
+    },
+    "extensions": {
+      ".mp4": 8
+    }
+  },
+  "Emojis & Reaction Graphics": {
+    "count": 459,
+    "subCategories": {
+      "AI/iPhone Reaction Emoji": 396,
+      "Reaction GIF (Angry)": 6,
+      "Reaction GIF (Happy)": 12,
+      "Reaction GIF (Shocked)": 15,
+      "Reaction GIF (Sus)": 14,
+      "Reaction GIF (What)": 10,
+      "Reaction GIF (Who)": 6
+    },
+    "extensions": {
+      ".png": 391,
+      ".mp4": 1,
+      ".jpg": 2,
+      ".jpeg": 2,
+      ".gif": 63
+    }
+  },
+  "Film Grain, Texture & Light Leaks": {
+    "count": 39,
+    "subCategories": {
+      "Optical Leak / Film Texture": 39
+    },
+    "extensions": {
+      ".mp4": 30,
+      ".mov": 7,
+      ".png": 2
+    }
+  },
+  "Sound Effects (SFX)": {
+    "count": 401,
+    "subCategories": {
+      "Camera Shutter SFX": 1,
+      "Stock Effect Audio": 1,
+      "Anime SFX": 24,
+      "Multi-Hit SFX Pack (Anime SFX)": 4,
+      "Long Ambience / Weather (Anime SFX)": 2,
+      "Anime Vocal / Fight Stems": 46,
+      "Electric": 26,
+      "Multi-Hit SFX Pack (Electric)": 6,
+      "Multi-Hit SFX Pack (Fire)": 2,
+      "Fire": 14,
+      "Others": 46,
+      "Multi-Hit SFX Pack (Others)": 14,
+      "Long Ambience / Weather (Others)": 14,
+      "Wooshes": 44,
+      "Multi-Hit SFX Pack (Wooshes)": 8,
+      "sfx": 29,
+      "30+ UI SFX Pack": 36,
+      "Multi-Hit SFX Pack (sfx)": 9,
+      "Camera Shutters": 3,
+      "Clicks": 5,
+      "Multi-Hit SFX Pack (Clicks)": 1,
+      "Data Collect": 5,
+      "Gear": 7,
+      "Money": 4,
+      "Pop": 5,
+      "Multi-Hit SFX Pack (Pop)": 1,
+      "Risers": 5,
+      "Multi-Hit SFX Pack (Ui Sound Effects)": 1,
+      "Ui Sound Effects": 19,
+      "Whooshes": 18,
+      "Multi-Hit SFX Pack (Whooshes)": 1
+    },
+    "extensions": {
+      ".mp3": 211,
+      ".wav": 147,
+      ".m4a": 14,
+      ".mp4": 26,
+      ".wma": 3
+    }
+  },
+  "Archives & Project Documentation": {
+    "count": 68,
+    "subCategories": {
+      "Compressed Archive Pack": 8,
+      "Reference Doc / Shortcut": 4,
+      "Audio Folder Cover Image": 4,
+      "Font Specimen / License / ZIP": 33,
+      "macOS Metadata / Fork File (Ignore)": 19
+    },
+    "extensions": {
+      ".zip": 26,
+      ".txt": 8,
+      ".exe": 1,
+      ".pdf": 3,
+      ".docx": 1,
+      ".jpg": 4,
+      ".html": 3,
+      ".png": 2,
+      "(none)": 1,
+      ".otf": 18,
+      ".rar": 1
+    }
+  },
+  "Typography & Fonts": {
+    "count": 353,
+    "subCategories": {
+      "OTF Font": 277,
+      "TTF Font": 76
+    },
+    "extensions": {
+      ".otf": 277,
+      ".ttf": 76
+    }
+  },
+  "Presets & Expressions": {
+    "count": 7,
+    "subCategories": {
+      "AE Expressions Manual PDF": 1,
+      "After Effects Text Expression": 2,
+      "After Effects FFX Preset": 2,
+      "Alight Motion XML Project": 2
+    },
+    "extensions": {
+      ".pdf": 1,
+      ".txt": 2,
+      ".ffx": 2,
+      ".xml": 2
+    }
+  },
+  "Motion Graphics Overlays & Shapes": {
+    "count": 331,
+    "subCategories": {
+      "inza overlays": 16,
+      "more overlays": 13,
+      "Overlays": 267,
+      "shckwaves": 7,
+      "special by mak": 28
+    },
+    "extensions": {
+      ".mp4": 210,
+      ".m4v": 4,
+      ".png": 34,
+      ".mov": 79,
+      ".jpg": 3,
+      ".avi": 1
+    }
+  },
+  "Icons & UI Elements": {
+    "count": 5,
+    "subCategories": {
+      "PNG UI Icon": 5
+    },
+    "extensions": {
+      ".png": 5
+    }
+  },
+  "Color Grading (LUTs)": {
+    "count": 22,
+    "subCategories": {
+      "Muted Retro Teal Fade": 1,
+      "Teal-Blue Crisp A-Roll": 1,
+      "Golden Warm Summer": 1,
+      "Desaturated Cyan-Wash": 1,
+      "Crisp Cool-Shadow Retro": 1,
+      "Warm Golden Morning": 1,
+      "Washed Matte Neutral": 1,
+      "Heavy Matte Vintage Fade": 1,
+      "Lifted Matte Editorial": 1,
+      "High-Sat Teal/Amber": 1,
+      "Soft Green-Highlight Film": 1,
+      "Steel-Blue Moody Film": 1,
+      "Urban High-Sat Lift": 1,
+      "Punchy Dark Teal Contrast": 1,
+      "Vibrant Neon Punch": 1,
+      "Warm Skin + Cool BG": 1,
+      "Teal Shadow / Clean Skin": 1,
+      "Punchy Cyan-Shadow Crisp": 1,
+      "Faded Teal-Shadow Mood": 1,
+      "Moody Green-Highlight Film": 1,
+      "Cold Blue Stylized B-Roll": 1,
+      "Desaturated Moody Teal": 1
+    },
+    "extensions": {
+      ".cube": 22
+    }
+  },
+  "Music & Viral Audio Beds": {
+    "count": 99,
+    "subCategories": {
+      "Viral Audio Bed / Song": 99
+    },
+    "extensions": {
+      ".mp3": 97,
+      ".mp4": 2
+    }
+  }
+}

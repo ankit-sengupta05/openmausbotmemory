@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "botId": "a9cda65e-e827-4caf-821d-8ab595e36a00",
+  "cards": [],
+  "sources": [
+    {
+      "name": "existing_crm",
+      "sqlName": "\"existing_crm\"",
+      "kind": "csv",
+      "source": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\a9cda65e-e827-4caf-821d-8ab595e36a00\\crm_leads_tracker.csv",
+      "options": {},
+      "rowCount": 196,
+      "columns": [
+        {
+          "name": "lead_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 148,
+          "min": "LEAD-2026-002",
+          "max": "LEAD-VOLT-092",
+          "sample": [
+            "LEAD-2026-003",
+            "LEAD-2026-005",
+            "LEAD-2026-011"
+          ]
+        },
+        {
+          "name": "creator_name",
+          "type": "VARCHAR",
+          "nullPct": 32.7,
+          "approxUnique": 128,
+          "min": "Adam Graham",
+          "max": "Zakk Colburn",
+          "sample": [
+            "Garage Iron Dad",
+            "Brody",
+            "Zakk Colburn"
+          ]
+        },
+        {
+          "name": "handle",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 214,
+          "min": "@9to5dude",
+          "max": "@zakkcolburn",
+          "sample": [
+            "@garage_iron_dad",
+            "@alex_physio_coach",
+            "@lukesgaragegym"
+          ]
+        },
+        {
+          "name": "platform",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 22,
+          "min": "Email / YouTube / X",
+          "max": "YouTube / X",
+          "sample": [
+            "YouTube / Email",
+            "X / Stan Store / Email",
+            "YouTube / X"
+          ]
+        },
+        {
+          "name": "follower_count",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 153,
+          "min": "3500",
+          "max": "2900000",
+          "sample": [
+            "12400",
+            "12000",
+            "10000"
+          ]
+        },
+        {
+          "name": "secondary_channel",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 156,
+          "min": "Compass / DIGStv",
+          "max": "youtube.com/@BradMcCallum",
+          "sample": [
+            "YouTube 30K (5M views)",
+            "LinkedIn 15K",
+            "Instagram 6.5K"
+          ]
+        },
+        {
+          "name": "niche",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 227,
+          "min": "$10M Creator Solopreneurship & Mentorship",
+          "max": "YouTube Scriptwriting Coaching",
+          "sample": [
+            "Home Gym / Dad Fitness",
+            "Physical Therapy / Mobility",
+            "No-Code & AI Automations"
+          ]
+        },
+        {
+          "name": "service_track",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 22,
+          "min": "Track A.1: Short-Form (Tech / AI)",
+          "max": "Track C: Combo Repurposing",
+          "sample": [
+            "Track C: Combo Repurposing",
+            "Track A.2: Short-Form (Fitness / Mens Ph",
+            "Track A: Short-Form Talking Head"
+          ]
+        },
+        {
+          "name": "monetization_signal",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 234,
+          "min": "#1 Coconut Grove luxury brokerage team, high-ticket commissions, Comment STRATEGY/VIDEO/FIFA DM funnels",
+          "max": "stan.store/scottjohnsonfitness high-ticket coaching intake",
+          "sample": [
+            "Gumroad digital playbooks",
+            "Paid Newsletter & Community",
+            "Rack & bar affiliates, sponsors"
+          ]
+        },
+        {
+          "name": "self_edit_indicator",
+          "type": "VARCHAR",
+          "nullPct": 12.8,
+          "approxUnique": 174,
+          "min": "Active B2B AI talking-head Reels (2.6K-10.8K views); clean niche authority but basic DIY captioning lacking bespoke 2.5D workflow node & Z-space visual depth",
+          "max": "Whiteboard and office talking heads with basic yellow subtitle text and simple zoom cuts; lacks 2.5D neuroscience mental model overlays and tactile sound design",
+          "sample": [
+            "Gym floor talking-head recordings with s",
+            "Continuous unedited OBS screen recording",
+            "Raw IDE screen shares, unedited terminal"
+          ]
+        },
+        {
+          "name": "dm_status",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 4,
+          "min": "Disqualified",
+          "max": "Restricted",
+          "sample": [
+            "Invalid Handle",
+            "Disqualified",
+            "Open"
+          ]
+        },
+        {
+          "name": "stage",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 9,
+          "min": "DISQUALIFIED",
+          "max": "STAGE_8_GRACEFUL_CLOSE",
+          "sample": [
+            "STAGE_13_WINBACK_ACTIVE",
+            "DISQUALIFIED",
+            "STAGE_3_OUTREACH_SENT"
+          ]
+        },
+        {
+          "name": "response_status",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 18,
+          "min": "404 Profile Not Found",
+          "max": "Win-Back Active",
+          "sample": [
+            "Win-Back Active",
+            "Queued for Dispatch",
+            "Outreach Sent"
+          ]
+        },
+        {
+          "name": "assigned_agent",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 6,
+          "min": "Cipher",
+          "max": "Volt",
+          "sample": [
+            "Pipeline",
+            "Pulse",
+            "Closer"
+          ]
+        },
+        {
+          "name": "handoff_target",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 7,
+          "min": "Apex / Diagnostic",
+          "max": "Relay / Apex",
+          "sample": [
+            "Closer (on reply)",
+            "Closer",
+            "Diagnostic / Closer"
+          ]
+        },
+        {
+          "name": "priority_score",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 5,
+          "min": "0",
+          "max": "10",
+          "sample": [
+            "8",
+            "0",
+            "9"
+          ]
+        },
+        {
+          "name": "initial_outreach_date",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 78,
+          "min": "2026-11-10T10:00:00Z",
+          "max": "PENDING",
+          "sample": [
+            "2026-11-10T10:00:00Z",
+            "2026-11-19T14:15:00Z",
+            "PENDING"
+          ]
+        },
+        {
+          "name": "last_touch_date",
+          "type": "TIMESTAMP WITH TIME ZONE",
+          "nullPct": 0,
+          "approxUnique": 73,
+          "min": "2026-11-19 19:45:00+05:30",
+          "max": "2026-11-26 08:35:00+05:30",
+          "sample": [
+            "2026-11-22 16:35:56+05:30",
+            "2026-11-19 19:45:00+05:30",
+            "2026-11-21 17:00:00+05:30"
+          ]
+        },
+        {
+          "name": "followup_day3_due",
+          "type": "TIMESTAMP WITH TIME ZONE",
+          "nullPct": 0.5,
+          "approxUnique": 75,
+          "min": "2026-11-13 15:30:00+05:30",
+          "max": "2026-11-29 23:30:00+05:30",
+          "sample": [
+            "2026-11-25 16:35:56+05:30",
+            "2026-11-24 12:30:00+05:30",
+            "2026-11-25 16:37:19+05:30"
+          ]
+        },
+        {
+          "name": "followup_day7_due",
+          "type": "TIMESTAMP WITH TIME ZONE",
+          "nullPct": 0.5,
+          "approxUnique": 76,
+          "min": "2026-11-17 15:30:00+05:30",
+          "max": "2026-12-03 23:30:00+05:30",
+          "sample": [
+            "2026-11-28 16:00:00+05:30",
+            "2026-11-28 21:15:00+05:30",
+            "2026-11-29 16:38:28+05:30"
+          ]
+        },
+        {
+          "name": "next_touch_due",
+          "type": "TIMESTAMP WITH TIME ZONE",
+          "nullPct": 0.5,
+          "approxUnique": 89,
+          "min": "2026-11-21 14:30:00+05:30",
+          "max": "2026-12-21 15:50:00+05:30",
+          "sample": [
+            "2026-11-21 15:30:00+05:30",
+            "2026-11-21 14:30:00+05:30",
+            "2026-11-21 16:00:00+05:30"
+          ]
+        },
+        {
+          "name": "outreach_hook",
+          "type": "VARCHAR",
+          "nullPct": 22.4,
+          "approxUnique": 130,
+          "min": "Awesome insights on coastal CT market stability and agent video habits; pitched upgrading basic white subtitles to 2.5D podcast quote cards and tactile sound design",
+          "max": "Your teardown of multifamily debt yield calculations and DSCR hurdles was invaluable. Are you looking for an editor to repurpose your long-form commercial masterclasses into punchy Reels with custom financial diagrams? I build clean kinetic balance sheets and NOI visualizers (https://editorcyclops.vercel.app/). Open to a quick low-pressure call to see if I can help?",
+          "sample": [
+            "Compliment: Your comprehensive compariso",
+            "Travel nutrition adherence hook; offered",
+            "Saw Day in the Life breakdown and hours "
+          ]
+        },
+        {
+          "name": "portfolio_sent",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 5,
+          "min": "FALSE",
+          "max": "Yes",
+          "sample": [
+            "N/A",
+            "TRUE",
+            "FALSE"
+          ]
+        },
+        {
+          "name": "rate_quoted",
+          "type": "DOUBLE",
+          "nullPct": 0,
+          "approxUnique": 25,
+          "min": "0.0",
+          "max": "650.0",
+          "sample": [
+            "450.0",
+            "95.0",
+            "150.0"
+          ]
+        },
+        {
+          "name": "ltv_collected",
+          "type": "DOUBLE",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "0.0",
+          "max": "175.0",
+          "sample": [
+            "175.0",
+            "0.0"
+          ]
+        },
+        {
+          "name": "retention_baseline_apv",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 10,
+          "min": "37% APV",
+          "max": "PENDING",
+          "sample": [
+            "42% APV",
+            "37% APV",
+            "43% APV"
+          ]
+        },
+        {
+          "name": "email_address",
+          "type": "VARCHAR",
+          "nullPct": 43.9,
+          "approxUnique": 114,
+          "min": "alex@morningbrew.com",
+          "max": "zakk@zakkcolburn.com",
+          "sample": [
+            "garagegymguy@gmail.com",
+            "elevatewithcharlotte@gmail.com",
+            "john@johnjeffreyparker.com"
+          ]
+        },
+        {
+          "name": "outreach_channel",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "Email",
+          "max": "IG_DM",
+          "sample": [
+            "IG_DM",
+            "Email"
+          ]
+        },
+        {
+          "name": "email_subject",
+          "type": "VARCHAR",
+          "nullPct": 42.9,
+          "approxUnique": 117,
+          "min": "$1,200/mo Dividend Cash Flow & 3D Cascading Payout Waterfalls",
+          "max": "Zero-Down Mid-Term Rental Case Study & 2.5D Animated Calculators",
+          "sample": [
+            "Quick question regarding your Fitness & ",
+            "Quick question regarding your Fitness Co",
+            "Quick question regarding your Notion Sys"
+          ]
+        },
+        {
+          "name": "email_body",
+          "type": "VARCHAR",
+          "nullPct": 2,
+          "approxUnique": 233,
+          "min": "1-page YouTube Studio retention diagnostic synthesized. Pacing cliff at 4s-9s diagnosed. Track C Combo Repurposing (/mo: 1 YT edit + 3 Shorts) pitch delivered to Dan.",
+          "max": "Ultra-luxury South Florida waterfront broker. High budget. Pitching Track A ($150/reel, $2,200/mo retainer) with clean rotoscoped floorplan callouts. [Dispatched actively by Echo-IG at 2026-11-21 14:00 IST; Meta safety jitter 45-90s applied; Day 3 follow-up set for 2026-11-24T08:30:00Z; Closer on standby for STAGE_7_REPLIED]",
+          "sample": [
+            "Hey! Really enjoyed your dumbbell drop t",
+            "Consultative pricing sent ( single / /mo",
+            "Hey Christopher! Really appreciated your"
+          ]
+        },
+        {
+          "name": "notes",
+          "type": "VARCHAR",
+          "nullPct": 32.1,
+          "approxUnique": 133,
+          "min": "1-page YouTube Studio retention diagnostic synthesized. Pacing cliff at 4s-9s diagnosed. Track C Combo Repurposing (/mo: 1 YT edit + 3 Shorts) pitch delivered to Dan.",
+          "max": "Verified live DOM Nov 23: 18.4K followers, open Message button verified. High-ticket waterfront luxury broker. Staged for Echo-IG dispatch.",
+          "sample": [
+            "Queued in Echo-IG Batch 1 for 2026-11-21",
+            "Initial DM sent by Echo-IG. Day 3 follow",
+            "Batch 1 staged for Echo-IG dispatch at 2"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-04T06:23:20.750Z"
+    }
+  ],
+  "updatedAt": "2026-12-04T06:23:20.750Z",
+  "seq": 0
+}

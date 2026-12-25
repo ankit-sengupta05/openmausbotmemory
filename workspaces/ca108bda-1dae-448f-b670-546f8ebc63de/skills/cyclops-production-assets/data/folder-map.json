@@ -1,0 +1,1015 @@
+{
+  ".": {
+    "count": 6,
+    "categories": [
+      "Archives & Project Documentation",
+      "Green Screen & Stock Animations"
+    ],
+    "exts": [
+      ".mp4",
+      ".zip"
+    ]
+  },
+  "Assets": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Presets & Expressions"
+    ],
+    "exts": [
+      ".docx",
+      ".pdf"
+    ]
+  },
+  "Assets/3D Objects": {
+    "count": 4,
+    "categories": [
+      "3D Objects & Models"
+    ],
+    "exts": [
+      ".glb"
+    ]
+  },
+  "Assets/Background": {
+    "count": 51,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".mov",
+      ".mp4"
+    ]
+  },
+  "Assets/Background/BG from nox": {
+    "count": 9,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Background/TOPOGRAPHY_": {
+    "count": 10,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Effects": {
+    "count": 1,
+    "categories": [
+      "Green Screen & Stock Animations"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Emojis/100+ AI Generated Emojes": {
+    "count": 109,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Assets/Emojis/Emoji Faces - Lumo Team": {
+    "count": 50,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Assets/Emojis/Hand Signs - Lumo Team": {
+    "count": 37,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Assets/Emojis/Object emojis - Lumo Team": {
+    "count": 100,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".jpeg",
+      ".jpg",
+      ".mp4",
+      ".png"
+    ]
+  },
+  "Assets/Emojis/Other Emojis - Lumo Team": {
+    "count": 50,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".jpeg",
+      ".jpg",
+      ".png"
+    ]
+  },
+  "Assets/Emojis/People Emojis - Lumo Team": {
+    "count": 50,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Assets/Film Light Leak": {
+    "count": 7,
+    "categories": [
+      "Film Grain, Texture & Light Leaks",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mov",
+      ".mp3",
+      ".mp4",
+      ".png"
+    ]
+  },
+  "Assets/Fonts": {
+    "count": 12,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".exe",
+      ".otf",
+      ".pdf",
+      ".ttf",
+      ".txt",
+      ".zip"
+    ]
+  },
+  "Assets/Gifs/Angry": {
+    "count": 6,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Gifs/Happy": {
+    "count": 12,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Gifs/Shocked": {
+    "count": 15,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Gifs/Sus": {
+    "count": 14,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Gifs/What": {
+    "count": 10,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Gifs/Who": {
+    "count": 6,
+    "categories": [
+      "Emojis & Reaction Graphics"
+    ],
+    "exts": [
+      ".gif"
+    ]
+  },
+  "Assets/Hand Animation": {
+    "count": 1,
+    "categories": [
+      "Green Screen & Stock Animations"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Money effects": {
+    "count": 3,
+    "categories": [
+      "Green Screen & Stock Animations",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/Overlays": {
+    "count": 156,
+    "categories": [
+      "Film Grain, Texture & Light Leaks",
+      "Green Screen & Stock Animations",
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".avi",
+      ".jpg",
+      ".m4v",
+      ".mov",
+      ".mp4",
+      ".png"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Anime SFX": {
+    "count": 15,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Anime SFX/Vocals": {
+    "count": 23,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".m4a",
+      ".mp3",
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Electric": {
+    "count": 16,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Fire": {
+    "count": 8,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Others": {
+    "count": 39,
+    "categories": [
+      "Archives & Project Documentation",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".jpg",
+      ".m4a",
+      ".mp3",
+      ".mp4",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/Sounds/Wooshes": {
+    "count": 26,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/Textures": {
+    "count": 100,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".gif",
+      ".jpg",
+      ".png"
+    ]
+  },
+  "Assets/Nox Pack/backgrounds": {
+    "count": 9,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/bokeh": {
+    "count": 6,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/inza overlays": {
+    "count": 16,
+    "categories": [
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".m4v",
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/leaks": {
+    "count": 5,
+    "categories": [
+      "Film Grain, Texture & Light Leaks"
+    ],
+    "exts": [
+      ".mov"
+    ]
+  },
+  "Assets/Nox Pack/more Textures": {
+    "count": 251,
+    "categories": [
+      "Animated Backgrounds & Textures"
+    ],
+    "exts": [
+      ".jpeg",
+      ".jpg",
+      ".jpg!d",
+      ".png",
+      ".png!d",
+      ".webp"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Anime SFX": {
+    "count": 15,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Anime SFX/Vocals": {
+    "count": 23,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".m4a",
+      ".mp3",
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Electric": {
+    "count": 16,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Fire": {
+    "count": 8,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Others": {
+    "count": 39,
+    "categories": [
+      "Archives & Project Documentation",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".jpg",
+      ".m4a",
+      ".mp3",
+      ".mp4",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/more Textures/Sounds/Wooshes": {
+    "count": 26,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "Assets/Nox Pack/more overlays": {
+    "count": 13,
+    "categories": [
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/sfx": {
+    "count": 28,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3"
+    ]
+  },
+  "Assets/Nox Pack/shckwaves": {
+    "count": 7,
+    "categories": [
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".mp4"
+    ]
+  },
+  "Assets/Nox Pack/special by mak": {
+    "count": 28,
+    "categories": [
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Assets/Overlays": {
+    "count": 141,
+    "categories": [
+      "Film Grain, Texture & Light Leaks",
+      "Motion Graphics Overlays & Shapes"
+    ],
+    "exts": [
+      ".m4v",
+      ".mov",
+      ".mp4",
+      ".png"
+    ]
+  },
+  "Fonts": {
+    "count": 21,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf",
+      ".txt",
+      ".zip"
+    ]
+  },
+  "Fonts/Avigea": {
+    "count": 1,
+    "categories": [
+      "Archives & Project Documentation"
+    ],
+    "exts": [
+      ".html"
+    ]
+  },
+  "Fonts/Avigea/fonts": {
+    "count": 1,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/Berkshire-Swash": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".png",
+      ".ttf"
+    ]
+  },
+  "Fonts/Edwardian Script ITC": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf",
+      ".txt"
+    ]
+  },
+  "Fonts/Embassy-BT": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".png",
+      ".ttf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham": {
+    "count": 16,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Condensed": {
+    "count": 18,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Extra Narrow": {
+    "count": 16,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Narrow": {
+    "count": 16,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Office": {
+    "count": 4,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Office Narrow": {
+    "count": 4,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Rounded": {
+    "count": 8,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham Rounded ScreenSmart": {
+    "count": 8,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham ScreenSmart": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham ScreenSmart Condensed": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham ScreenSmart Extra Narrow": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Gotham-Font-Family/Gotham ScreenSmart Narrow": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Helvetica Black Original": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".txt"
+    ]
+  },
+  "Fonts/Nexa-Font-Family": {
+    "count": 18,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/Nexa-Font-Family/__MACOSX": {
+    "count": 18,
+    "categories": [
+      "Archives & Project Documentation"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/africa-font-family": {
+    "count": 5,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".txt"
+    ]
+  },
+  "Fonts/alex-brush-cufonfonts": {
+    "count": 2,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/coolvetica": {
+    "count": 7,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".html",
+      ".otf",
+      ".pdf"
+    ]
+  },
+  "Fonts/erstoria-font": {
+    "count": 2,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".txt"
+    ]
+  },
+  "Fonts/europanuova": {
+    "count": 6,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/fonnts.com-508457": {
+    "count": 1,
+    "categories": [
+      "Archives & Project Documentation"
+    ],
+    "exts": [
+      ".html"
+    ]
+  },
+  "Fonts/fonnts.com-508457/fonts": {
+    "count": 42,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/franklin-gothic": {
+    "count": 5,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/general-sans": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/guld-script-personal-use-only-cdnfonts": {
+    "count": 1,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/helvetica-255": {
+    "count": 7,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".ttf"
+    ]
+  },
+  "Fonts/helvetica-neue-5": {
+    "count": 16,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".ttf"
+    ]
+  },
+  "Fonts/montserrat": {
+    "count": 37,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf",
+      ".ttf",
+      ".txt"
+    ]
+  },
+  "Fonts/morganite": {
+    "count": 20,
+    "categories": [
+      "Archives & Project Documentation",
+      "Typography & Fonts"
+    ],
+    "exts": [
+      "(none)",
+      ".pdf",
+      ".ttf"
+    ]
+  },
+  "Fonts/sf-pro-display": {
+    "count": 9,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/sf-ui-display-cufonfonts": {
+    "count": 8,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".otf"
+    ]
+  },
+  "Fonts/sf-ui-text-2-cufonfonts": {
+    "count": 12,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Fonts/vivaldi": {
+    "count": 2,
+    "categories": [
+      "Typography & Fonts"
+    ],
+    "exts": [
+      ".ttf"
+    ]
+  },
+  "Icons": {
+    "count": 5,
+    "categories": [
+      "Icons & UI Elements"
+    ],
+    "exts": [
+      ".png"
+    ]
+  },
+  "Mega Cinematic LUT Pack": {
+    "count": 22,
+    "categories": [
+      "Color Grading (LUTs)"
+    ],
+    "exts": [
+      ".cube"
+    ]
+  },
+  "Most Viral 100 Songs (Made by Koussay - Ultimate Editors)": {
+    "count": 99,
+    "categories": [
+      "Music & Viral Audio Beds"
+    ],
+    "exts": [
+      ".mp3",
+      ".mp4"
+    ]
+  },
+  "Presets/text preset/text animation v1 password @pelleaval": {
+    "count": 4,
+    "categories": [
+      "Presets & Expressions"
+    ],
+    "exts": [
+      ".ffx",
+      ".txt"
+    ]
+  },
+  "sfx": {
+    "count": 11,
+    "categories": [
+      "Presets & Expressions",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".m4a",
+      ".xml"
+    ]
+  },
+  "sfx/30+ UI SFX Pack": {
+    "count": 36,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Camera Shutters": {
+    "count": 3,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Clicks": {
+    "count": 6,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Data Collect_": {
+    "count": 5,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Gear": {
+    "count": 7,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Money_": {
+    "count": 4,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Pop": {
+    "count": 6,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Risers": {
+    "count": 5,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Ui Sound Effects_": {
+    "count": 21,
+    "categories": [
+      "Presets & Expressions",
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".wav",
+      ".wma",
+      ".xml"
+    ]
+  },
+  "sfx/Sound Effects By Motionix_/Whooshes_": {
+    "count": 19,
+    "categories": [
+      "Sound Effects (SFX)"
+    ],
+    "exts": [
+      ".mp3",
+      ".wav"
+    ]
+  },
+  "sfx/sfx": {
+    "count": 1,
+    "categories": [
+      "Archives & Project Documentation"
+    ],
+    "exts": [
+      ".rar"
+    ]
+  }
+}

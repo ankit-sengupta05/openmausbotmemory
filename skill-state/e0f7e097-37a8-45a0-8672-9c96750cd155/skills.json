@@ -1,0 +1,12 @@
+{
+  "creator-style-decompiler": {
+    "description": "Decompiles creator reels and longform video archives into standardized Style Bible PDFs and reusable .skill packages. Use when given a zip file or folder of videos to reverse-engineer editing styles, palettes, easing curves, safe zones, and 17 design principles.",
+    "enabled": true,
+    "source": "learn:conversation",
+    "sha256": "e2bbea7ea96161353ecd7e470bf86e489beeda77fd1545eaf8cd2a9e3f6488e1",
+    "importedAt": "2026-11-19T16:01:48.015Z",
+    "warnings": [],
+    "skippedFiles": [],
+    "appliedStageId": "e12dd860-a1c2-4677-a9ea-9e6be6ca007a"
+  }
+}

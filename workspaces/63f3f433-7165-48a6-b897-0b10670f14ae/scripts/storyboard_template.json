@@ -1,0 +1,64 @@
+{
+  "aspect": "9:16",
+  "cols": 6,
+  "rows": 2,
+  "project": "Cyclops Pre-Execution Storyboard Approval Template",
+  "beats": [
+    {
+      "time": "0:00",
+      "title": "FRAME-1 STINGER",
+      "visual": "1.0x->1.12x scale punch. Rotoscoped speaker foreground + Obsidian Z-space card behind.",
+      "caption": "Most founders miss this",
+      "sfx": "45Hz sub hit + click (-16dB)"
+    },
+    {
+      "time": "0:03",
+      "title": "HOOK METRIC POP",
+      "visual": "2.5D Liquid Glass KPI badge slides up from Y+120px behind shoulder.",
+      "caption": "70% drop at 3 seconds",
+      "sfx": "Pop swoosh (-4f lead)"
+    },
+    {
+      "time": "0:06",
+      "title": "UI CALLOUT TILT",
+      "visual": "Perspective 3D UI panel (rotateY -8deg) with Amber #FF9500 highlight.",
+      "caption": "Look at the retention curve",
+      "sfx": "Glass tap (0ms)"
+    },
+    {
+      "time": "0:10",
+      "title": "CUTOUT PROOF",
+      "visual": "Paper/cutout mixed-media texture card with dual-layer diffuse shadow.",
+      "caption": "Here is the exact fix",
+      "sfx": "Paper glide (-18dB)"
+    },
+    {
+      "time": "0:15",
+      "title": "DATA COUNTER",
+      "visual": "Manim/AE animated chart climbing to +42% completion lift.",
+      "caption": "Phrase-synced pacing",
+      "sfx": "Cash chime (-6dB)"
+    },
+    {
+      "time": "0:20",
+      "title": "MICRO-RESET",
+      "visual": "Focal angle cut 1.0x + brief 150ms silence breath gap for emphasis.",
+      "caption": "Strip every dead pause",
+      "sfx": "Silence pocket"
+    },
+    {
+      "time": "0:25",
+      "title": "Z-SPACE TIMELINE",
+      "visual": "Horizontal scrubbed timeline overlay behind foreground speaker.",
+      "caption": "Zero frame-0 dead air",
+      "sfx": "Mechanical tick"
+    },
+    {
+      "time": "0:30",
+      "title": "INFINITY LOOP",
+      "visual": "Speaker returns to neutral 1.0x frame; closing line bridges directly to 0:00.",
+      "caption": "And that is why...",
+      "sfx": "Sub tail decay"
+    }
+  ]
+}

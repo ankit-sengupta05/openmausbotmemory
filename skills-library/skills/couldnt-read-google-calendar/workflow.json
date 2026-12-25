@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "summary": "Couldn't read Google Calendar",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Run MCP Tool gmail_search_emails",
+      "where": "bot",
+      "kind": "shell",
+      "run": "MCP Tool gmail_search_emails"
+    },
+    {
+      "id": "s2",
+      "label": "Run MCP Tool googlecalendar_list_events",
+      "where": "bot",
+      "kind": "shell",
+      "run": "MCP Tool googlecalendar_list_events"
+    },
+    {
+      "id": "s3",
+      "label": "Run MCP Tool coordinate_bots",
+      "where": "bot",
+      "kind": "shell",
+      "run": "MCP Tool coordinate_bots"
+    },
+    {
+      "id": "s4",
+      "label": "Run MCP Tool coordinate_bots",
+      "where": "bot",
+      "kind": "shell",
+      "run": "MCP Tool coordinate_bots"
+    }
+  ]
+}

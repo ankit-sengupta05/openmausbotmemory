@@ -1,0 +1,32 @@
+{
+  "POP_HERO": {
+    "durationFrames": 19,
+    "spring": {
+      "damping": 18,
+      "stiffness: ": 120,
+      "mass": 0.8
+    },
+    "bezier": [
+      0.16,
+      1.0,
+      0.3,
+      1.0
+    ],
+    "overshoot": 0.04
+  },
+  "CARD_SLIDE_UP": {
+    "durationFrames": 24,
+    "bezier": [
+      0.25,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "distancePx": 120
+  },
+  "CAMERA_DRIFT": {
+    "durationFrames": 45,
+    "scaleStart": 1.0,
+    "scaleEnd": 1.03
+  }
+}

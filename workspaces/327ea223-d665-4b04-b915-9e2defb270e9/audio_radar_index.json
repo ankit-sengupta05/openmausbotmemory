@@ -1,0 +1,683 @@
+{
+  "radar_version": "2026-11-27T16:00:00+05:30",
+  "source_briefing": "Nov 27, 2026 (08:00 AM IST; Delta 08:01-08:03 IST) Daily Trends & Viral Audio Radar + 05:54 IST Baseline",
+  "extends_baseline": "2026-11-27T08:00:00+05:30",
+  "maintainer": "Sonic (Sound Design & Audio Specialist)",
+  "compliance": {
+    "zero_meme_sfx": true,
+    "external_benchmark_creators_referenced": false,
+    "business_account_licensing_safe_default": "original_audio_dominance",
+    "original_audio_rank_1_b2b_real_estate": true,
+    "zero_frame_by_frame_ingestion": true,
+    "dual_aspect_contact_sheet_spotting_required": true,
+    "pre_execution_storyboard_gate_enforced": true
+  },
+  "default_mixing_matrix": {
+    "default_preset": "Original Audio Dominance (#1 for B2B / Real Estate / AI-Tech Reels)",
+    "dialogue_lufs": -14.0,
+    "dialogue_qa_gate_lufs": [
+      -16.0,
+      -14.0
+    ],
+    "true_peak_dbfs": -1.0,
+    "hpf_hz": 80,
+    "air_shelf_10khz_db": 2.0,
+    "zero_frame_000_dead_air": true,
+    "zero_frame_000_breath": true,
+    "music_bed_under_speech_db": [
+      -22.0,
+      -19.0
+    ],
+    "ghost_bed_ambient_db": -21.0,
+    "ghost_bed_native_oa_percent": "1-3%",
+    "tactile_foley_db": [
+      -18.0,
+      -16.0
+    ],
+    "strategic_silence_punctuation_ms": [
+      180,
+      400
+    ]
+  },
+  "libraries": {
+    "b2b_real_estate_default_rank_1": {
+      "platform": "Instagram Reels / YouTube Shorts / LinkedIn Video",
+      "calibration_window": "2026-11-27T08:00:00+05:30",
+      "account_scope": "Locked #1 Default for B2B, Real Estate, Luxury RE & AI-Tech Business Accounts",
+      "default_bed_level_db": -21.0,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "Original Audio Dominance (Voice-Led Native OA)",
+          "artist_or_source": "Cyclops #1 Default (B2B / Real Estate)",
+          "category": "locked_rank_1_original_audio",
+          "routing": "-14.0 LUFS VO + zero frame-0.00 dead air + -19dB to -22dB ghost bed (1-3% native OA) + -16dB to -18dB tactile Foley + strategic silence gaps",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Locked #1 mastering standard for B2B, Real Estate, Luxury RE, and SaaS/AI-Tech talking-head edits"
+        }
+      ]
+    },
+    "nov27_0800ist_crossover_shorts_beds": {
+      "platform": "Instagram Reels / YouTube Shorts (Cross-Platform Viral & Crossover Beds)",
+      "calibration_window": "2026-11-27T08:00:00+05:30",
+      "account_scope": "Nov 27 08:00 AM IST Crossover / Shorts Audio Bed Index (Pair under Original Audio Dominance at -19dB to -22dB or 1-3% native OA on Business Accounts)",
+      "default_bed_level_db": -20.5,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "Flower In A Hurricane",
+          "artist_or_source": "Nov 27 08:00 IST Crossover / Shorts Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "aesthetic_motion_bed (-20.5dB under -14.0 LUFS VO / 1-3% native OA on B2B)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -20.5,
+          "use_case": "Aesthetic 2.5D Liquid Glass motion, architectural B-roll, high-retention visual hooks"
+        },
+        {
+          "rank": 2,
+          "title": "Memory Reboot",
+          "artist_or_source": "VOJ / Narvent",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "cinematic_synth_talking_head (-21.0dB under speech; -19.5dB intro swell before strategic silence)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "High-authority AI-Tech, SaaS systems, late-night cinematic B-roll & 2.5D UI callouts"
+        },
+        {
+          "rank": 3,
+          "title": "QKThr",
+          "artist_or_source": "Aphex Twin",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "1-3% native ghost bed / -21.0dB ambient bed under -14.0 LUFS dialogue",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "B2B, AI-Tech, luxury real estate atmospheric tension without distraction"
+        },
+        {
+          "rank": 4,
+          "title": "November",
+          "artist_or_source": "Approved Minimal Mood Bed",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "clean_talking_head_bed (-21.0dB under speech / 1-3% native OA)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Commercial-safe narrative talking head, founder storytelling, analytical breakdowns"
+        },
+        {
+          "rank": 5,
+          "title": "Christmas Market",
+          "artist_or_source": "Eoneun",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "seasonal_warm_bed (-21.5dB under speech / 1-3% native OA)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.5,
+          "use_case": "Warm Q4 seasonal talking head, lifestyle real estate & narrative commentary"
+        },
+        {
+          "rank": 6,
+          "title": "Don't Tell Your Dreams (STOSLIV)",
+          "artist_or_source": "STOSLIV",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "crossover_atmospheric_bed (-20.5dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -20.5,
+          "use_case": "Moody Cutout Craft editorial storytelling & 0.5s Frame-1 stinger contrast cuts"
+        },
+        {
+          "rank": 7,
+          "title": "The Fate of Ophelia",
+          "artist_or_source": "Nov 27 08:00 IST Crossover / Shorts Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "cinematic_storytelling_bed (-20.5dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -20.5,
+          "use_case": "Narrative-first editorial tension, high share-to-like utility breakdowns"
+        },
+        {
+          "rank": 8,
+          "title": "Opalite",
+          "artist_or_source": "Nov 27 08:00 IST Crossover / Shorts Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "bright_minimal_motion_bed (-20.5dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -20.5,
+          "use_case": "Upbeat Trial Reels hook variants & clean UI parallax callout pacing"
+        },
+        {
+          "rank": 9,
+          "title": "back to friends",
+          "artist_or_source": "sombr / Crossover Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "indie_emotional_talking_head_bed (-21.0dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Founder vulnerability, reflective coaching & organic creator storytelling"
+        },
+        {
+          "rank": 10,
+          "title": "NO BATID\u00c3O - Slowed",
+          "artist_or_source": "Phonk / Shorts Crossover Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "dark_cinematic_ui_bed (-20.0dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -20.0,
+          "use_case": "High-contrast 2.5D UI proof callouts & slowed B-roll pattern interrupts"
+        },
+        {
+          "rank": 11,
+          "title": "MONTAGEM PEGADORA (Slowed)",
+          "artist_or_source": "Phonk / Shorts Crossover Radar",
+          "category": "nov27_0800ist_crossover_shorts_bed",
+          "routing": "high_velocity_retention_bed (-19.5dB under speech)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -19.5,
+          "use_case": "High-velocity Shorts retention cuts, bold proof hooks & rapid Z-space transitions"
+        }
+      ]
+    },
+    "nov27_approved_ghost_and_mood_beds": {
+      "platform": "Instagram Reels / YouTube Shorts (Cross-Platform Talking Head & B2B)",
+      "calibration_window": "2026-11-27T08:00:00+05:30",
+      "account_scope": "Nov 27 Approved Ghost & Mood Beds (Pair under Original Audio Dominance or ducked -19dB to -22dB)",
+      "default_bed_level_db": -21.0,
+      "tracks": [
+        {
+          "title": "Original Audio Dominance (Voice-Led Native OA)",
+          "artist_or_source": "Cyclops #1 Default (B2B / Luxury RE / AI-Tech)",
+          "category": "default_oa_profile",
+          "routing": "-14.0 LUFS dialogue + -19dB to -22dB ghost/music bed + -16dB to -18dB tactile Foley + strategic silence",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Locked #1 default for B2B & Real Estate Business Accounts avoiding licensing blocks"
+        },
+        {
+          "title": "QKThr",
+          "artist_or_source": "Aphex Twin",
+          "category": "nov27_approved_ghost_bed",
+          "routing": "1-3% native ghost bed / -21.0dB ambient bed under -14.0 LUFS dialogue",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "B2B, AI-Tech, luxury real estate atmospheric tension without distraction"
+        },
+        {
+          "title": "November",
+          "artist_or_source": "Approved Minimal Mood Bed",
+          "category": "nov27_approved_ghost_bed",
+          "routing": "clean_talking_head_bed (-21.0dB under speech / 1-3% native OA)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Commercial-safe narrative talking head, founder storytelling, analytical breakdowns"
+        },
+        {
+          "title": "Memory Reboot",
+          "artist_or_source": "VOJ / Narvent",
+          "category": "nov27_approved_ghost_bed",
+          "routing": "cinematic_synth_talking_head (-21.0dB under speech; -19.5dB intro swell before strategic silence)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "High-authority AI-Tech, SaaS systems, late-night cinematic B-roll & 2.5D UI callouts"
+        },
+        {
+          "title": "Tactile Lo-Fi Focus",
+          "artist_or_source": "Cyclops Safe Library",
+          "category": "ghost_ambient_bed",
+          "routing": "1-3% native ghost bed / -21.0dB ambient bed",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0,
+          "use_case": "Royalty-safe ultra-clean ambient floor for long-form Shorts/Reels deep dives"
+        }
+      ]
+    },
+    "ig_reels_evening_movers_nov26_2050ist": {
+      "platform": "Instagram Reels",
+      "calibration_window": "2026-11-26T20:50:00+05:30",
+      "account_scope": "Active Nov 26 Late-Nov Climbers & Trending Dialogue Prompts (Preserved Baseline)",
+      "default_bed_level_db": -20.5,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "BEAUTY AND A BEAT X COLA (ALTA%GO MIX)",
+          "artist_or_source": "ALTA%GO MIX",
+          "category": "late_nov_climber",
+          "routing": "beat_synced_ui_callout_or_oa_bed",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 2,
+          "title": "Nicole Kidman (ADA%LA)",
+          "artist_or_source": "ADA%LA",
+          "category": "late_nov_climber",
+          "routing": "cinematic_minimal_motion_bed",
+          "bed_db": -20.5
+        },
+        {
+          "rank": 3,
+          "title": "My Own Universe",
+          "artist_or_source": "IG Reels Climber",
+          "category": "late_nov_climber",
+          "routing": "founder_talking_head_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 4,
+          "title": "Luminary",
+          "artist_or_source": "IG Reels Climber",
+          "category": "late_nov_climber",
+          "routing": "ambient_ai_tech_bed",
+          "bed_db": -21.5
+        },
+        {
+          "rank": 5,
+          "title": "Patient Zero",
+          "artist_or_source": "IG Reels Climber",
+          "category": "late_nov_climber",
+          "routing": "dark_cinematic_hook_bed",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 6,
+          "title": "We could stay here, or we could go up",
+          "artist_or_source": "IG Reels Trending Dialogue Prompt",
+          "category": "trending_dialogue_prompt",
+          "routing": "pattern_interrupt_dialogue_hook",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 7,
+          "title": "Christmas in November",
+          "artist_or_source": "IG Reels Trending Dialogue Prompt",
+          "category": "trending_dialogue_prompt",
+          "routing": "seasonal_dialogue_hook_or_oa",
+          "bed_db": -20.5
+        }
+      ]
+    },
+    "yt_shorts_evening_movers_nov26_2050ist": {
+      "platform": "YouTube Shorts",
+      "calibration_window": "2026-11-26T20:50:00+05:30",
+      "account_scope": "Active Nov 26 Chart Movers (Preserved Global & India Baseline)",
+      "default_bed_level_db": -20.5,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "Hey Bhagwan",
+          "artist_or_source": "YT Shorts India Mover",
+          "region": "India",
+          "routing": "regional_talking_head_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 2,
+          "title": "Barsaat",
+          "artist_or_source": "YT Shorts India Mover",
+          "region": "India",
+          "routing": "melodic_storytelling_bed",
+          "bed_db": -21.5
+        },
+        {
+          "rank": 3,
+          "title": "BAILA LENTO (Slowed)",
+          "artist_or_source": "YT Shorts Chart Mover",
+          "region": "Global / India",
+          "routing": "slowed_broll_and_ui_callout",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 4,
+          "title": "Alfaaz",
+          "artist_or_source": "YT Shorts India Mover",
+          "region": "India",
+          "routing": "poetic_talking_head_bed",
+          "bed_db": -21.5
+        },
+        {
+          "rank": 5,
+          "title": "The Scooby Snacks",
+          "artist_or_source": "YT Shorts Chart Mover",
+          "region": "Global",
+          "routing": "kinetic_retention_cut",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 6,
+          "title": "Passing Through (Can't the Future Just Wait)",
+          "artist_or_source": "YT Shorts Chart Mover",
+          "region": "Global",
+          "routing": "ambient_narrative_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 7,
+          "title": "You're Under Arrest (ILLIT)",
+          "artist_or_source": "ILLIT",
+          "region": "Global",
+          "routing": "high_velocity_pop_hook",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 8,
+          "title": "Stop The Wedding! (Ashe)",
+          "artist_or_source": "Ashe",
+          "region": "Global",
+          "routing": "storytelling_bed",
+          "bed_db": -20.5
+        },
+        {
+          "rank": 9,
+          "title": "Snowman (Sia)",
+          "artist_or_source": "Sia",
+          "region": "Global",
+          "routing": "seasonal_warm_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 10,
+          "title": "Love Me",
+          "artist_or_source": "YT Shorts Chart Mover",
+          "region": "Global",
+          "routing": "clean_talking_head_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 11,
+          "title": "Will He Perform When He Has Money Right In Front Of Him",
+          "artist_or_source": "Remble",
+          "region": "Global",
+          "routing": "high_contrast_pattern_interrupt",
+          "bed_db": -19.5
+        }
+      ]
+    },
+    "business_account_safe_audio": {
+      "platform": "Instagram Reels / Cross-Platform Business",
+      "account_scope": "Commercial / Business Accounts (Original Audio Dominance #1 Default, Licensing Safe & Ghost Beds)",
+      "default_bed_level_db": -21.0,
+      "tracks": [
+        {
+          "title": "Original Audio Dominance (Voice-Led Native OA)",
+          "artist_or_source": "Cyclops #1 Default (B2B / Real Estate / AI-Tech)",
+          "heat_score": null,
+          "type": "original_audio_dominance",
+          "routing": "-14.0 LUFS dialogue + -19dB to -22dB ghost/music bed + -16dB to -18dB tactile Foley",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0
+        },
+        {
+          "title": "QKThr",
+          "artist_or_source": "Aphex Twin",
+          "heat_score": null,
+          "type": "ghost_ambient_bed",
+          "routing": "1-3% native ghost bed / -21dB ambient bed",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0
+        },
+        {
+          "title": "November",
+          "artist_or_source": "Past Day",
+          "heat_score": 48,
+          "type": "commercial_safe_track",
+          "routing": "clean_talking_head_bed",
+          "bed_db": -21.0
+        },
+        {
+          "title": "Memory Reboot",
+          "artist_or_source": "VOJ / Narvent",
+          "heat_score": null,
+          "type": "ghost_ambient_bed",
+          "routing": "cinematic_synth_talking_head (-21dB ambient / 1-3% native OA)",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0
+        },
+        {
+          "title": "Christmas Market",
+          "artist_or_source": "Eoneun",
+          "heat_score": 39,
+          "type": "commercial_safe_track",
+          "routing": "seasonal_warm_bed",
+          "bed_db": -21.5
+        },
+        {
+          "title": "The Blue Danube Waltz",
+          "artist_or_source": "Public Domain / Classical",
+          "heat_score": 38,
+          "type": "commercial_safe_track",
+          "routing": "contrast_irony_or_luxury_bed",
+          "bed_db": -22.0
+        },
+        {
+          "title": "I Saw You On 8th Avenue",
+          "artist_or_source": "@kateeedenisee OA",
+          "heat_score": null,
+          "type": "original_audio",
+          "routing": "native_oa_or_ducked_bed",
+          "bed_db": -21.0
+        },
+        {
+          "title": "Get up, diva / It's Time!",
+          "artist_or_source": "Original Audio (OAs)",
+          "heat_score": null,
+          "type": "original_audio",
+          "routing": "hook_pattern_interrupt_oa",
+          "bed_db": -19.5
+        },
+        {
+          "title": "Tactile Lo-Fi Focus",
+          "artist_or_source": "Cyclops Safe Library",
+          "heat_score": null,
+          "type": "ghost_ambient_bed",
+          "routing": "1-3% native ghost bed / -21dB ambient bed",
+          "native_mix_percent": "1-3%",
+          "bed_db": -21.0
+        }
+      ]
+    },
+    "ig_reels_high_velocity": {
+      "platform": "Instagram Reels",
+      "calibration_window": "2026-11-26T08:00:00+05:30",
+      "account_scope": "Creator / Personal / High-Velocity Trends (Preserved Baseline)",
+      "default_bed_level_db": -20.0,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "Housewife",
+          "artist_or_source": "Tate McRae",
+          "heat_score": 86,
+          "routing": "hook_or_kinetic_bed",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 2,
+          "title": "Stop The Wedding!",
+          "artist_or_source": "Ashe",
+          "heat_score": 68,
+          "routing": "storytelling_bed",
+          "bed_db": -20.5
+        },
+        {
+          "rank": 3,
+          "title": "Last Christmas Instrumental",
+          "artist_or_source": "Wham!",
+          "heat_score": 68,
+          "routing": "seasonal_talking_head_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 4,
+          "title": "All I Want for Christmas Is You",
+          "artist_or_source": "Mariah Carey",
+          "heat_score": 66,
+          "routing": "seasonal_high_energy_hook",
+          "bed_db": -19.0
+        },
+        {
+          "rank": 5,
+          "title": "Mr. Brightside",
+          "artist_or_source": "The Killers",
+          "heat_score": 64,
+          "routing": "fast_cut_momentum_bed",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 6,
+          "title": "Coming Up Roses",
+          "artist_or_source": "Harry Styles",
+          "heat_score": 55,
+          "routing": "cinematic_minimal_motion_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 7,
+          "title": "Pump It",
+          "artist_or_source": "Black Eyed Peas",
+          "heat_score": null,
+          "routing": "high_impact_intro_cut",
+          "bed_db": -19.0
+        },
+        {
+          "rank": 8,
+          "title": "DROP IT LIKE IT'S HOT x STAYIN' ALIVE (ALTEGO Mix)",
+          "artist_or_source": "ALTEGO",
+          "heat_score": null,
+          "type": "crossover_mix",
+          "routing": "beat_synced_ui_callout",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 9,
+          "title": "Runaway (piano intro)",
+          "artist_or_source": "Kanye West (piano intro)",
+          "heat_score": null,
+          "routing": "pattern_interrupt_hook_anchor",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 10,
+          "title": "Freakin' Out",
+          "artist_or_source": "Trending Radar",
+          "heat_score": null,
+          "routing": "kinetic_transition_bed",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 11,
+          "title": "Memory Reboot",
+          "artist_or_source": "VOJ / Narvent",
+          "heat_score": null,
+          "routing": "cinematic_synth_talking_head",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 12,
+          "title": "Inspire The World",
+          "artist_or_source": "DensoMusic",
+          "heat_score": null,
+          "routing": "founder_coach_story_bed",
+          "bed_db": -21.5
+        }
+      ]
+    },
+    "yt_shorts_global_india_charts": {
+      "platform": "YouTube Shorts",
+      "calibration_window": "2026-11-26T08:00:00+05:30",
+      "account_scope": "Global & India High-Velocity Charts (Preserved Baseline)",
+      "default_bed_level_db": -20.5,
+      "tracks": [
+        {
+          "rank": 1,
+          "title": "Flower In A Hurricane",
+          "artist_or_source": "Justice / Tame Impala / SZA",
+          "region": "Global",
+          "routing": "aesthetic_motion_bed",
+          "bed_db": -20.5
+        },
+        {
+          "rank": 2,
+          "title": "PASSO BEM SOLTO (Slowed)",
+          "artist_or_source": "ATLXS",
+          "region": "Global / India",
+          "routing": "phonk_hook_or_broll_cut",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 3,
+          "title": "MONTAGEM ZORA",
+          "artist_or_source": "Phonk Radar",
+          "region": "Global",
+          "routing": "high_velocity_retention_cut",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 4,
+          "title": "Dilruba Dilnasheen",
+          "artist_or_source": "India Chart",
+          "region": "India",
+          "routing": "regional_melodic_bed",
+          "bed_db": -21.0
+        },
+        {
+          "rank": 5,
+          "title": "Guzarish",
+          "artist_or_source": "India Chart",
+          "region": "India",
+          "routing": "narrative_emotional_bed",
+          "bed_db": -21.5
+        },
+        {
+          "rank": 6,
+          "title": "Dame Hombro",
+          "artist_or_source": "Global Chart",
+          "region": "Global",
+          "routing": "rhythmic_callout_bed",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 7,
+          "title": "NO BATID\u00c3O - Slowed",
+          "artist_or_source": "Phonk Radar",
+          "region": "Global",
+          "routing": "dark_cinematic_ui_bed",
+          "bed_db": -20.0
+        },
+        {
+          "rank": 8,
+          "title": "Aura 10/10",
+          "artist_or_source": "Global / India",
+          "region": "Global / India",
+          "routing": "bold_proof_or_status_hook",
+          "bed_db": -19.5
+        },
+        {
+          "rank": 9,
+          "title": "Saiyaara",
+          "artist_or_source": "India Chart",
+          "region": "India",
+          "routing": "emotional_storytelling_bed",
+          "bed_db": -21.5
+        },
+        {
+          "rank": 10,
+          "title": "Arz Kiya Hai",
+          "artist_or_source": "India Chart",
+          "region": "India",
+          "routing": "poetic_talking_head_bed",
+          "bed_db": -21.5
+        }
+      ]
+    }
+  },
+  "visual_cue_spotting_and_storyboard_gate": {
+    "benchmark_reference": "C:\\AI Video Editor\\Refferences\\sa1.jpg",
+    "frame_by_frame_ingestion_banned": true,
+    "aspects": {
+      "16:9": "6x6 (36 tiles @ 320x180 px = 1920x1080 px)",
+      "9:16_le_65s": "6x4 (24 tiles @ 180x320 px = 1080x1280 px)",
+      "9:16_gt_65s": "9x4 (36 tiles @ 180x320 px = 1620x1280 px)"
+    },
+    "timestamp_overlay": "M:SS top-left #F8C83C amber with dark outline",
+    "tile_fit_policy": "Preserve full frame/still with no crop or stretch; flush tile edges without gutters/border lines; neutral fill only inside unused tile area; stamp every sampled tile; keep UI/text readable.",
+    "pre_execution_gate": "Align POP_SWOOSH (-4f lead), GLASS_TAP, CASH_REGISTER, DEEP_SUB_BOOM, -14 to -16 LUFS dialog, and -18dB to -22dB ducking to storyboard M:SS tiles; wait for Ankit confirmation before full mix/SFX execution.",
+    "sonic_sop_ref": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\SONIC_AUDIO_CONTACT_SHEET_AND_STORYBOARD_SOP.md",
+    "sonic_spotting_cli": "C:\\Users\\Lenovo\\.openmausbot\\workspaces\\327ea223-d665-4b04-b915-9e2defb270e9\\scripts\\spot_audio_from_contact_sheet.py"
+  }
+}

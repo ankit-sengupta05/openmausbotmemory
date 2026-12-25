@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "summary": "continue all the failed tasks from where they left off and compleate the work",
+  "args": {},
+  "steps": [
+    {
+      "id": "s1",
+      "label": "Ask 07e28c00",
+      "where": "bot",
+      "kind": "delegate",
+      "tasks": [
+        {
+          "bot": {
+            "id": "07e28c00-636b-4c03-8b6c-82317cf8ca77",
+            "name": "Vanguard",
+            "role": "Outreach Operations Lead"
+          },
+          "message": "Continue the Dec 4 YouTube long-form creator sprint from the latest state. This is a follow-up after the previous run ended with 0 fully verified prospects from Scout-ICP and Shortform-Lead, Mark Tilbury only as an incomplete candidate, Mel Robbins excluded, and Cipher/Volt/Forge interrupted. Current team defaults are GPT-6 Luna; open fresh specialist threads for unfinished work rather than retrying old Codex-limited threads.\n\nQualification gates (all required): 100+ unique creators professionally based in US, Europe, or Australia; no India-based channels; 50k+ subscribers; mean >=95k views across latest 10 eligible long-form uploads (exclude Shorts/livestreams and include all ten URLs, views, dates, n, arithmetic mean); at least one long-form upload in each of the last 3 calendar months and latest within 45 days; public evidence that $250/edit is plausible. Do not infer location, ancestry, or willingness to pay.\n\nDelegate fresh, distinct lanes to Scout-ICP (business/education), Cipher (finance/real estate), Volt (AI/SaaS/tech), Forge (coaches/entrepreneurs), and Shortform-Lead (additional qualifying business creators). Watcher checks current YouTube and Instagram trends with dated source URLs. Pipeline audits the supplied CRM dedup reference and sent Gmail; Echo-IG audits actual Instagram conversations/logs before any Instagram contact. Use the prior authorized CRM copy at C:\\Users\\Lenovo\\.openmausbot\\task-workspaces\\15df73e4-5ed5-49d9-9551-6353fe649737\\a20190ee-696d-403a-a19f-0f04142a946b\\crm_leads_tracker_dedupe_reference.csv and the original CRM path recorded in the prior brief if accessible. Check sent Gmail and Instagram history. Do not send to anyone until all qualification gates, public-contact source, and dedup are verified. User previously authorized individual email and Instagram outreach only to verified, unique leads; follow prior copy, recipient-local timing, and 10-15/day Instagram cap with randomized delays. Never guess contacts; never send through X/LinkedIn.\n\nPersist exact source evidence and activity logs to an accessible CRM/project location; report the artifact paths, counts by qualified/incomplete/excluded/duplicate, outreach actually sent (with confirmations), due follow-ups, trend sources, and precise blockers. Do not claim 100+ unless every row meets every gate. If any source or account limit blocks a lane, state that and continue independent work."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "label": "Review what came back and report",
+      "where": "bot",
+      "kind": "ai",
+      "deterministic": false,
+      "prompt": "Review what came back against the request and report to the person: continue all the failed tasks from where they left off and compleate the work",
+      "input": {
+        "$step": "s1",
+        "path": "text"
+      },
+      "example": "Kinetic’s contact-sheet audit is reported complete: Hyperframe’s timestamp fix and Aura’s storyboard gate passed their checks; production did not start.\n\nThe creator sprint is still incomplete. The last report had **0 fully verified prospects**, and no new outreach was verified. I reopened the unfinished work with Vanguard, asking it to use fresh specialist threads for the interrupted research and complete deduplication before any outreach. That work is queued; its results will return here."
+    }
+  ]
+}

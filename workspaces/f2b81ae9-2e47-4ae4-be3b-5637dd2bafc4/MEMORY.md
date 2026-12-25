@@ -1,0 +1,1 @@
+- 2026-11-21 · from chat "@Spectra - work" · Ankit Sengupta (Cyclops) specializes in high-ticket @josephswork-style cinematic talking-head edits (2.5D/3D rotoscoped depth, floating glassmorphic UI cards, tactile SFX). Outreach must diversify across B2B SaaS/AI founders, tech creators, real estate brokers, and coaches (not just fitness).

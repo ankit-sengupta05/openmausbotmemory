@@ -1,0 +1,10 @@
+---
+title: spectra
+aliases: [creator style decompiler, style bible, creative production, spectra decompiler, style lab, viral reel, remotion specs, josephswork, video benchmark]
+---
+
+- 2026-11-19 · from chat "@MausBot - work" · Spectra (@Client Delivery & Creative Production) is equipped with the automated Creator Style Decompiler Engine (spectra_decompiler.py) and registered skill 'creator-style-decompiler' to decompile creator video zip archives into standardized Style Bible PDFs (with 8-page per-frame specs, 12-hue color wheels with Y-triad vectors, 60-30-10 distribution bars, Instagram safe-zone overlays, 20-tile filmstrips, and 17 design principles audits) and reusable .skill packages.
+
+- 2026-11-21 � R&D Forensics Pipeline Execution � Decompiled high-retention viral short-form talking head format into standardized Cyclops Style Bible (ViralHighRetentionReel_Master_Style_Bible_Specification.pdf) and full reusable .skill package (viralhighretentionreel_skill_package) featuring 60-30-10 palette tokens (#141210 / #1E2C3D / #FF9500), 9:16 safe-zone specs, POP_HERO spring presets, and broadcast audio mastering standards. Presets and tokens dispatched to @Orchestrator and @Apex.
+- 2026-11-21 · from chat "@Vanguard - work" · Style Lab & Deconstruction deconstruction of ViralHighRetentionReel format completed: Master Style Bible PDF and .skill package generated with 60-30-10 palette (#141210/#1E2C3D/#FF9500), 9:16 safe-zone rules, POP_HERO Remotion spring curves, and broadcast sound design specs shared with Orchestrator and Apex.
+- 2026-11-21 · from chat "@MausBot - work" · Formalized @josephswork (instagram.com/josephswork) as agency core benchmark: anti-CapCut 60-30-10 palette (Obsidian #141210, Frosted Slate #1E2C3D, Amber #FF9500 / Cyan #00F0FF, Warm Ivory text #FAF8F5), 4-layer 2.5D/3D depth rotoscoping pipeline, damped spring physics (damping: 18, stiffness: 120, <=4% overshoot), and 4-frame audio lead rule. Multi-niche specs delivered to Orchestrator (Remotion), Apex (AE/PR), Vanguard, Cipher (Real Estate MLS), and Volt (B2B SaaS MRR/code).
